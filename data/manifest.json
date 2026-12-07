@@ -1,0 +1,388 @@
+{
+  "manifest_version": "1.0.0",
+  "configuration_version": "1.0.0",
+  "project": "An Intelligent and Equity-Aware Autonomous Coordination System for Mobile Health and Crisis Care Units in Underserved Communities",
+  "purpose": "Reproducible application simulation datasets",
+  "default_data_mode": "mixed_public_synthetic",
+  "public_sources": [
+    {
+      "provider": "CDC/ATSDR",
+      "dataset": "Social Vulnerability Index 2022",
+      "geographic_scope": "Virginia census tracts",
+      "source_records": 2186,
+      "selected_communities": 20,
+      "endpoint": "https://onemap.cdc.gov/onemapservices/rest/services/SVI/CDC_ATSDR_Social_Vulnerability_Index_2022_USA/FeatureServer/2/query",
+      "documentation": "https://www.atsdr.cdc.gov/place-health/php/svi/svi-data-documentation-download.html"
+    },
+    {
+      "provider": "United States Census Bureau",
+      "dataset": "American Community Survey 2018-2022",
+      "acquisition_method": "Population via CDC SVI snapshot"
+    }
+  ],
+  "data_modes": {
+    "mixed_public_synthetic": {
+      "storage": "repository",
+      "community_count": 20,
+      "application_csv_records": 37030,
+      "community_provenance": "Public population, vulnerability and centroid coordinates; synthetic access gap",
+      "historical_demand_provenance": "synthetic",
+      "annual_historical_demand": 145034,
+      "mean_daily_demand": 397.3534,
+      "available_daily_capacity": 275,
+      "files": [
+        {
+          "path": "data/config/operational_constraints.json",
+          "size_bytes": 10198,
+          "sha256": "8d333bb43675b92dace0803df2a615eb604a7f0c32d38c0c68037cea42931b66"
+        },
+        {
+          "path": "data/processed/communities.csv",
+          "size_bytes": 5590,
+          "sha256": "22c0404e8216c8c741de485071b8a7e009d8ed1dac0a01ec4c97a65438ffc0cc",
+          "records": 20,
+          "column_count": 19,
+          "columns": [
+            "community_id",
+            "geoid",
+            "community_name",
+            "state",
+            "county",
+            "population",
+            "vulnerability_index",
+            "access_gap",
+            "latitude",
+            "longitude",
+            "data_source",
+            "population_source",
+            "vulnerability_source",
+            "access_gap_source",
+            "location_source",
+            "population_source_year",
+            "vulnerability_source_year",
+            "access_gap_source_year",
+            "is_synthetic"
+          ]
+        },
+        {
+          "path": "data/processed/selected_centroids.csv",
+          "size_bytes": 1843,
+          "sha256": "a7ee401787baf01cd104ac029a60632b160bfcf9ccb68d1ec5aa30e3677c1b3d",
+          "records": 20,
+          "column_count": 6,
+          "columns": [
+            "community_id",
+            "FIPS",
+            "GRASP_ID",
+            "latitude",
+            "longitude",
+            "location_source"
+          ]
+        },
+        {
+          "path": "data/processed/selected_tracts.csv",
+          "size_bytes": 2384,
+          "sha256": "7715bce8ed14c6b3cd91264660db9b24d6835859819162b28989d846861648d6",
+          "records": 20,
+          "column_count": 10,
+          "columns": [
+            "community_id",
+            "GRASP_ID",
+            "FIPS",
+            "ST",
+            "STATE",
+            "COUNTY",
+            "LOCATION",
+            "E_TOTPOP",
+            "RPL_THEMES",
+            "vulnerability_group"
+          ]
+        },
+        {
+          "path": "data/raw/cdc/svi2022_selected_centroids.json",
+          "size_bytes": 2619,
+          "sha256": "767e183c9844ef1ba8ec89aa8afee1a9577fc68adba7aae75992616bd5cf5406"
+        },
+        {
+          "path": "data/raw/cdc/svi2022_va_batch_0.json",
+          "size_bytes": 207573,
+          "sha256": "8f79f50a5c1afa27d89972fc2227e38972ca99101a2e48ac86d194325cc91eff"
+        },
+        {
+          "path": "data/raw/cdc/svi2022_va_batch_1000.json",
+          "size_bytes": 207355,
+          "sha256": "8948de9e6e41944056cfac2705b4892c096515b9557dc416105813b5dffcb10f"
+        },
+        {
+          "path": "data/raw/cdc/svi2022_va_batch_2000.json",
+          "size_bytes": 39702,
+          "sha256": "c43205f8f3880be5615dd5fa1db6eeb7c9cd604cb2fc2d4aea25c3c996675160"
+        },
+        {
+          "path": "data/raw/cdc/svi2022_va_raw.csv",
+          "size_bytes": 231239,
+          "sha256": "a7276fe71334b62b218761f3f258fb7fd1427e43bdb38b17739011b303edd0ad",
+          "records": 2186,
+          "column_count": 8,
+          "columns": [
+            "GRASP_ID",
+            "FIPS",
+            "ST",
+            "STATE",
+            "COUNTY",
+            "LOCATION",
+            "E_TOTPOP",
+            "RPL_THEMES"
+          ]
+        },
+        {
+          "path": "data/synthetic/historical_demand.csv",
+          "size_bytes": 1280786,
+          "sha256": "31046f7dcd3a8fafec939543c6fb857c35c1272779dae7cc916547bb95dba380",
+          "records": 36500,
+          "column_count": 4,
+          "columns": [
+            "community_id",
+            "date",
+            "service_type",
+            "request_count"
+          ]
+        },
+        {
+          "path": "data/synthetic/mobile_units.csv",
+          "size_bytes": 1232,
+          "sha256": "ec7abbd4dbce011840cc8c183a0d1090c4d77894639265222f33ec19301bec6f",
+          "records": 10,
+          "column_count": 7,
+          "columns": [
+            "unit_id",
+            "unit_name",
+            "community_id",
+            "capabilities",
+            "capacity",
+            "remaining_capacity",
+            "status"
+          ]
+        },
+        {
+          "path": "data/synthetic/service_requests.csv",
+          "size_bytes": 6668,
+          "sha256": "27c2c4f7c693257e982d58d071276a483420cf8eac4d7a0bb2a019b5e42d6384",
+          "records": 100,
+          "column_count": 7,
+          "columns": [
+            "request_id",
+            "community_id",
+            "service_type",
+            "requested_capacity",
+            "priority",
+            "created_at",
+            "status"
+          ]
+        },
+        {
+          "path": "data/synthetic/travel_matrix.csv",
+          "size_bytes": 5534,
+          "sha256": "99a12bd8695c06beb890a2a511960e7f952612e95138003f88dbbb556290fa01",
+          "records": 400,
+          "column_count": 3,
+          "columns": [
+            "origin_id",
+            "destination_id",
+            "travel_minutes"
+          ]
+        }
+      ]
+    },
+    "fully_synthetic_fallback": {
+      "storage": "generated in an isolated external directory",
+      "included_as_repository_datasets": false,
+      "community_count": 20,
+      "application_csv_records": 37030,
+      "community_provenance": "fully synthetic",
+      "historical_demand_provenance": "synthetic",
+      "requires_external_api": false,
+      "requires_public_source_snapshot": false,
+      "requires_public_community_csv": false,
+      "requires_original_configuration_template": true,
+      "annual_historical_demand": 151905,
+      "mean_daily_demand": 416.1781,
+      "available_daily_capacity": 275,
+      "files": [
+        {
+          "path": "data/processed/communities.csv",
+          "size_bytes": 3427,
+          "sha256": "5108e1f70a0e0fe9ef3bca7b2f68617566a3f59e24df70f436f2ec9120470772",
+          "records": 20,
+          "column_count": 19,
+          "columns": [
+            "community_id",
+            "geoid",
+            "community_name",
+            "state",
+            "county",
+            "population",
+            "vulnerability_index",
+            "access_gap",
+            "latitude",
+            "longitude",
+            "data_source",
+            "population_source",
+            "vulnerability_source",
+            "access_gap_source",
+            "location_source",
+            "population_source_year",
+            "vulnerability_source_year",
+            "access_gap_source_year",
+            "is_synthetic"
+          ]
+        },
+        {
+          "path": "data/synthetic/historical_demand.csv",
+          "size_bytes": 1281263,
+          "sha256": "11ebdf9e2e435ce3176259218c19447b71e4d259381dcaabdb0fccd9b9a15ca7",
+          "records": 36500,
+          "column_count": 4,
+          "columns": [
+            "community_id",
+            "date",
+            "service_type",
+            "request_count"
+          ]
+        },
+        {
+          "path": "data/synthetic/mobile_units.csv",
+          "size_bytes": 1232,
+          "sha256": "ec7abbd4dbce011840cc8c183a0d1090c4d77894639265222f33ec19301bec6f",
+          "records": 10,
+          "column_count": 7,
+          "columns": [
+            "unit_id",
+            "unit_name",
+            "community_id",
+            "capabilities",
+            "capacity",
+            "remaining_capacity",
+            "status"
+          ]
+        },
+        {
+          "path": "data/synthetic/service_requests.csv",
+          "size_bytes": 6668,
+          "sha256": "27c2c4f7c693257e982d58d071276a483420cf8eac4d7a0bb2a019b5e42d6384",
+          "records": 100,
+          "column_count": 7,
+          "columns": [
+            "request_id",
+            "community_id",
+            "service_type",
+            "requested_capacity",
+            "priority",
+            "created_at",
+            "status"
+          ]
+        },
+        {
+          "path": "data/synthetic/travel_matrix.csv",
+          "size_bytes": 5556,
+          "sha256": "299480a625c008825e95622fc2a8b2843cc31ef03fd411a43c74f06c14324380",
+          "records": 400,
+          "column_count": 3,
+          "columns": [
+            "origin_id",
+            "destination_id",
+            "travel_minutes"
+          ]
+        },
+        {
+          "path": "data/config/operational_constraints.json",
+          "size_bytes": 10198,
+          "sha256": "943df0e99a2c327f788d1366e71e43e9ed63a43f75d808c5e1aeb107c6dbab33"
+        }
+      ]
+    }
+  },
+  "reproducibility": {
+    "random_seed": 42,
+    "historical_period_start": "2025-01-01",
+    "historical_period_end": "2025-12-31",
+    "simulation_start": "2026-01-01",
+    "timezone": "UTC",
+    "encoding": "utf-8",
+    "independent_rng_per_operational_dataset": true,
+    "public_preprocessing_exact_match": true,
+    "default_regeneration_runs": 2,
+    "default_regeneration_exact_match": true,
+    "fallback_generation_runs": 2,
+    "fallback_regeneration_exact_match": true,
+    "checksum_algorithm": "SHA256",
+    "runtime_dependencies": "requirements.txt"
+  },
+  "validation": {
+    "mandatory_categories": [
+      "File integrity",
+      "Schema and record counts",
+      "Required field completeness",
+      "Primary key uniqueness",
+      "Referential integrity",
+      "Numerical validity",
+      "Temporal validity",
+      "Operational consistency",
+      "Provenance",
+      "Configuration and safety"
+    ],
+    "default_mode": "PASS",
+    "fallback_run_a": "PASS",
+    "fallback_run_b": "PASS",
+    "default_mode_regression": "PASS",
+    "incorrect_mode_rejection_tests_passed": 4,
+    "orphan_references": 0,
+    "original_data_preserved": true
+  },
+  "implementation_scripts": [
+    {
+      "path": "scripts/generate_synthetic_communities.py",
+      "size_bytes": 8814,
+      "sha256": "f9cfbe6193ca906ee48ba75bc8808ba3ea0ca4b9778a56e1b646bd4e89378a69"
+    },
+    {
+      "path": "scripts/generate_synthetic_data.py",
+      "size_bytes": 56248,
+      "sha256": "a4fe31b5af2d50fd6ef9eadb51f2a845f538ae1dc85d05c612f8b0dbea3dcf75"
+    },
+    {
+      "path": "scripts/preprocess_data.py",
+      "size_bytes": 12605,
+      "sha256": "1e86477ba993339e595edc36314bf83c897ebcd5ebdd113377f021b77754f024"
+    },
+    {
+      "path": "scripts/validate_data.py",
+      "size_bytes": 58784,
+      "sha256": "236ad7244490a313e94371d3cde9a80abe2bcb576feca3c76feacfccdcaf31b6"
+    }
+  ],
+  "documentation": [
+    "data/README.md",
+    "docs/data-dictionary.md",
+    "docs/data-reproducibility.md",
+    "docs/model-compatibility.md"
+  ],
+  "safety": {
+    "simulation_only": true,
+    "patient_identifiable_data_allowed": false,
+    "clinical_decision_making_enabled": false,
+    "real_dispatch_enabled": false,
+    "autonomous_execution_enabled": false,
+    "runtime_safety_enforcement_implemented": false
+  },
+  "limitations": [
+    "Selected public communities are not a representative sample.",
+    "Vulnerability scores alone do not establish underserved status.",
+    "Access-gap values are synthetic, not measured healthcare access.",
+    "Historical demand and operational requests are simulated.",
+    "Travel durations are estimates, not actual routing results.",
+    "Fallback communities do not represent actual locations.",
+    "Dataset validation does not establish real-world predictive accuracy.",
+    "Aggregate capacity does not establish feasible service allocation."
+  ]
+}

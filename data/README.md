@@ -1,84 +1,188 @@
-# Mobile health coordination — data workspace
+# Mobile Health Coordination - Data Workspace
 
-Stage 5.5.2 | Approved schema baseline, December 6, 2026. This README describes intended files, not evidence of completed acquisition or generation. Authoritative fields and validation rules: `docs/data-dictionary.md` (repository-relative).
+## 1. Purpose
 
-## Purpose and safety
+Validated data foundation for the Intelligent and Equity-Aware
+Autonomous Coordination System for Mobile Health and Crisis Care
+Units in Underserved Communities.
 
-This is a research simulation of equity-aware mobile health and crisis-care coordination with Level B conditional autonomy and human oversight. It is not a clinical system or live dispatch service. No patient records, individual addresses, names, medical histories, private healthcare data, restricted datasets or unauthorized scraping. Use only verified public aggregate government data and locally generated synthetic operational inputs. Public availability alone does not establish unrestricted reuse; verify terms, provenance and suitability before retaining or redistributing a source. Never label a generated value as observed public data.
+This project is a research simulation. Clinical decision-making,
+real healthcare dispatch and patient-identifiable data are excluded.
 
-## Planned workspace
+## 2. Implemented workspace
 
 ```text
 data/
-  README.md
-  raw/
-    census/
-    cdc/
-    hrsa/                         # optional
-  processed/
-    communities.csv
-  synthetic/
-    historical_demand.csv
-    mobile_units.csv
-    service_requests.csv
-    travel_matrix.csv
-  config/
-    operational_constraints.json
-  manifest.json
+    README.md
+    manifest.json
+    config/
+        operational_constraints.json
+    raw/
+        cdc/
+            svi2022_va_batch_0.json
+            svi2022_va_batch_1000.json
+            svi2022_va_batch_2000.json
+            svi2022_va_raw.csv
+            svi2022_selected_centroids.json
+    processed/
+        selected_tracts.csv
+        selected_centroids.csv
+        communities.csv
+    synthetic/
+        historical_demand.csv
+        mobile_units.csv
+        service_requests.csv
+        travel_matrix.csv
+
 scripts/
-  download_public_data.py         # after source verification
-  preprocess_data.py
-  generate_synthetic_data.py
-  validate_data.py
+    preprocess_data.py
+    generate_synthetic_communities.py
+    generate_synthetic_data.py
+    validate_data.py
+
+tests/
+    compatibility/
+
 docs/
-  data-dictionary.md
-  data-source-checks.md
+    data-dictionary.md
+    data-reproducibility.md
+    model-compatibility.md
 ```
 
-Directory entries and scripts other than this README and the data dictionary are planned, not asserted to exist. Additional validation or export helpers may be defined at the relevant implementation step.
+## 3. Supported data modes
 
-## Data inventory
+| Mode | Description |
+|---|---|
+| Default | Mixed public and synthetic community profiles |
+| Offline fallback | Fully synthetic community profiles |
 
-| File relative to data/ | Classification | Expected rows |
-|---|---|---:|
-| processed/communities.csv | Public aggregate or mixed; fully synthetic fallback | 20 |
-| synthetic/historical_demand.csv | Synthetic | 36500 |
-| synthetic/mobile_units.csv | Synthetic | 10 |
-| synthetic/service_requests.csv | Synthetic | 100 |
-| synthetic/travel_matrix.csv | Synthetic | 400 |
-| config/operational_constraints.json | Project-defined | 1 object |
+The default mode uses public population, vulnerability and
+centroid attributes from CDC/ATSDR SVI 2022 and ACS 2018-2022.
 
-Total: 37030 CSV rows excluding headers. Historical observations cover every day of 2025 for every community and all five service types. The approved daily capacity period, next-day forecast horizon, simulation start 2026-01-01, UTC timestamps and seed 42 must remain consistent. Runtime data can grow beyond the seed counts.
+Access-gap values are synthetic.
 
-## Candidate public sources (verification pending)
+All historical demand, mobile units, service requests and
+travel durations are simulated.
 
-| Candidate | Intended use | Priority |
-|---|---|---|
-| https://www.census.gov/programs-surveys/acs | Tract population and aggregate characteristics | Primary |
-| https://www.atsdr.cdc.gov/place-health/php/svi/index.html | Social vulnerability | Primary |
-| https://data.hrsa.gov/ | Healthcare shortage/access indicators, only if easy to integrate | Optional |
-| https://www.cdc.gov/places/ | Aggregate health indicators, only if needed | Optional |
+The fallback mode requires no public-source snapshot or
+external API. It is generated in an isolated external directory
+using the approved configuration template.
 
-Do not assume exact download URLs, release years, API access or license terms are verified. Stage 5.5.3 records those facts before acquisition. Prefer ACS and SVI; select 20 Virginia tracts after checking coverage, join keys and compatible geographic vintages. Keep 11-digit GEOIDs as strings. A shortage designation or health prevalence indicator is not automatically an access-gap score; any transformation must be documented and justified. If no suitable source is available, use explicitly synthetic access-gap values. Do not treat SVI or PLACES as measured mobile-service demand.
+## 4. Application dataset inventory
 
-## Provenance and source handling
+| Dataset | Records | Columns |
+|---|---:|---:|
+| Communities | 20 | 19 |
+| Historical demand | 36500 | 4 |
+| Mobile units | 10 | 7 |
+| Service requests | 100 | 7 |
+| Travel matrix | 400 | 3 |
+| Total | 37030 | |
 
-For each public input, record agency, dataset title, exact source/download URL, release year, observation period, geography/vintage, retrieval date, terms or license reference, original filename, SHA256, field mapping, filters, missing/suppressed values and join validation. Record in `docs/data-source-checks.md` and the manifest as appropriate. Keep raw input unchanged locally when terms permit. Review redistribution rights and file sizes before committing raw datasets; a reproducible acquisition script and provenance record may be preferable to committing downloads. Never commit credentials, restricted information or personal data.
+Both data modes use the same schemas and operational constraints.
 
-Community profiles carry individual population, vulnerability, access-gap and location source fields, with approved source-year fields; use metadata for location and geographic reference years. Mark synthetic values individually, and set `is_synthetic=true` only for an entirely fictional profile. Preserve source identity even when combining public and synthetic attributes. Never silently substitute synthetic values for missing observations. Do not imply fictional units, requests or travel times are actual service availability.
+## 5. Reproducibility configuration
 
-## Synthetic baseline and fallback
+- Configuration version: 1.0.0
+- Manifest version: 1.0.0
+- Random seed: 42
+- Historical period: 2025-01-01 through 2025-12-31
+- Simulation start: 2026-01-01
+- Timezone: UTC
+- Forecast horizon: one day
+- Capacity planning period: one day
+- Dependencies: requirements.txt
+- Integrity verification: SHA256
 
-Generate all operational inputs locally using Python 3.12.5, NumPy/Pandas or standard-library utilities as appropriate. The fully synthetic community fallback must satisfy the same schema, use stable identifiers, explicitly fictional labels, and null GEOIDs. No network access, paid service, GPU or cloud account is required for that baseline. Fixed seed 42, fixed dates, deterministic ordering and consistent serialization support reproducibility. Generator must include test cases for eligible, incompatible, unavailable and insufficient-capacity units; exact generator distributions and scenario design are to be established at Stage 5.5.5, not asserted here.
+The authoritative dataset inventory and fingerprints are
+maintained in manifest.json.
 
-## Validation and manifest
+## 6. Reusable implementation scripts
 
-Before use, validate exact headers, row counts, primary keys, foreign keys, numeric and date ranges, service vocabulary, status values, complete community/date/service combinations, complete travel pairs, provenance and absence of personal information. Verify model input compatibility with the already installed PoissonRegressor and CP-SAT libraries. Repeat generation and compare SHA256 of deterministic dataset files. Do not include volatile timestamps in deterministic generated files; record run times separately if necessary.
+| Script | Purpose |
+|---|---|
+| preprocess_data.py | Reconstruct processed data from archived public responses |
+| generate_synthetic_communities.py | Generate fully synthetic community profiles |
+| generate_synthetic_data.py | Generate the four operational datasets |
+| validate_data.py | Independently validate both approved data modes |
 
-The proposed `data/manifest.json` records schema/configuration version, seed, historical interval, simulation start, planning period, file paths, row counts, byte sizes, SHA256 values, source references, generator version and validation status. Do not hash the manifest recursively into itself. Separate stable data hashes from run-specific metadata. Mark pending checks as pending; do not invent successful outputs.
+Public acquisition commands are documented rather than
+maintained as an additional download script.
 
-## Execution and handoff
+## 7. Execution and validation
 
-Stage 5.5.3: verify public source access, terms and compatibility. Stage 5.5.4: acquire/preprocess selected verified sources or document fallback. Stage 5.5.5: generate actual local data. Stage 5.5.6: validate. Stage 5.5.7: test compatibility with both intelligence components. Stage 5.5.8: reproduce and manifest. Stage 5.5.9: review documentation and Git checkpoint. Implement scripts in Cursor under approved scope, run in the project `.venv`, review changes and actual results before committing. Documentation is maintained in ChatGPT. Do not create empty placeholder CSVs and count them as validated datasets.
+From the repository root, activate the Python environment:
 
-Equity weights, final allocation objective, autonomy thresholds and runtime assignment/audit schemas remain pending their designated stages. Synthetic demonstration results do not establish real-world clinical effectiveness, fairness or forecast accuracy. No change to Stage 12 submission or Stage 20 full release scope.
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Validate the existing default dataset:
+
+```powershell
+python .\scripts\validate_data.py
+```
+
+Expected exit code: 0.
+
+Complete public acquisition, preprocessing, default reproduction
+and offline fallback commands are provided in
+[Data Reproducibility](../docs/data-reproducibility.md).
+
+Do not overwrite the approved repository datasets when
+performing reproducibility experiments.
+
+Fallback generation and validation require the explicit
+--fallback argument and an isolated fallback configuration.
+
+## 8. Verified results
+
+| Verification | Result |
+|---|---|
+| Default dataset validation | PASS |
+| Public preprocessing reproduction | 4/4 exact matches |
+| Default operational regeneration | Two successful runs |
+| Offline fallback regeneration | Two successful runs |
+| Fallback independent validation | Both runs passed |
+| Mandatory validation categories | 10/10 PASS in both modes |
+| Incorrect-mode rejection | 4/4 PASS |
+| Prediction and optimization compatibility | PASS |
+| Final reproducibility audit | 45/45 PASS |
+| Checksum mismatches | 0 |
+| Orphan references | 0 |
+
+Model compatibility experiments were conducted on the default
+simulation dataset. Equivalent predictive performance has
+not been established for the fallback dataset.
+
+## 9. Documentation references
+
+- [Data Dictionary](../docs/data-dictionary.md)
+- [Data Reproducibility](../docs/data-reproducibility.md)
+- [Model Compatibility](../docs/model-compatibility.md)
+- [Data Manifest](manifest.json)
+- [Operational Constraints](config/operational_constraints.json)
+
+## 10. Limitations and safety
+
+- Public community selection is not statistically representative.
+- Social vulnerability does not independently establish underserved status.
+- Synthetic access gaps are not measured healthcare access.
+- Historical demand is simulated rather than observed.
+- Travel estimates are not actual road-routing results.
+- Aggregate capacity does not establish feasible service allocation.
+- Model compatibility does not establish real-world predictive accuracy.
+- Equity-aware optimization and runtime autonomy remain pending.
+- Stored safety constraints are not yet enforced by an implemented
+  coordination engine.
+
+Production readiness has not been established.
+
+## 11. Development status
+
+Stages 5.5.1 through 5.5.8: COMPLETE.
+
+Stage 5.5.9 documentation and technical audits: COMPLETE.
+Git checkpoint and remote verification: Pending.
+
+Application-level integration belongs to subsequent stages.

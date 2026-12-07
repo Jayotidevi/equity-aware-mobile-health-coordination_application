@@ -1,0 +1,292 @@
+{
+  "version": "1.0.0",
+  "metadata": {
+    "project": "An Intelligent and Equity-Aware Autonomous Coordination System for Mobile Health and Crisis Care Units in Underserved Communities",
+    "step": "5.5.5.7",
+    "description": "Approved parameters for reproducible synthetic operational data. This file does not authorize clinical decision-making, real dispatch, or patient-identifiable data.",
+    "patient_identifiable_data_allowed": false,
+    "clinical_decision_making_enabled": false,
+    "real_dispatch_enabled": false,
+    "notes": [
+      "Configuration groups follow Step 5.5.5.7. docs/data-dictionary.md proposes alternate group names (capacity_rules, allocation_rules, equity_parameters, autonomy_rules, oversight_rules) and does not treat those names as mandatory fields.",
+      "This generator enforces travel-matrix symmetry. The approved travel schema does not require symmetry; symmetric durations are a stricter generation rule and do not change the travel schema.",
+      "data/processed/communities.csv serializes is_synthetic as False. The data dictionary names a true/false CSV convention. The generator accepts the existing file and does not rewrite it."
+    ],
+    "community_input": {
+      "relative_path": "data/processed/communities.csv",
+      "expected_sha256": "22c0404e8216c8c741de485071b8a7e009d8ed1dac0a01ec4c97a65438ffc0cc",
+      "expected_rows": 20,
+      "expected_column_count": 19,
+      "columns": [
+        "community_id",
+        "geoid",
+        "community_name",
+        "state",
+        "county",
+        "population",
+        "vulnerability_index",
+        "access_gap",
+        "latitude",
+        "longitude",
+        "data_source",
+        "population_source",
+        "vulnerability_source",
+        "access_gap_source",
+        "location_source",
+        "population_source_year",
+        "vulnerability_source_year",
+        "access_gap_source_year",
+        "is_synthetic"
+      ]
+    },
+    "outputs": {
+      "historical_demand": "data/synthetic/historical_demand.csv",
+      "mobile_units": "data/synthetic/mobile_units.csv",
+      "service_requests": "data/synthetic/service_requests.csv",
+      "travel_matrix": "data/synthetic/travel_matrix.csv"
+    }
+  },
+  "reproducibility": {
+    "seed": 42,
+    "independent_generator_per_dataset": true,
+    "encoding": "utf-8",
+    "csv_newline": "\n",
+    "deterministic_iteration": true,
+    "fixed_dates": true,
+    "iteration_orders": {
+      "communities": "community_id ascending",
+      "historical_demand": "community_id, date, service_categories order",
+      "mobile_units": "approved unit_id order after a seeded permutation of community_id",
+      "service_requests": "community_id ascending, then seeded deal order within the community",
+      "travel_matrix": "origin_id ascending, destination_id ascending"
+    }
+  },
+  "service_categories": [
+    "general_health",
+    "preventive_screening",
+    "vaccination",
+    "mental_health_support",
+    "crisis_support"
+  ],
+  "planning": {
+    "forecast_horizon_days": 1,
+    "capacity_planning_period_days": 1,
+    "simulation_start": "2026-01-01",
+    "timezone": "UTC"
+  },
+  "demand_generation": {
+    "relative_output": "data/synthetic/historical_demand.csv",
+    "columns": ["community_id", "date", "service_type", "request_count"],
+    "start_date": "2025-01-01",
+    "end_date": "2025-12-31",
+    "expected_days": 365,
+    "expected_rows": 36500,
+    "include_zero_demand": true,
+    "distribution": "numpy_poisson",
+    "baseline_daily_rates_per_1000": {
+      "general_health": 1.5,
+      "preventive_screening": 0.8,
+      "vaccination": 0.5,
+      "mental_health_support": 0.6,
+      "crisis_support": 0.15
+    },
+    "vulnerability_coefficient": 0.5,
+    "access_gap_coefficient": 0.4,
+    "weekday_factor": 1.0,
+    "weekend_factor": 0.8,
+    "weekend_day_numbers": [5, 6],
+    "seasonal_amplitude": 0.15,
+    "seasonal_divisor_days": 365,
+    "lambda_formula": "(population / 1000) * service_rate * (1 + 0.5 * vulnerability_index) * (1 + 0.4 * access_gap) * weekly_factor * seasonal_factor",
+    "seasonal_formula": "1 + 0.15 * cos(2*pi*(day_of_year-1)/365)"
+  },
+  "mobile_units": {
+    "relative_output": "data/synthetic/mobile_units.csv",
+    "columns": [
+      "unit_id",
+      "unit_name",
+      "community_id",
+      "capabilities",
+      "capacity",
+      "remaining_capacity",
+      "status"
+    ],
+    "expected_rows": 10,
+    "distinct_communities": 10,
+    "capacity_shared_across_services_per_day": true,
+    "capabilities_json_separators": [",", ":"],
+    "allowed_statuses": ["available", "deployed", "maintenance", "unavailable"],
+    "remaining_capacity_policy": {
+      "available": "equal_to_capacity",
+      "maintenance": 0,
+      "unavailable": 0
+    },
+    "units": [
+      {
+        "unit_id": "U001",
+        "unit_name": "Fictional Northfield Care Unit",
+        "capabilities": ["general_health", "preventive_screening"],
+        "capacity": 40,
+        "status": "available"
+      },
+      {
+        "unit_id": "U002",
+        "unit_name": "Fictional Riverbend Outreach Unit",
+        "capabilities": ["general_health", "vaccination"],
+        "capacity": 35,
+        "status": "available"
+      },
+      {
+        "unit_id": "U003",
+        "unit_name": "Fictional Cedarline Screening Unit",
+        "capabilities": ["preventive_screening", "vaccination"],
+        "capacity": 30,
+        "status": "available"
+      },
+      {
+        "unit_id": "U004",
+        "unit_name": "Fictional Maplehurst Support Unit",
+        "capabilities": ["general_health", "mental_health_support"],
+        "capacity": 30,
+        "status": "available"
+      },
+      {
+        "unit_id": "U005",
+        "unit_name": "Fictional Stonebridge Response Unit",
+        "capabilities": ["mental_health_support", "crisis_support"],
+        "capacity": 20,
+        "status": "available"
+      },
+      {
+        "unit_id": "U006",
+        "unit_name": "Fictional Hillcrest Combined Unit",
+        "capabilities": ["general_health", "preventive_screening", "vaccination"],
+        "capacity": 45,
+        "status": "available"
+      },
+      {
+        "unit_id": "U007",
+        "unit_name": "Fictional Lakeside Support Unit",
+        "capabilities": ["mental_health_support", "crisis_support"],
+        "capacity": 25,
+        "status": "available"
+      },
+      {
+        "unit_id": "U008",
+        "unit_name": "Fictional Broadvalley Coordination Unit",
+        "capabilities": [
+          "general_health",
+          "preventive_screening",
+          "vaccination",
+          "mental_health_support",
+          "crisis_support"
+        ],
+        "capacity": 50,
+        "status": "available"
+      },
+      {
+        "unit_id": "U009",
+        "unit_name": "Fictional Pinehollow Reserve Unit",
+        "capabilities": ["general_health", "preventive_screening"],
+        "capacity": 35,
+        "status": "maintenance"
+      },
+      {
+        "unit_id": "U010",
+        "unit_name": "Fictional Westmark Standby Unit",
+        "capabilities": ["mental_health_support", "crisis_support"],
+        "capacity": 20,
+        "status": "unavailable"
+      }
+    ]
+  },
+  "request_generation": {
+    "relative_output": "data/synthetic/service_requests.csv",
+    "columns": [
+      "request_id",
+      "community_id",
+      "service_type",
+      "requested_capacity",
+      "priority",
+      "created_at",
+      "status"
+    ],
+    "expected_rows": 100,
+    "id_prefix": "R",
+    "id_width": 3,
+    "requests_per_community": 5,
+    "service_counts": {
+      "general_health": 35,
+      "preventive_screening": 25,
+      "vaccination": 15,
+      "mental_health_support": 15,
+      "crisis_support": 10
+    },
+    "priority_counts": {
+      "routine": 75,
+      "urgent": 15,
+      "crisis": 10
+    },
+    "crisis_support_priority": "crisis",
+    "requested_capacity_min": 1,
+    "requested_capacity_max": 3,
+    "timestamp_date": "2026-01-01",
+    "timestamp_start_utc": "08:00",
+    "timestamp_end_utc": "17:59",
+    "timestamp_seconds": 0,
+    "initial_status": "pending",
+    "allowed_priorities": ["routine", "urgent", "crisis"],
+    "allowed_statuses": ["pending", "assigned", "review", "completed", "cancelled"]
+  },
+  "travel": {
+    "relative_output": "data/synthetic/travel_matrix.csv",
+    "columns": ["origin_id", "destination_id", "travel_minutes"],
+    "expected_rows": 400,
+    "earth_radius_km": 6371,
+    "distance_multiplier": 1.3,
+    "speed_kmh": 60,
+    "minimum_inter_community_minutes": 1,
+    "identical_pair_minutes": 0,
+    "require_symmetry": true,
+    "max_travel_minutes": null,
+    "travel_limit_status": "pending",
+    "pending_until": "Stage 5.8",
+    "estimate_type": "simulated_haversine_not_road_travel"
+  },
+  "allocation": {
+    "require_capability_compatibility": true,
+    "require_availability": true,
+    "require_sufficient_remaining_capacity": true,
+    "prevent_duplicate_active_assignments": true,
+    "eligible_status": "available",
+    "objective_status": "pending",
+    "pending_until": "Stage 5.8"
+  },
+  "equity": {
+    "vulnerability_weight": null,
+    "accessibility_weight": null,
+    "status": "pending",
+    "pending_until": "Stage 5.8"
+  },
+  "autonomy": {
+    "level": "B",
+    "routine_requests": "potentially_eligible_for_conditional_autonomy",
+    "urgent_requests": "require_human_review",
+    "crisis_requests": "require_escalation",
+    "autonomous_execution_enabled": false,
+    "disabled_reason": "mandatory operational parameters remain unresolved",
+    "clinical_decision_making_enabled": false,
+    "real_dispatch_enabled": false,
+    "exact_conditions_status": "pending",
+    "pending_until": "Stage 5.9"
+  },
+  "oversight": {
+    "human_override_required": true,
+    "audit_trail_required": true,
+    "urgent_requests": "human_review",
+    "crisis_requests": "escalation",
+    "thresholds": null,
+    "status": "pending",
+    "pending_until": "Stage 5.9"
+  }
+}

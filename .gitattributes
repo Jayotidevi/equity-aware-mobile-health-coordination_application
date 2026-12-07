@@ -1,0 +1,11 @@
+# Preserve exact bytes for reproducible datasets and implementations.
+# SHA256 validation depends on unchanged file serialization.
+
+/data/raw/** -text
+/data/processed/** -text
+/data/synthetic/** -text
+/data/config/** -text
+/data/manifest.json -text
+
+/scripts/*.py -text
+/tests/compatibility/*.py -text

@@ -1,0 +1,21 @@
+community_id,GRASP_ID,FIPS,ST,STATE,COUNTY,LOCATION,E_TOTPOP,RPL_THEMES,vulnerability_group
+C001,78113,51023040402,51,Virginia,Botetourt County,Census Tract 404.02; Botetourt County; Virginia,5093,0.2078,low
+C002,78282,51059415300,51,Virginia,Fairfax County,Census Tract 4153; Fairfax County; Virginia,4088,0.7839,very_high
+C003,78461,51059480301,51,Virginia,Fairfax County,Census Tract 4803.01; Fairfax County; Virginia,3225,0.076,low
+C004,78543,51059492000,51,Virginia,Fairfax County,Census Tract 4920; Fairfax County; Virginia,6377,0.021,low
+C005,78579,51065020101,51,Virginia,Fluvanna County,Census Tract 201.01; Fluvanna County; Virginia,6672,0.2607,moderate
+C006,78597,51067020802,51,Virginia,Franklin County,Census Tract 208.02; Franklin County; Virginia,2806,0.4663,moderate
+C007,78643,51079030101,51,Virginia,Greene County,Census Tract 301.01; Greene County; Virginia,3577,0.7635,very_high
+C008,78769,51087201701,51,Virginia,Henrico County,Census Tract 2017.01; Henrico County; Virginia,3551,0.4751,moderate
+C009,78892,51107611502,51,Virginia,Loudoun County,Census Tract 6115.02; Loudoun County; Virginia,6998,0.6257,high
+C010,79369,51195931100,51,Virginia,Wise County,Census Tract 9311; Wise County; Virginia,2472,0.7883,very_high
+C011,79378,51197050201,51,Virginia,Wythe County,Census Tract 502.01; Wythe County; Virginia,2964,0.5416,high
+C012,79443,51510201900,51,Virginia,Alexandria City,Census Tract 2019; Alexandria city; Virginia,1888,0.1775,low
+C013,79522,51550021507,51,Virginia,Chesapeake City,Census Tract 215.07; Chesapeake city; Virginia,6394,0.4027,moderate
+C014,79544,51590001100,51,Virginia,Danville City,Census Tract 11; Danville city; Virginia,1188,0.3894,moderate
+C015,79740,51710003000,51,Virginia,Norfolk City,Census Tract 30; Norfolk city; Virginia,1981,0.23,low
+C016,79741,51710003100,51,Virginia,Norfolk City,Census Tract 31; Norfolk city; Virginia,2753,0.7759,very_high
+C017,79822,51740212300,51,Virginia,Portsmouth City,Census Tract 2123; Portsmouth city; Virginia,4357,0.8561,very_high
+C018,79823,51740212400,51,Virginia,Portsmouth City,Census Tract 2124; Portsmouth city; Virginia,3848,0.5973,high
+C019,79928,51770001900,51,Virginia,Roanoke City,Census Tract 19; Roanoke city; Virginia,5260,0.7029,high
+C020,80062,51810045606,51,Virginia,Virginia Beach City,Census Tract 456.06; Virginia Beach city; Virginia,3293,0.7188,high

@@ -1,0 +1,11 @@
+unit_id,unit_name,community_id,capabilities,capacity,remaining_capacity,status
+U001,Fictional Northfield Care Unit,C016,"[""general_health"",""preventive_screening""]",40,40,available
+U002,Fictional Riverbend Outreach Unit,C010,"[""general_health"",""vaccination""]",35,35,available
+U003,Fictional Cedarline Screening Unit,C015,"[""preventive_screening"",""vaccination""]",30,30,available
+U004,Fictional Maplehurst Support Unit,C008,"[""general_health"",""mental_health_support""]",30,30,available
+U005,Fictional Stonebridge Response Unit,C013,"[""mental_health_support"",""crisis_support""]",20,20,available
+U006,Fictional Hillcrest Combined Unit,C011,"[""general_health"",""preventive_screening"",""vaccination""]",45,45,available
+U007,Fictional Lakeside Support Unit,C007,"[""mental_health_support"",""crisis_support""]",25,25,available
+U008,Fictional Broadvalley Coordination Unit,C020,"[""general_health"",""preventive_screening"",""vaccination"",""mental_health_support"",""crisis_support""]",50,50,available
+U009,Fictional Pinehollow Reserve Unit,C004,"[""general_health"",""preventive_screening""]",35,0,maintenance
+U010,Fictional Westmark Standby Unit,C001,"[""mental_health_support"",""crisis_support""]",20,0,unavailable
