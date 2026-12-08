@@ -1,0 +1,6001 @@
+{
+  "completed_write_trials": 42,
+  "configuration": {
+    "automatic_index": "OFF",
+    "cache_size_kib": 32768,
+    "equivalent_vacuum_and_analyze": true,
+    "journal_mode": "DELETE",
+    "read_repetitions": 20,
+    "read_rounds": 11,
+    "synchronous": "FULL",
+    "warmup": 3,
+    "write_trials_per_configuration": 7
+  },
+  "experiment": "final_three_configuration_index_comparison",
+  "fk_access_path_report_sha256": "d4339d96ccb89983f4154a254efbf7a48c39047d8f7e8e87d9d2cc7021a61cd4",
+  "fk_candidate_summary": {
+    "IX-05": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 3,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 17.1850963051843,
+      "full_speedup_vs_baseline": 1.215532777098558,
+      "full_speedup_vs_reduced": 1.2075121208679267,
+      "median_full_speedup_vs_reduced": 1.2130060607765105,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 1.0066422987330896,
+      "sum_median_ms": {
+        "baseline": 6.795515,
+        "full": 5.590565,
+        "reduced": 6.750675
+      }
+    },
+    "IX-07": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 3,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 50.11036982533419,
+      "full_speedup_vs_baseline": 1.9678353311490988,
+      "full_speedup_vs_reduced": 2.00442455977115,
+      "median_full_speedup_vs_reduced": 2.013000058230944,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 0.9817457691566955,
+      "sum_median_ms": {
+        "baseline": 1.988045,
+        "full": 1.01027,
+        "reduced": 2.02501
+      }
+    },
+    "IX-09": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 2,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 8.531595576619267,
+      "full_speedup_vs_baseline": 1.110881786543925,
+      "full_speedup_vs_reduced": 1.0932736897555246,
+      "median_full_speedup_vs_reduced": 1.122430881585811,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 1.0161058451816745,
+      "sum_median_ms": {
+        "baseline": 0.643195,
+        "full": 0.578995,
+        "reduced": 0.633
+      }
+    },
+    "IX-11": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 1,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 9.375428804449705,
+      "full_speedup_vs_baseline": 1.0895277619019184,
+      "full_speedup_vs_reduced": 1.103453497001595,
+      "median_full_speedup_vs_reduced": 1.1086896671641575,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 0.9873798622800898,
+      "sum_median_ms": {
+        "baseline": 2.554485,
+        "full": 2.34458,
+        "reduced": 2.587135
+      }
+    },
+    "IX-12": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 3,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 61.41371867213581,
+      "full_speedup_vs_baseline": 2.508413450728926,
+      "full_speedup_vs_reduced": 2.5915946434513586,
+      "median_full_speedup_vs_reduced": 2.611393087021862,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 0.9679034709642493,
+      "sum_median_ms": {
+        "baseline": 1.394565,
+        "full": 0.555955,
+        "reduced": 1.44081
+      }
+    },
+    "IX-13": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 3,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 29.330116859816712,
+      "full_speedup_vs_baseline": 1.4639518328558931,
+      "full_speedup_vs_reduced": 1.4150299329296534,
+      "median_full_speedup_vs_reduced": 1.409954116747387,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 1.0345730495078311,
+      "sum_median_ms": {
+        "baseline": 2.1336,
+        "full": 1.457425,
+        "reduced": 2.0623
+      }
+    },
+    "IX-17": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 3,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 35.92370821164609,
+      "full_speedup_vs_baseline": 2.476714282076745,
+      "full_speedup_vs_reduced": 1.5606396251877883,
+      "median_full_speedup_vs_reduced": 1.553653340017546,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 1.5869866701473299,
+      "sum_median_ms": {
+        "baseline": 1.45902,
+        "full": 0.5890949999999999,
+        "reduced": 0.919365
+      }
+    },
+    "IX-20": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 3,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 45.223096594555635,
+      "full_speedup_vs_baseline": 1.7799242936325537,
+      "full_speedup_vs_reduced": 1.8255869496642785,
+      "median_full_speedup_vs_reduced": 1.895830814086286,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 0.9749874110131418,
+      "sum_median_ms": {
+        "baseline": 1.974915,
+        "full": 1.10955,
+        "reduced": 2.02558
+      }
+    },
+    "IX-21": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 2,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 9.92126833402579,
+      "full_speedup_vs_baseline": 1.1208433803361673,
+      "full_speedup_vs_reduced": 1.1101399647900836,
+      "median_full_speedup_vs_reduced": 1.1135367524304134,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 1.0096415009688509,
+      "sum_median_ms": {
+        "baseline": 7.30253,
+        "full": 6.51521,
+        "reduced": 7.232795
+      }
+    },
+    "IX-22": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 0,
+      "full_faster_than_reduced": 3,
+      "full_latency_reduction_vs_reduced_percent": 8.434754067874106,
+      "full_speedup_vs_baseline": 1.096461307031537,
+      "full_speedup_vs_reduced": 1.0921174183721025,
+      "median_full_speedup_vs_reduced": 1.0961078524985224,
+      "queries": 3,
+      "reduced_speedup_vs_baseline": 1.0039774923340288,
+      "sum_median_ms": {
+        "baseline": 7.234204999999999,
+        "full": 6.597775,
+        "reduced": 7.205545
+      }
+    }
+  },
+  "foreign_key_lookup_cases": 30,
+  "limitations": [
+    "Synthetic operational and computational records",
+    "Warm-cache read timing includes Python retrieval",
+    "Three parameter sets per FK-support relationship",
+    "Timing comparisons are descriptive",
+    "Workload frequencies are not measured application frequencies",
+    "Insert-only write workloads",
+    "No concurrent transaction benchmarking",
+    "No finalized cross-table triggers",
+    "No individual index ablation beyond full versus reduced",
+    "No production performance guarantees"
+  ],
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python_version": "3.12.5",
+  "read_results": [
+    {
+      "full_latency_reduction_vs_reduced_percent": 3.15583033443656,
+      "full_speedup_vs_baseline": 1.6076224593603814,
+      "full_speedup_vs_reduced": 1.0325866837966058,
+      "plans": {
+        "baseline": [
+          "SEARCH historical_demand USING INDEX sqlite_autoindex_historical_demand_1 (ANY(community_id) AND date>? AND date<?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH historical_demand USING INDEX idx_historical_demand_service_type_date (service_type=? AND date>? AND date<?)"
+        ],
+        "reduced": [
+          "SEARCH historical_demand USING INDEX idx_historical_demand_service_type_date (service_type=? AND date>? AND date<?)"
+        ]
+      },
+      "query_id": "QP-01",
+      "reduced_speedup_vs_baseline": 1.5568886221246714,
+      "result_count": 7300,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 47.247575,
+          "mean_ms": 40.10742727272727,
+          "median_ms": 41.2684,
+          "minimum_ms": 31.56188,
+          "q1_ms": 38.139085,
+          "q3_ms": 41.986670000000004,
+          "samples_ms": [
+            38.8673,
+            42.38603,
+            47.247575,
+            36.000915,
+            41.2684,
+            41.593345,
+            40.98399,
+            42.379995,
+            41.4814,
+            37.41087,
+            31.56188
+          ]
+        },
+        "full": {
+          "maximum_ms": 30.962765,
+          "mean_ms": 25.881934545454545,
+          "median_ms": 25.670455,
+          "minimum_ms": 21.763255,
+          "q1_ms": 24.656242499999998,
+          "q3_ms": 27.012637499999997,
+          "samples_ms": [
+            25.196815,
+            30.962765,
+            26.37427,
+            23.957305,
+            25.37205,
+            27.26342,
+            27.18378,
+            25.670455,
+            26.841495,
+            21.763255,
+            24.115669999999998
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 33.173265,
+          "mean_ms": 27.397637727272727,
+          "median_ms": 26.50697,
+          "minimum_ms": 23.242595,
+          "q1_ms": 26.414360000000002,
+          "q3_ms": 28.3492775,
+          "samples_ms": [
+            27.25826,
+            33.173265,
+            29.257645,
+            26.36535,
+            25.94463,
+            26.50697,
+            26.46337,
+            26.463375,
+            28.511185,
+            23.242595,
+            28.18737
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 10.969310240048625,
+      "full_speedup_vs_baseline": 1.0318164580963216,
+      "full_speedup_vs_reduced": 1.12320819112628,
+      "plans": {
+        "baseline": [
+          "SCAN mobile_units"
+        ],
+        "full": [
+          "SEARCH mobile_units USING INDEX idx_mobile_units_community_id_status (community_id=? AND status=?)"
+        ],
+        "reduced": [
+          "SEARCH mobile_units USING INDEX idx_mobile_units_community_id_status (community_id=? AND status=?)"
+        ]
+      },
+      "query_id": "QP-02",
+      "reduced_speedup_vs_baseline": 0.9186333096998548,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.210065,
+          "mean_ms": 0.1420631818181818,
+          "median_ms": 0.136045,
+          "minimum_ms": 0.10616,
+          "q1_ms": 0.1190225,
+          "q3_ms": 0.14997749999999999,
+          "samples_ms": [
+            0.136045,
+            0.15205,
+            0.141525,
+            0.128215,
+            0.210065,
+            0.11821000000000001,
+            0.113125,
+            0.147905,
+            0.119835,
+            0.18956,
+            0.10616
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.228435,
+          "mean_ms": 0.1444109090909091,
+          "median_ms": 0.13185,
+          "minimum_ms": 0.108545,
+          "q1_ms": 0.12073500000000001,
+          "q3_ms": 0.15657,
+          "samples_ms": [
+            0.13065,
+            0.13776,
+            0.228435,
+            0.125755,
+            0.13185,
+            0.155385,
+            0.157755,
+            0.18486,
+            0.108545,
+            0.115715,
+            0.11180999999999999
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.20572,
+          "mean_ms": 0.14999363636363636,
+          "median_ms": 0.148095,
+          "minimum_ms": 0.10213,
+          "q1_ms": 0.12248,
+          "q3_ms": 0.1761875,
+          "samples_ms": [
+            0.108895,
+            0.131405,
+            0.20572,
+            0.1566,
+            0.19975,
+            0.17183,
+            0.180545,
+            0.116885,
+            0.10213,
+            0.148095,
+            0.128075
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -5.9033835769241705,
+      "full_speedup_vs_baseline": 1.048235071704432,
+      "full_speedup_vs_reduced": 0.9442568936181706,
+      "plans": {
+        "baseline": [
+          "SCAN unit_capabilities"
+        ],
+        "full": [
+          "SEARCH unit_capabilities USING COVERING INDEX idx_unit_capabilities_service_type_unit_id (service_type=?)"
+        ],
+        "reduced": [
+          "SEARCH unit_capabilities USING COVERING INDEX idx_unit_capabilities_service_type_unit_id (service_type=?)"
+        ]
+      },
+      "query_id": "QP-03",
+      "reduced_speedup_vs_baseline": 1.1101164087749906,
+      "result_count": 6,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.27475499999999997,
+          "mean_ms": 0.18254136363636364,
+          "median_ms": 0.194065,
+          "minimum_ms": 0.12431,
+          "q1_ms": 0.1421175,
+          "q3_ms": 0.20515,
+          "samples_ms": [
+            0.20244,
+            0.194065,
+            0.20924500000000001,
+            0.14139,
+            0.142845,
+            0.12431,
+            0.1995,
+            0.137785,
+            0.20786,
+            0.27475499999999997,
+            0.17376
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.350945,
+          "mean_ms": 0.20299136363636364,
+          "median_ms": 0.185135,
+          "minimum_ms": 0.114725,
+          "q1_ms": 0.174255,
+          "q3_ms": 0.22364499999999998,
+          "samples_ms": [
+            0.17626,
+            0.350945,
+            0.114725,
+            0.149665,
+            0.19603,
+            0.1822,
+            0.17225000000000001,
+            0.20298,
+            0.24431,
+            0.258405,
+            0.185135
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.24917999999999998,
+          "mean_ms": 0.18027454545454547,
+          "median_ms": 0.174815,
+          "minimum_ms": 0.120975,
+          "q1_ms": 0.15083000000000002,
+          "q3_ms": 0.203205,
+          "samples_ms": [
+            0.133495,
+            0.212395,
+            0.120975,
+            0.174815,
+            0.16444,
+            0.13722,
+            0.194015,
+            0.16658,
+            0.237645,
+            0.24917999999999998,
+            0.19226
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -15.901181034974599,
+      "full_speedup_vs_baseline": 1.5993895835384466,
+      "full_speedup_vs_reduced": 0.862803977552427,
+      "plans": {
+        "baseline": [
+          "SCAN service_requests",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH service_requests USING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=? AND status=? AND priority=?)"
+        ],
+        "reduced": [
+          "SEARCH service_requests USING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=? AND status=? AND priority=?)"
+        ]
+      },
+      "query_id": "QP-04",
+      "reduced_speedup_vs_baseline": 1.8537114166714213,
+      "result_count": 3,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.563345,
+          "mean_ms": 0.3642431818181818,
+          "median_ms": 0.3249,
+          "minimum_ms": 0.271375,
+          "q1_ms": 0.296215,
+          "q3_ms": 0.39288,
+          "samples_ms": [
+            0.52462,
+            0.343225,
+            0.271375,
+            0.30991,
+            0.29111,
+            0.295155,
+            0.297275,
+            0.38759,
+            0.3249,
+            0.39817,
+            0.563345
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.298225,
+          "mean_ms": 0.20634272727272726,
+          "median_ms": 0.20314,
+          "minimum_ms": 0.14657,
+          "q1_ms": 0.17963,
+          "q3_ms": 0.22673,
+          "samples_ms": [
+            0.298225,
+            0.240425,
+            0.18993,
+            0.17215,
+            0.20314,
+            0.17402,
+            0.18524000000000002,
+            0.14657,
+            0.20378,
+            0.243255,
+            0.213035
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.22339,
+          "mean_ms": 0.18454227272727272,
+          "median_ms": 0.17527,
+          "minimum_ms": 0.158505,
+          "q1_ms": 0.16791250000000002,
+          "q3_ms": 0.201005,
+          "samples_ms": [
+            0.158505,
+            0.18883,
+            0.171355,
+            0.16922500000000001,
+            0.17903,
+            0.1666,
+            0.16627,
+            0.21318,
+            0.17527,
+            0.21831,
+            0.22339
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 4.266182560844156,
+      "full_speedup_vs_baseline": 1.091822222222222,
+      "full_speedup_vs_reduced": 1.044562962962963,
+      "plans": {
+        "baseline": [
+          "SEARCH travel_matrix USING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=? AND destination_id=?)"
+        ],
+        "full": [
+          "SEARCH travel_matrix USING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=? AND destination_id=?)"
+        ],
+        "reduced": [
+          "SEARCH travel_matrix USING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=? AND destination_id=?)"
+        ]
+      },
+      "query_id": "QP-05",
+      "reduced_speedup_vs_baseline": 1.0452430929823564,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.2827,
+          "mean_ms": 0.19951136363636363,
+          "median_ms": 0.184245,
+          "minimum_ms": 0.162555,
+          "q1_ms": 0.172995,
+          "q3_ms": 0.2219275,
+          "samples_ms": [
+            0.238875,
+            0.179585,
+            0.21861,
+            0.165045,
+            0.184245,
+            0.162555,
+            0.177305,
+            0.225245,
+            0.191775,
+            0.168685,
+            0.2827
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.40875,
+          "mean_ms": 0.18852409090909092,
+          "median_ms": 0.16875,
+          "minimum_ms": 0.1096,
+          "q1_ms": 0.159865,
+          "q3_ms": 0.1847875,
+          "samples_ms": [
+            0.40875,
+            0.1892,
+            0.159035,
+            0.19767,
+            0.166355,
+            0.16875,
+            0.178075,
+            0.180375,
+            0.1096,
+            0.15526,
+            0.160695
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.590835,
+          "mean_ms": 0.21208863636363637,
+          "median_ms": 0.17627,
+          "minimum_ms": 0.10694,
+          "q1_ms": 0.16245500000000002,
+          "q3_ms": 0.19648,
+          "samples_ms": [
+            0.590835,
+            0.174,
+            0.153195,
+            0.199865,
+            0.162195,
+            0.193095,
+            0.17627,
+            0.18236,
+            0.162715,
+            0.231505,
+            0.10694
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -1.168009366375844,
+      "full_speedup_vs_baseline": 0.9423013336272457,
+      "full_speedup_vs_reduced": 0.988454755869062,
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=? AND community_id=? AND forecast_date=? AND service_type=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=? AND community_id=? AND forecast_date=? AND service_type=?)"
+        ],
+        "reduced": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=? AND community_id=? AND forecast_date=? AND service_type=?)"
+        ]
+      },
+      "query_id": "QP-06",
+      "reduced_speedup_vs_baseline": 0.9533075014634963,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.23657,
+          "mean_ms": 0.18396772727272726,
+          "median_ms": 0.17099,
+          "minimum_ms": 0.14978,
+          "q1_ms": 0.1672325,
+          "q3_ms": 0.1983575,
+          "samples_ms": [
+            0.17099,
+            0.16726,
+            0.18308,
+            0.23657,
+            0.170335,
+            0.221935,
+            0.213635,
+            0.18151,
+            0.167205,
+            0.14978,
+            0.161345
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.387955,
+          "mean_ms": 0.20186045454545454,
+          "median_ms": 0.18146,
+          "minimum_ms": 0.16046,
+          "q1_ms": 0.16812,
+          "q3_ms": 0.20345249999999998,
+          "samples_ms": [
+            0.197745,
+            0.205165,
+            0.16661,
+            0.20174,
+            0.172815,
+            0.387955,
+            0.210905,
+            0.18146,
+            0.16963,
+            0.16598,
+            0.16046
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.52132,
+          "mean_ms": 0.21970772727272728,
+          "median_ms": 0.179365,
+          "minimum_ms": 0.163995,
+          "q1_ms": 0.1704025,
+          "q3_ms": 0.20401249999999999,
+          "samples_ms": [
+            0.163995,
+            0.207315,
+            0.179365,
+            0.20071,
+            0.17204,
+            0.52132,
+            0.25709,
+            0.177415,
+            0.1682,
+            0.168765,
+            0.20057
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 22.251141403953977,
+      "full_speedup_vs_baseline": 1.9214149219589083,
+      "full_speedup_vs_reduced": 1.2861925153083287,
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_community_id_created_at (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_community_id_created_at (community_id=?)"
+        ]
+      },
+      "query_id": "QP-07",
+      "reduced_speedup_vs_baseline": 1.4938781707171596,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.84726,
+          "mean_ms": 0.6920940909090909,
+          "median_ms": 0.68876,
+          "minimum_ms": 0.52347,
+          "q1_ms": 0.5891649999999999,
+          "q3_ms": 0.77992,
+          "samples_ms": [
+            0.84726,
+            0.77502,
+            0.828065,
+            0.574025,
+            0.68876,
+            0.52347,
+            0.555795,
+            0.604305,
+            0.66043,
+            0.78482,
+            0.771085
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.697055,
+          "mean_ms": 0.41383545454545456,
+          "median_ms": 0.358465,
+          "minimum_ms": 0.27616,
+          "q1_ms": 0.29344000000000003,
+          "q3_ms": 0.4942525,
+          "samples_ms": [
+            0.697055,
+            0.54323,
+            0.479745,
+            0.296715,
+            0.28713,
+            0.27616,
+            0.290165,
+            0.358465,
+            0.472885,
+            0.34188,
+            0.50876
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.5421549999999999,
+          "mean_ms": 0.4405036363636364,
+          "median_ms": 0.461055,
+          "minimum_ms": 0.273095,
+          "q1_ms": 0.3883225,
+          "q3_ms": 0.49774,
+          "samples_ms": [
+            0.54069,
+            0.461055,
+            0.5139,
+            0.346525,
+            0.477185,
+            0.43012,
+            0.340385,
+            0.273095,
+            0.5421549999999999,
+            0.48158,
+            0.43885
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -8.834035979789512,
+      "full_speedup_vs_baseline": 1.1666863800343013,
+      "full_speedup_vs_reduced": 0.9188302087645633,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_planning_date_status_created_at (planning_date=? AND status=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_planning_date_status_created_at (planning_date=? AND status=?)"
+        ]
+      },
+      "query_id": "QP-08",
+      "reduced_speedup_vs_baseline": 1.2697518746178353,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.275135,
+          "mean_ms": 0.20174227272727274,
+          "median_ms": 0.197275,
+          "minimum_ms": 0.119145,
+          "q1_ms": 0.17953000000000002,
+          "q3_ms": 0.225245,
+          "samples_ms": [
+            0.22231,
+            0.275135,
+            0.260515,
+            0.200965,
+            0.22818,
+            0.197275,
+            0.18892,
+            0.17014,
+            0.119145,
+            0.19492,
+            0.16166
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.27845,
+          "mean_ms": 0.17492681818181818,
+          "median_ms": 0.16909,
+          "minimum_ms": 0.10466500000000001,
+          "q1_ms": 0.153255,
+          "q3_ms": 0.193015,
+          "samples_ms": [
+            0.20156,
+            0.27845,
+            0.16629,
+            0.18447,
+            0.16909,
+            0.219315,
+            0.10466500000000001,
+            0.12372,
+            0.151655,
+            0.170125,
+            0.154855
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.219585,
+          "mean_ms": 0.16862954545454545,
+          "median_ms": 0.155365,
+          "minimum_ms": 0.11623,
+          "q1_ms": 0.147955,
+          "q3_ms": 0.1974625,
+          "samples_ms": [
+            0.19245500000000001,
+            0.218525,
+            0.219585,
+            0.178945,
+            0.121155,
+            0.14333,
+            0.11623,
+            0.154285,
+            0.20247,
+            0.155365,
+            0.15258
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 2.7159646564296147,
+      "full_speedup_vs_baseline": 1.3382773094423477,
+      "full_speedup_vs_reduced": 1.0279178864943035,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_unit_id_community_id (unit_id=? AND community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_unit_id_community_id (unit_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "QP-09",
+      "reduced_speedup_vs_baseline": 1.3019301707128765,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.482795,
+          "mean_ms": 0.3705872727272727,
+          "median_ms": 0.379415,
+          "minimum_ms": 0.27942,
+          "q1_ms": 0.3238775,
+          "q3_ms": 0.410755,
+          "samples_ms": [
+            0.407585,
+            0.33313,
+            0.403315,
+            0.379415,
+            0.27942,
+            0.42309,
+            0.334355,
+            0.304805,
+            0.314625,
+            0.482795,
+            0.413925
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.392625,
+          "mean_ms": 0.311345,
+          "median_ms": 0.28351,
+          "minimum_ms": 0.22800499999999999,
+          "q1_ms": 0.27363,
+          "q3_ms": 0.3645775,
+          "samples_ms": [
+            0.35583,
+            0.2759,
+            0.22800499999999999,
+            0.23658,
+            0.35901,
+            0.370145,
+            0.37353,
+            0.28351,
+            0.27136,
+            0.392625,
+            0.2783
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.37397,
+          "mean_ms": 0.30533954545454545,
+          "median_ms": 0.291425,
+          "minimum_ms": 0.23203,
+          "q1_ms": 0.2650775,
+          "q3_ms": 0.351035,
+          "samples_ms": [
+            0.36277,
+            0.26845,
+            0.232155,
+            0.23203,
+            0.35206,
+            0.35001,
+            0.261705,
+            0.291425,
+            0.37397,
+            0.28851,
+            0.34565
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 1.3306740627629376,
+      "full_speedup_vs_baseline": 1.0256774682584802,
+      "full_speedup_vs_reduced": 1.0134861979660161,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=? AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=? AND community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "QP-10",
+      "reduced_speedup_vs_baseline": 1.012029044220761,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.2168,
+          "mean_ms": 0.17341545454545454,
+          "median_ms": 0.162375,
+          "minimum_ms": 0.14042,
+          "q1_ms": 0.1471475,
+          "q3_ms": 0.1958025,
+          "samples_ms": [
+            0.14298,
+            0.199475,
+            0.190185,
+            0.16123,
+            0.14042,
+            0.2168,
+            0.162375,
+            0.19213,
+            0.151315,
+            0.207825,
+            0.142835
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.31272,
+          "mean_ms": 0.17575909090909092,
+          "median_ms": 0.15831,
+          "minimum_ms": 0.11813,
+          "q1_ms": 0.14506750000000002,
+          "q3_ms": 0.19735750000000002,
+          "samples_ms": [
+            0.153245,
+            0.203905,
+            0.15831,
+            0.20601,
+            0.15011,
+            0.160595,
+            0.31272,
+            0.13949,
+            0.140025,
+            0.19081,
+            0.11813
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.282945,
+          "mean_ms": 0.17045818181818181,
+          "median_ms": 0.160445,
+          "minimum_ms": 0.10281,
+          "q1_ms": 0.1532975,
+          "q3_ms": 0.1769925,
+          "samples_ms": [
+            0.16570000000000001,
+            0.151395,
+            0.282945,
+            0.17055,
+            0.141375,
+            0.183435,
+            0.157465,
+            0.20372,
+            0.1552,
+            0.160445,
+            0.10281
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 7.869894099848729,
+      "full_speedup_vs_baseline": 2.297907977273474,
+      "full_speedup_vs_reduced": 1.0854215245164045,
+      "plans": {
+        "baseline": [
+          "SCAN assignments",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_request_id_created_at (request_id=?)"
+        ],
+        "reduced": [
+          "SEARCH assignments USING INDEX idx_assignments_request_id_created_at (request_id=?)"
+        ]
+      },
+      "query_id": "QP-11",
+      "reduced_speedup_vs_baseline": 2.1170650529500756,
+      "result_count": 2,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.45137,
+          "mean_ms": 0.36057954545454546,
+          "median_ms": 0.349845,
+          "minimum_ms": 0.25095,
+          "q1_ms": 0.32028500000000004,
+          "q3_ms": 0.41130999999999995,
+          "samples_ms": [
+            0.32094,
+            0.397435,
+            0.349845,
+            0.39539,
+            0.45137,
+            0.425185,
+            0.28481,
+            0.34498,
+            0.31963,
+            0.25095,
+            0.42584
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.201125,
+          "mean_ms": 0.15593954545454544,
+          "median_ms": 0.152245,
+          "minimum_ms": 0.11197,
+          "q1_ms": 0.1379125,
+          "q3_ms": 0.17413499999999998,
+          "samples_ms": [
+            0.11197,
+            0.126865,
+            0.201125,
+            0.152245,
+            0.16977,
+            0.192535,
+            0.13279,
+            0.1785,
+            0.1439,
+            0.1626,
+            0.143035
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.327555,
+          "mean_ms": 0.16945045454545454,
+          "median_ms": 0.16525,
+          "minimum_ms": 0.106055,
+          "q1_ms": 0.1299325,
+          "q3_ms": 0.1848175,
+          "samples_ms": [
+            0.106055,
+            0.18675,
+            0.15355,
+            0.327555,
+            0.16567,
+            0.182885,
+            0.204165,
+            0.11565,
+            0.144215,
+            0.16525,
+            0.11221
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -18.32175708654027,
+      "full_speedup_vs_baseline": 2.417356814215453,
+      "full_speedup_vs_reduced": 0.8451531016976043,
+      "plans": {
+        "baseline": [
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_unit_capacity_periods_1 (unit_id=? AND period_date=?)",
+          "SCAN a"
+        ],
+        "full": [
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_unit_capacity_periods_1 (unit_id=? AND period_date=?)",
+          "SEARCH a USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=? AND capacity_period_date=?)"
+        ],
+        "reduced": [
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_unit_capacity_periods_1 (unit_id=? AND period_date=?)",
+          "SEARCH a USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=? AND capacity_period_date=?)"
+        ]
+      },
+      "query_id": "QP-12",
+      "reduced_speedup_vs_baseline": 2.860259057630937,
+      "result_count": 2,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.48181,
+          "mean_ms": 0.3694681818181818,
+          "median_ms": 0.380915,
+          "minimum_ms": 0.23969000000000001,
+          "q1_ms": 0.325885,
+          "q3_ms": 0.414215,
+          "samples_ms": [
+            0.43339500000000003,
+            0.478875,
+            0.387165,
+            0.36453,
+            0.23969000000000001,
+            0.250965,
+            0.380915,
+            0.29243,
+            0.48181,
+            0.35934,
+            0.395035
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.18736,
+          "mean_ms": 0.14838772727272728,
+          "median_ms": 0.157575,
+          "minimum_ms": 0.108985,
+          "q1_ms": 0.116345,
+          "q3_ms": 0.1731625,
+          "samples_ms": [
+            0.17831,
+            0.160655,
+            0.157575,
+            0.11224,
+            0.108985,
+            0.184895,
+            0.11963499999999999,
+            0.168015,
+            0.14154,
+            0.18736,
+            0.113055
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.191105,
+          "mean_ms": 0.13940045454545455,
+          "median_ms": 0.133175,
+          "minimum_ms": 0.11029,
+          "q1_ms": 0.11468,
+          "q3_ms": 0.15825,
+          "samples_ms": [
+            0.14341,
+            0.133975,
+            0.18101,
+            0.11567,
+            0.1105,
+            0.12749,
+            0.11029,
+            0.191105,
+            0.133175,
+            0.17309,
+            0.11369
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 3.9701074264362424,
+      "full_speedup_vs_baseline": 2.3871291342412455,
+      "full_speedup_vs_reduced": 1.041342412451362,
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_previous_assignment_id_request_id (previous_assignment_id=? AND request_id=?)"
+        ],
+        "reduced": [
+          "SEARCH assignments USING INDEX idx_assignments_previous_assignment_id_request_id (previous_assignment_id=? AND request_id=?)"
+        ]
+      },
+      "query_id": "QP-13",
+      "reduced_speedup_vs_baseline": 2.2923575432041106,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.700495,
+          "mean_ms": 0.41923,
+          "median_ms": 0.392635,
+          "minimum_ms": 0.340685,
+          "q1_ms": 0.37668,
+          "q3_ms": 0.416035,
+          "samples_ms": [
+            0.340685,
+            0.700495,
+            0.392635,
+            0.36815,
+            0.36293,
+            0.38744,
+            0.38521,
+            0.39794,
+            0.40912,
+            0.443975,
+            0.42295
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.205655,
+          "mean_ms": 0.16592681818181818,
+          "median_ms": 0.16448,
+          "minimum_ms": 0.139275,
+          "q1_ms": 0.14726,
+          "q3_ms": 0.178645,
+          "samples_ms": [
+            0.14245,
+            0.205655,
+            0.19673,
+            0.139275,
+            0.16448,
+            0.14098,
+            0.15207,
+            0.15379,
+            0.172475,
+            0.174555,
+            0.182735
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.19673,
+          "mean_ms": 0.17020181818181818,
+          "median_ms": 0.17128,
+          "minimum_ms": 0.129435,
+          "q1_ms": 0.16406500000000002,
+          "q3_ms": 0.17548249999999999,
+          "samples_ms": [
+            0.129435,
+            0.19673,
+            0.17293,
+            0.161235,
+            0.16452,
+            0.19223,
+            0.178035,
+            0.17,
+            0.16361,
+            0.172215,
+            0.17128
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 2.2405954938302552,
+      "full_speedup_vs_baseline": 2.809617497508752,
+      "full_speedup_vs_reduced": 1.022919487952577,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_unit_id_status_scheduled_start_at_scheduled_end_at (unit_id=? AND status=? AND scheduled_start_at<?)"
+        ],
+        "reduced": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_unit_id_status_scheduled_start_at_scheduled_end_at (unit_id=? AND status=? AND scheduled_start_at<?)"
+        ]
+      },
+      "query_id": "QP-14",
+      "reduced_speedup_vs_baseline": 2.746665334465704,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.67452,
+          "mean_ms": 0.5510004545454545,
+          "median_ms": 0.5498000000000001,
+          "minimum_ms": 0.42597,
+          "q1_ms": 0.5054325,
+          "q3_ms": 0.58319,
+          "samples_ms": [
+            0.537555,
+            0.57896,
+            0.5212,
+            0.67452,
+            0.5874199999999999,
+            0.48527,
+            0.653765,
+            0.489665,
+            0.5498000000000001,
+            0.42597,
+            0.55688
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.235275,
+          "mean_ms": 0.1955709090909091,
+          "median_ms": 0.195685,
+          "minimum_ms": 0.144045,
+          "q1_ms": 0.188925,
+          "q3_ms": 0.2074225,
+          "samples_ms": [
+            0.195685,
+            0.235275,
+            0.21366,
+            0.196195,
+            0.201185,
+            0.215535,
+            0.19021,
+            0.18764,
+            0.144045,
+            0.17926,
+            0.19259
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.27019,
+          "mean_ms": 0.20600681818181818,
+          "median_ms": 0.20017000000000001,
+          "minimum_ms": 0.152555,
+          "q1_ms": 0.19212,
+          "q3_ms": 0.2202225,
+          "samples_ms": [
+            0.2002,
+            0.239025,
+            0.19755,
+            0.192065,
+            0.237675,
+            0.27019,
+            0.1817,
+            0.20277,
+            0.192175,
+            0.20017000000000001,
+            0.152555
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 11.595770247536652,
+      "full_speedup_vs_baseline": 2.7008971047981514,
+      "full_speedup_vs_reduced": 1.131167595487291,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_previous_deployment_id_unit_id (previous_deployment_id=? AND unit_id=?)"
+        ],
+        "reduced": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_previous_deployment_id_unit_id (previous_deployment_id=? AND unit_id=?)"
+        ]
+      },
+      "query_id": "QP-15",
+      "reduced_speedup_vs_baseline": 2.3877072819033884,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.527575,
+          "mean_ms": 0.3830209090909091,
+          "median_ms": 0.39741,
+          "minimum_ms": 0.24749,
+          "q1_ms": 0.36917500000000003,
+          "q3_ms": 0.410675,
+          "samples_ms": [
+            0.39741,
+            0.42169,
+            0.40311,
+            0.37597,
+            0.268145,
+            0.38961,
+            0.24749,
+            0.36238,
+            0.41824,
+            0.527575,
+            0.40161
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.207035,
+          "mean_ms": 0.15010136363636364,
+          "median_ms": 0.14714,
+          "minimum_ms": 0.11222,
+          "q1_ms": 0.13135,
+          "q3_ms": 0.1680075,
+          "samples_ms": [
+            0.155715,
+            0.11729,
+            0.14714,
+            0.139465,
+            0.207035,
+            0.123235,
+            0.11222,
+            0.167695,
+            0.16832,
+            0.169805,
+            0.14319500000000002
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.20372,
+          "mean_ms": 0.15933318181818182,
+          "median_ms": 0.16644,
+          "minimum_ms": 0.11387,
+          "q1_ms": 0.13275,
+          "q3_ms": 0.1825775,
+          "samples_ms": [
+            0.20372,
+            0.116145,
+            0.12467,
+            0.11387,
+            0.166495,
+            0.14083,
+            0.192735,
+            0.16644,
+            0.201595,
+            0.17242,
+            0.153745
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 4.298089003504602,
+      "full_speedup_vs_baseline": 2.5127478753541075,
+      "full_speedup_vs_reduced": 1.044911213984661,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_assignments"
+        ],
+        "full": [
+          "SEARCH deployment_assignments USING INDEX idx_deployment_assignments_assignment_id (assignment_id=?)"
+        ],
+        "reduced": [
+          "SEARCH deployment_assignments USING INDEX idx_deployment_assignments_assignment_id (assignment_id=?)"
+        ]
+      },
+      "query_id": "QP-16",
+      "reduced_speedup_vs_baseline": 2.4047477352377173,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.462165,
+          "mean_ms": 0.3583281818181818,
+          "median_ms": 0.36367,
+          "minimum_ms": 0.24182,
+          "q1_ms": 0.32591749999999997,
+          "q3_ms": 0.39549,
+          "samples_ms": [
+            0.376335,
+            0.462165,
+            0.36367,
+            0.36558,
+            0.272705,
+            0.441475,
+            0.414645,
+            0.35137999999999997,
+            0.24182,
+            0.3509,
+            0.300935
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.20027,
+          "mean_ms": 0.15509772727272728,
+          "median_ms": 0.14473,
+          "minimum_ms": 0.115345,
+          "q1_ms": 0.1344375,
+          "q3_ms": 0.183095,
+          "samples_ms": [
+            0.16099,
+            0.14473,
+            0.141275,
+            0.17972,
+            0.18647,
+            0.20027,
+            0.190785,
+            0.138785,
+            0.13009,
+            0.115345,
+            0.117615
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.24184,
+          "mean_ms": 0.16554636363636363,
+          "median_ms": 0.15123,
+          "minimum_ms": 0.10866,
+          "q1_ms": 0.1229275,
+          "q3_ms": 0.21108,
+          "samples_ms": [
+            0.15123,
+            0.18573,
+            0.240265,
+            0.24184,
+            0.23643,
+            0.152355,
+            0.123695,
+            0.12215999999999999,
+            0.14189,
+            0.116755,
+            0.10866
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -24.10410472575213,
+      "full_speedup_vs_baseline": 1.0636601898629925,
+      "full_speedup_vs_reduced": 0.8057751209839683,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_processing_status_priority_occurred_at (processing_status=? AND priority=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_processing_status_priority_occurred_at (processing_status=? AND priority=?)"
+        ]
+      },
+      "query_id": "QP-17",
+      "reduced_speedup_vs_baseline": 1.3200459559537023,
+      "result_count": 720,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 3.3359550000000002,
+          "mean_ms": 2.5882377272727273,
+          "median_ms": 2.550705,
+          "minimum_ms": 2.24499,
+          "q1_ms": 2.4257425,
+          "q3_ms": 2.6377775,
+          "samples_ms": [
+            2.56469,
+            2.59392,
+            3.3359550000000002,
+            2.4923,
+            2.403735,
+            2.40233,
+            2.752605,
+            2.550705,
+            2.681635,
+            2.44775,
+            2.24499
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.66841,
+          "mean_ms": 2.2949863636363634,
+          "median_ms": 2.3980449999999998,
+          "minimum_ms": 1.71618,
+          "q1_ms": 2.0850825,
+          "q3_ms": 2.5230875,
+          "samples_ms": [
+            2.13105,
+            2.638725,
+            2.66841,
+            2.3980449999999998,
+            1.9681899999999999,
+            2.21898,
+            2.54181,
+            2.41998,
+            2.039115,
+            2.504365,
+            1.71618
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 2.690495,
+          "mean_ms": 2.014902727272727,
+          "median_ms": 1.932285,
+          "minimum_ms": 1.65124,
+          "q1_ms": 1.79671,
+          "q3_ms": 2.080845,
+          "samples_ms": [
+            1.828,
+            2.007495,
+            2.690495,
+            2.076075,
+            1.932285,
+            1.65124,
+            2.085615,
+            2.49712,
+            1.76542,
+            1.902285,
+            1.7279
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -0.2422298795673905,
+      "full_speedup_vs_baseline": 3.1850452658089994,
+      "full_speedup_vs_reduced": 0.9975835545572119,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_request_id_occurred_at (request_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_request_id_occurred_at (request_id=?)"
+        ]
+      },
+      "query_id": "QP-18",
+      "reduced_speedup_vs_baseline": 3.1927603971205354,
+      "result_count": 3,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.632485,
+          "mean_ms": 0.4906490909090909,
+          "median_ms": 0.467915,
+          "minimum_ms": 0.340305,
+          "q1_ms": 0.4258825,
+          "q3_ms": 0.5789875,
+          "samples_ms": [
+            0.607925,
+            0.5756,
+            0.340305,
+            0.582375,
+            0.632485,
+            0.448355,
+            0.342315,
+            0.40341,
+            0.467915,
+            0.53576,
+            0.460695
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.19622499999999998,
+          "mean_ms": 0.1520809090909091,
+          "median_ms": 0.14690999999999999,
+          "minimum_ms": 0.117695,
+          "q1_ms": 0.1420025,
+          "q3_ms": 0.16249750000000002,
+          "samples_ms": [
+            0.142185,
+            0.13441999999999998,
+            0.17893,
+            0.17765,
+            0.19622499999999998,
+            0.117695,
+            0.1426,
+            0.147345,
+            0.14711,
+            0.14182,
+            0.14690999999999999
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.185965,
+          "mean_ms": 0.15015499999999998,
+          "median_ms": 0.146555,
+          "minimum_ms": 0.107505,
+          "q1_ms": 0.13721499999999998,
+          "q3_ms": 0.16632249999999998,
+          "samples_ms": [
+            0.185965,
+            0.17244,
+            0.13363,
+            0.14568,
+            0.160205,
+            0.107505,
+            0.136865,
+            0.15176499999999998,
+            0.17353,
+            0.137565,
+            0.146555
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -1.7753936667243453,
+      "full_speedup_vs_baseline": 2.921313928182807,
+      "full_speedup_vs_reduced": 0.9825557671381936,
+      "plans": {
+        "baseline": [
+          "SCAN oversight_decisions",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_assignment_id_decided_at (assignment_id=?)"
+        ],
+        "reduced": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_assignment_id_decided_at (assignment_id=?)"
+        ]
+      },
+      "query_id": "QP-19",
+      "reduced_speedup_vs_baseline": 2.973178750648901,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.49272,
+          "mean_ms": 0.4406281818181818,
+          "median_ms": 0.42955,
+          "minimum_ms": 0.386375,
+          "q1_ms": 0.410765,
+          "q3_ms": 0.47638749999999996,
+          "samples_ms": [
+            0.386375,
+            0.42094,
+            0.46362,
+            0.49272,
+            0.391915,
+            0.489155,
+            0.4922,
+            0.42955,
+            0.429425,
+            0.40059,
+            0.45042
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.179785,
+          "mean_ms": 0.14697272727272728,
+          "median_ms": 0.14704,
+          "minimum_ms": 0.12274499999999999,
+          "q1_ms": 0.132075,
+          "q3_ms": 0.15442,
+          "samples_ms": [
+            0.12828,
+            0.179785,
+            0.12274499999999999,
+            0.14704,
+            0.143485,
+            0.15205,
+            0.170325,
+            0.13175,
+            0.15438,
+            0.1324,
+            0.15446
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.18125,
+          "mean_ms": 0.15179045454545453,
+          "median_ms": 0.144475,
+          "minimum_ms": 0.13693,
+          "q1_ms": 0.141415,
+          "q3_ms": 0.16036,
+          "samples_ms": [
+            0.15041,
+            0.18125,
+            0.144475,
+            0.168325,
+            0.14184,
+            0.13693,
+            0.13977,
+            0.152395,
+            0.144435,
+            0.168875,
+            0.14099
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 11.675452825087874,
+      "full_speedup_vs_baseline": 3.806136894058232,
+      "full_speedup_vs_reduced": 1.132188085855301,
+      "plans": {
+        "baseline": [
+          "SCAN audit_logs",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_correlation_id_created_at_audit_id (correlation_id=?)"
+        ],
+        "reduced": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_correlation_id_created_at_audit_id (correlation_id=?)"
+        ]
+      },
+      "query_id": "QP-20",
+      "reduced_speedup_vs_baseline": 3.361753176534198,
+      "result_count": 3,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.61876,
+          "mean_ms": 0.48913,
+          "median_ms": 0.497405,
+          "minimum_ms": 0.34152,
+          "q1_ms": 0.4325375,
+          "q3_ms": 0.549655,
+          "samples_ms": [
+            0.61876,
+            0.54763,
+            0.55281,
+            0.55168,
+            0.533875,
+            0.497405,
+            0.443085,
+            0.41589,
+            0.34152,
+            0.455785,
+            0.42199
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.16411,
+          "mean_ms": 0.12994227272727274,
+          "median_ms": 0.130685,
+          "minimum_ms": 0.104205,
+          "q1_ms": 0.1110975,
+          "q3_ms": 0.1463475,
+          "samples_ms": [
+            0.152825,
+            0.16411,
+            0.130685,
+            0.104205,
+            0.154135,
+            0.13987,
+            0.11404,
+            0.111885,
+            0.11031,
+            0.139245,
+            0.108055
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.19661499999999998,
+          "mean_ms": 0.1456940909090909,
+          "median_ms": 0.14796,
+          "minimum_ms": 0.10718,
+          "q1_ms": 0.117145,
+          "q3_ms": 0.16721,
+          "samples_ms": [
+            0.14796,
+            0.169765,
+            0.11617,
+            0.10718,
+            0.16065,
+            0.165635,
+            0.19661499999999998,
+            0.11812,
+            0.144255,
+            0.1075,
+            0.168785
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 0.5210237659963424,
+      "full_speedup_vs_baseline": 4.296839106863916,
+      "full_speedup_vs_reduced": 1.005237526417348,
+      "plans": {
+        "baseline": [
+          "SCAN audit_logs",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_entity_type_entity_id_created_at_audit_id (entity_type=? AND entity_id=?)"
+        ],
+        "reduced": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_entity_type_entity_id_created_at_audit_id (entity_type=? AND entity_id=?)"
+        ]
+      },
+      "query_id": "QP-21",
+      "reduced_speedup_vs_baseline": 4.274451553930531,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.71481,
+          "mean_ms": 0.4847322727272727,
+          "median_ms": 0.467625,
+          "minimum_ms": 0.381285,
+          "q1_ms": 0.4036475,
+          "q3_ms": 0.5108874999999999,
+          "samples_ms": [
+            0.6427,
+            0.48555,
+            0.38248,
+            0.47818,
+            0.71481,
+            0.398495,
+            0.381285,
+            0.536225,
+            0.467625,
+            0.4088,
+            0.435905
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.17164000000000001,
+          "mean_ms": 0.12637454545454546,
+          "median_ms": 0.10883,
+          "minimum_ms": 0.10043,
+          "q1_ms": 0.10636999999999999,
+          "q3_ms": 0.14544249999999997,
+          "samples_ms": [
+            0.163755,
+            0.133245,
+            0.1561,
+            0.10618999999999999,
+            0.17164000000000001,
+            0.10724,
+            0.101355,
+            0.10883,
+            0.10043,
+            0.134785,
+            0.10655
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.181855,
+          "mean_ms": 0.12850272727272727,
+          "median_ms": 0.1094,
+          "minimum_ms": 0.10085,
+          "q1_ms": 0.1038975,
+          "q3_ms": 0.15096500000000002,
+          "samples_ms": [
+            0.14913,
+            0.1094,
+            0.10701,
+            0.17421999999999999,
+            0.181855,
+            0.1022,
+            0.12827,
+            0.10374,
+            0.10085,
+            0.104055,
+            0.1528
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 17.75022869941013,
+      "full_speedup_vs_baseline": 1.0770115824192683,
+      "full_speedup_vs_reduced": 1.2158088517296926,
+      "plans": {
+        "baseline": [
+          "SCAN schema_migrations"
+        ],
+        "full": [
+          "SCAN schema_migrations"
+        ],
+        "reduced": [
+          "SCAN schema_migrations"
+        ]
+      },
+      "query_id": "QP-22",
+      "reduced_speedup_vs_baseline": 0.8858395634207122,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.18941,
+          "mean_ms": 0.141085,
+          "median_ms": 0.14041,
+          "minimum_ms": 0.100235,
+          "q1_ms": 0.12365,
+          "q3_ms": 0.156115,
+          "samples_ms": [
+            0.13999,
+            0.15623499999999998,
+            0.13393,
+            0.148745,
+            0.18941,
+            0.100495,
+            0.100235,
+            0.17312,
+            0.14041,
+            0.155995,
+            0.11337
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.17695,
+          "mean_ms": 0.13433136363636364,
+          "median_ms": 0.13036999999999999,
+          "minimum_ms": 0.10079,
+          "q1_ms": 0.11791,
+          "q3_ms": 0.1500975,
+          "samples_ms": [
+            0.12084,
+            0.11562,
+            0.1202,
+            0.16071,
+            0.13565,
+            0.10079,
+            0.17534,
+            0.13036999999999999,
+            0.139485,
+            0.17695,
+            0.10169
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.183805,
+          "mean_ms": 0.14868863636363636,
+          "median_ms": 0.158505,
+          "minimum_ms": 0.09841,
+          "q1_ms": 0.1259275,
+          "q3_ms": 0.16921999999999998,
+          "samples_ms": [
+            0.114785,
+            0.157425,
+            0.183805,
+            0.158505,
+            0.164295,
+            0.13707,
+            0.174475,
+            0.1707,
+            0.108365,
+            0.09841,
+            0.16774
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -1.034017591727876,
+      "full_speedup_vs_baseline": 1.3482518834468133,
+      "full_speedup_vs_reduced": 0.9897656490717189,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_community_id_occurred_at (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_community_id_occurred_at (community_id=?)"
+        ]
+      },
+      "query_id": "QP-18/community_id",
+      "reduced_speedup_vs_baseline": 1.3621930451024558,
+      "result_count": 270,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.49495,
+          "mean_ms": 1.1518636363636363,
+          "median_ms": 1.11582,
+          "minimum_ms": 0.90974,
+          "q1_ms": 1.0602624999999999,
+          "q3_ms": 1.23555,
+          "samples_ms": [
+            1.311725,
+            1.230495,
+            1.49495,
+            1.068245,
+            1.240605,
+            0.90974,
+            0.99413,
+            1.10696,
+            1.05228,
+            1.14555,
+            1.11582
+          ]
+        },
+        "full": {
+          "maximum_ms": 1.093815,
+          "mean_ms": 0.8436236363636364,
+          "median_ms": 0.827605,
+          "minimum_ms": 0.668525,
+          "q1_ms": 0.716065,
+          "q3_ms": 0.9457774999999999,
+          "samples_ms": [
+            0.8505,
+            0.968015,
+            0.827605,
+            0.92354,
+            0.776885,
+            0.71209,
+            0.668525,
+            0.695715,
+            0.72004,
+            1.04313,
+            1.093815
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 1.028985,
+          "mean_ms": 0.790415,
+          "median_ms": 0.819135,
+          "minimum_ms": 0.63986,
+          "q1_ms": 0.67135,
+          "q3_ms": 0.872275,
+          "samples_ms": [
+            0.884565,
+            0.88721,
+            0.819135,
+            0.859985,
+            0.85179,
+            0.64449,
+            0.64527,
+            0.69743,
+            0.735845,
+            1.028985,
+            0.63986
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -3.066836880786483,
+      "full_speedup_vs_baseline": 1.4010811874540583,
+      "full_speedup_vs_reduced": 0.9702441932477875,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_unit_id_occurred_at (unit_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_unit_id_occurred_at (unit_id=?)"
+        ]
+      },
+      "query_id": "QP-18/unit_id",
+      "reduced_speedup_vs_baseline": 1.4440500620406604,
+      "result_count": 270,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.52286,
+          "mean_ms": 1.2367831818181818,
+          "median_ms": 1.210345,
+          "minimum_ms": 1.00137,
+          "q1_ms": 1.09905,
+          "q3_ms": 1.3592925,
+          "samples_ms": [
+            1.0667,
+            1.00137,
+            1.3692549999999999,
+            1.110415,
+            1.34933,
+            1.14773,
+            1.087685,
+            1.21815,
+            1.52286,
+            1.520775,
+            1.210345
+          ]
+        },
+        "full": {
+          "maximum_ms": 1.13883,
+          "mean_ms": 0.8682209090909091,
+          "median_ms": 0.863865,
+          "minimum_ms": 0.69034,
+          "q1_ms": 0.7555175000000001,
+          "q3_ms": 0.911685,
+          "samples_ms": [
+            0.69034,
+            0.844655,
+            0.88231,
+            0.93045,
+            0.71491,
+            0.863865,
+            0.76228,
+            0.8929199999999999,
+            0.7487550000000001,
+            1.13883,
+            1.081115
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 1.06407,
+          "mean_ms": 0.8607109090909091,
+          "median_ms": 0.83816,
+          "minimum_ms": 0.62171,
+          "q1_ms": 0.7708200000000001,
+          "q3_ms": 1.0002875,
+          "samples_ms": [
+            1.06407,
+            0.9635050000000001,
+            0.83816,
+            0.869405,
+            0.75314,
+            0.686465,
+            0.80198,
+            0.7885,
+            0.62171,
+            1.043815,
+            1.03707
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -14.92330437996674,
+      "full_speedup_vs_baseline": 4.124065289056846,
+      "full_speedup_vs_reduced": 0.8701455334887834,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_deployment_id_occurred_at (deployment_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_deployment_id_occurred_at (deployment_id=?)"
+        ]
+      },
+      "query_id": "QP-18/deployment_id",
+      "reduced_speedup_vs_baseline": 4.739512104971355,
+      "result_count": 3,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.656375,
+          "mean_ms": 0.515294090909091,
+          "median_ms": 0.51291,
+          "minimum_ms": 0.421585,
+          "q1_ms": 0.4395125,
+          "q3_ms": 0.5894625,
+          "samples_ms": [
+            0.587585,
+            0.434875,
+            0.51291,
+            0.656375,
+            0.616605,
+            0.421585,
+            0.44703,
+            0.52361,
+            0.59134,
+            0.44415,
+            0.43217
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.19473,
+          "mean_ms": 0.13851045454545455,
+          "median_ms": 0.12437000000000001,
+          "minimum_ms": 0.10491,
+          "q1_ms": 0.10692499999999999,
+          "q3_ms": 0.16663,
+          "samples_ms": [
+            0.18755,
+            0.107445,
+            0.165595,
+            0.19473,
+            0.10491,
+            0.106405,
+            0.12437000000000001,
+            0.10599,
+            0.167665,
+            0.150425,
+            0.10853
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.15326,
+          "mean_ms": 0.12273590909090909,
+          "median_ms": 0.10822,
+          "minimum_ms": 0.103905,
+          "q1_ms": 0.107515,
+          "q3_ms": 0.1440825,
+          "samples_ms": [
+            0.10822,
+            0.1497,
+            0.11735999999999999,
+            0.107325,
+            0.143435,
+            0.14473,
+            0.10770500000000001,
+            0.10647,
+            0.15326,
+            0.107985,
+            0.103905
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 0.5809691869146261,
+      "full_speedup_vs_baseline": 3.193386308402283,
+      "full_speedup_vs_reduced": 1.0058436416263894,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_allocation_run_id_occurred_at (allocation_run_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_allocation_run_id_occurred_at (allocation_run_id=?)"
+        ]
+      },
+      "query_id": "QP-18/allocation_run_id",
+      "reduced_speedup_vs_baseline": 3.1748337179313153,
+      "result_count": 24,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.750715,
+          "mean_ms": 0.5778672727272728,
+          "median_ms": 0.584725,
+          "minimum_ms": 0.3769,
+          "q1_ms": 0.50894,
+          "q3_ms": 0.6273475000000001,
+          "samples_ms": [
+            0.604265,
+            0.5955199999999999,
+            0.50484,
+            0.584725,
+            0.3769,
+            0.49575,
+            0.51304,
+            0.745055,
+            0.750715,
+            0.6504300000000001,
+            0.5353
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.23251,
+          "mean_ms": 0.18113363636363636,
+          "median_ms": 0.183105,
+          "minimum_ms": 0.14034,
+          "q1_ms": 0.1473125,
+          "q3_ms": 0.2082125,
+          "samples_ms": [
+            0.142045,
+            0.149305,
+            0.14532,
+            0.14034,
+            0.18451499999999998,
+            0.1968,
+            0.219625,
+            0.17917,
+            0.219735,
+            0.23251,
+            0.183105
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.26798,
+          "mean_ms": 0.19408636363636364,
+          "median_ms": 0.184175,
+          "minimum_ms": 0.14760500000000001,
+          "q1_ms": 0.1622025,
+          "q3_ms": 0.2277025,
+          "samples_ms": [
+            0.148755,
+            0.17639,
+            0.14760500000000001,
+            0.26798,
+            0.23552,
+            0.190315,
+            0.16311,
+            0.219885,
+            0.23992,
+            0.161295,
+            0.184175
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -2.7164060729662376,
+      "full_speedup_vs_baseline": 2.744670876651132,
+      "full_speedup_vs_reduced": 0.9735543115572347,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "QP-18/forecast_run_id",
+      "reduced_speedup_vs_baseline": 2.8192272830274185,
+      "result_count": 24,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.6333,
+          "mean_ms": 0.4905772727272727,
+          "median_ms": 0.49765,
+          "minimum_ms": 0.373075,
+          "q1_ms": 0.42276,
+          "q3_ms": 0.5539775,
+          "samples_ms": [
+            0.578205,
+            0.6333,
+            0.58416,
+            0.442295,
+            0.403225,
+            0.49765,
+            0.454335,
+            0.37311,
+            0.527245,
+            0.5297499999999999,
+            0.373075
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.26279,
+          "mean_ms": 0.18127500000000002,
+          "median_ms": 0.181315,
+          "minimum_ms": 0.13899,
+          "q1_ms": 0.15095750000000002,
+          "q3_ms": 0.19956000000000002,
+          "samples_ms": [
+            0.26279,
+            0.203725,
+            0.195865,
+            0.144075,
+            0.15784,
+            0.14394,
+            0.181315,
+            0.20116,
+            0.19796,
+            0.13899,
+            0.166365
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.22626,
+          "mean_ms": 0.17295045454545455,
+          "median_ms": 0.17652,
+          "minimum_ms": 0.140605,
+          "q1_ms": 0.1488,
+          "q3_ms": 0.192625,
+          "samples_ms": [
+            0.17652,
+            0.19856,
+            0.22626,
+            0.181535,
+            0.141405,
+            0.148955,
+            0.140605,
+            0.197395,
+            0.187855,
+            0.15472,
+            0.148645
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 1.9717982490121577,
+      "full_speedup_vs_baseline": 3.3572021339656195,
+      "full_speedup_vs_reduced": 1.0201146018573404,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assessment_id_occurred_at (assessment_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assessment_id_occurred_at (assessment_id=?)"
+        ]
+      },
+      "query_id": "QP-18/assessment_id",
+      "reduced_speedup_vs_baseline": 3.2910048810722863,
+      "result_count": 3,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.544285,
+          "mean_ms": 0.42500454545454547,
+          "median_ms": 0.42477,
+          "minimum_ms": 0.335275,
+          "q1_ms": 0.3635525,
+          "q3_ms": 0.4811325,
+          "samples_ms": [
+            0.48109,
+            0.481175,
+            0.384645,
+            0.544285,
+            0.358105,
+            0.369,
+            0.42477,
+            0.52429,
+            0.429705,
+            0.335275,
+            0.34271
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.17248,
+          "mean_ms": 0.12904772727272726,
+          "median_ms": 0.126525,
+          "minimum_ms": 0.100405,
+          "q1_ms": 0.102105,
+          "q3_ms": 0.15322249999999998,
+          "samples_ms": [
+            0.17248,
+            0.14696,
+            0.126525,
+            0.16748,
+            0.100715,
+            0.100405,
+            0.100745,
+            0.159485,
+            0.11389,
+            0.103465,
+            0.127375
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.185335,
+          "mean_ms": 0.13211136363636364,
+          "median_ms": 0.12907,
+          "minimum_ms": 0.102145,
+          "q1_ms": 0.11105000000000001,
+          "q3_ms": 0.14809,
+          "samples_ms": [
+            0.185335,
+            0.13335,
+            0.102145,
+            0.127745,
+            0.10699,
+            0.145585,
+            0.152565,
+            0.104735,
+            0.12907,
+            0.150595,
+            0.11511
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 0.006678465288678659,
+      "full_speedup_vs_baseline": 3.7881783269327105,
+      "full_speedup_vs_reduced": 1.0000667891133745,
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assignment_id_occurred_at (assignment_id=?)"
+        ],
+        "reduced": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assignment_id_occurred_at (assignment_id=?)"
+        ]
+      },
+      "query_id": "QP-18/assignment_id",
+      "reduced_speedup_vs_baseline": 3.787925334758073,
+      "result_count": 3,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.691255,
+          "mean_ms": 0.5670095454545454,
+          "median_ms": 0.567185,
+          "minimum_ms": 0.44408,
+          "q1_ms": 0.5327375000000001,
+          "q3_ms": 0.6089375,
+          "samples_ms": [
+            0.44408,
+            0.52836,
+            0.55549,
+            0.691255,
+            0.61544,
+            0.61879,
+            0.572545,
+            0.537115,
+            0.567185,
+            0.602435,
+            0.50441
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.186995,
+          "mean_ms": 0.14892318181818182,
+          "median_ms": 0.149725,
+          "minimum_ms": 0.111265,
+          "q1_ms": 0.1322925,
+          "q3_ms": 0.1586875,
+          "samples_ms": [
+            0.16212000000000001,
+            0.186995,
+            0.184255,
+            0.155255,
+            0.134,
+            0.111265,
+            0.120985,
+            0.130585,
+            0.148125,
+            0.154845,
+            0.149725
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.18543,
+          "mean_ms": 0.1467918181818182,
+          "median_ms": 0.149735,
+          "minimum_ms": 0.10627,
+          "q1_ms": 0.1375025,
+          "q3_ms": 0.153825,
+          "samples_ms": [
+            0.15204,
+            0.17887,
+            0.18543,
+            0.153785,
+            0.144085,
+            0.11562499999999999,
+            0.137745,
+            0.10627,
+            0.149735,
+            0.153865,
+            0.13726
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": -0.9072178652133278,
+      "full_speedup_vs_baseline": 2.7989790877655194,
+      "full_speedup_vs_reduced": 0.9910093858060268,
+      "plans": {
+        "baseline": [
+          "SCAN oversight_decisions",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_deployment_id_decided_at (deployment_id=?)"
+        ],
+        "reduced": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_deployment_id_decided_at (deployment_id=?)"
+        ]
+      },
+      "query_id": "QP-19/deployment_id",
+      "reduced_speedup_vs_baseline": 2.8243719260933133,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.50082,
+          "mean_ms": 0.39608863636363634,
+          "median_ms": 0.42495499999999997,
+          "minimum_ms": 0.268125,
+          "q1_ms": 0.32806,
+          "q3_ms": 0.44171,
+          "samples_ms": [
+            0.445345,
+            0.43457,
+            0.50082,
+            0.32232,
+            0.326465,
+            0.42495499999999997,
+            0.329655,
+            0.268125,
+            0.438075,
+            0.41999,
+            0.446655
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.18144,
+          "mean_ms": 0.14245136363636363,
+          "median_ms": 0.151825,
+          "minimum_ms": 0.09884,
+          "q1_ms": 0.11495749999999999,
+          "q3_ms": 0.162155,
+          "samples_ms": [
+            0.18144,
+            0.162675,
+            0.17487,
+            0.12516,
+            0.09884,
+            0.104755,
+            0.159335,
+            0.103555,
+            0.151825,
+            0.142875,
+            0.161635
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.176,
+          "mean_ms": 0.14374136363636364,
+          "median_ms": 0.15046,
+          "minimum_ms": 0.095935,
+          "q1_ms": 0.140655,
+          "q3_ms": 0.157985,
+          "samples_ms": [
+            0.13497,
+            0.16240000000000002,
+            0.15623,
+            0.176,
+            0.098635,
+            0.15372,
+            0.15046,
+            0.095935,
+            0.146725,
+            0.14634,
+            0.15974
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 15.284563803618955,
+      "full_speedup_vs_baseline": 3.0242631558012802,
+      "full_speedup_vs_reduced": 1.1804224175649336,
+      "plans": {
+        "baseline": [
+          "SCAN oversight_decisions",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "full": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_event_id_decided_at (event_id=?)"
+        ],
+        "reduced": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_event_id_decided_at (event_id=?)"
+        ]
+      },
+      "query_id": "QP-19/event_id",
+      "reduced_speedup_vs_baseline": 2.5620177241634936,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.53539,
+          "mean_ms": 0.38724,
+          "median_ms": 0.380165,
+          "minimum_ms": 0.269605,
+          "q1_ms": 0.3194,
+          "q3_ms": 0.4511675,
+          "samples_ms": [
+            0.46338,
+            0.380165,
+            0.53539,
+            0.4199,
+            0.33809,
+            0.269605,
+            0.451845,
+            0.30071,
+            0.45049,
+            0.366745,
+            0.28332
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.20065,
+          "mean_ms": 0.13410454545454545,
+          "median_ms": 0.125705,
+          "minimum_ms": 0.09894,
+          "q1_ms": 0.11727,
+          "q3_ms": 0.14525500000000002,
+          "samples_ms": [
+            0.115785,
+            0.20065,
+            0.125705,
+            0.123675,
+            0.146185,
+            0.155165,
+            0.106955,
+            0.13901,
+            0.144325,
+            0.118755,
+            0.09894
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.187475,
+          "mean_ms": 0.14116,
+          "median_ms": 0.148385,
+          "minimum_ms": 0.10069,
+          "q1_ms": 0.10405249999999999,
+          "q3_ms": 0.16219250000000002,
+          "samples_ms": [
+            0.186735,
+            0.1695,
+            0.154885,
+            0.145955,
+            0.10512,
+            0.187475,
+            0.10069,
+            0.148385,
+            0.14858,
+            0.102985,
+            0.10245
+          ]
+        }
+      },
+      "workload": "retrieval"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 17.560181079404813,
+      "full_speedup_vs_baseline": 1.231353620294461,
+      "full_speedup_vs_reduced": 1.2130060607765105,
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-05/case_1",
+      "reduced_speedup_vs_baseline": 1.0151256948429468,
+      "result_count": 450,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 2.6625,
+          "mean_ms": 1.858665,
+          "median_ms": 1.7513050000000001,
+          "minimum_ms": 1.346455,
+          "q1_ms": 1.6093549999999999,
+          "q3_ms": 2.0399775,
+          "samples_ms": [
+            1.972665,
+            1.7513050000000001,
+            1.527995,
+            1.82965,
+            1.656525,
+            1.646855,
+            1.346455,
+            1.571855,
+            2.10729,
+            2.37222,
+            2.6625
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.14845,
+          "mean_ms": 1.5537604545454544,
+          "median_ms": 1.42226,
+          "minimum_ms": 1.1851099999999999,
+          "q1_ms": 1.2950374999999998,
+          "q3_ms": 1.8070525,
+          "samples_ms": [
+            1.85934,
+            1.42226,
+            1.1851099999999999,
+            1.338085,
+            1.338855,
+            1.25199,
+            1.2146299999999999,
+            1.5679750000000001,
+            2.14845,
+            1.754765,
+            2.009905
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 2.49599,
+          "mean_ms": 1.78702,
+          "median_ms": 1.72521,
+          "minimum_ms": 1.384765,
+          "q1_ms": 1.4785750000000002,
+          "q3_ms": 1.9685725,
+          "samples_ms": [
+            1.84659,
+            1.951415,
+            1.45286,
+            1.72521,
+            1.6740599999999999,
+            1.5042900000000001,
+            1.43621,
+            1.384765,
+            2.2001,
+            1.98573,
+            2.49599
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 15.487265135699369,
+      "full_speedup_vs_baseline": 1.2218439982609384,
+      "full_speedup_vs_reduced": 1.1832536263388798,
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-05/case_2",
+      "reduced_speedup_vs_baseline": 1.0326137787056369,
+      "result_count": 450,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 4.41877,
+          "mean_ms": 2.657374090909091,
+          "median_ms": 2.47311,
+          "minimum_ms": 1.865895,
+          "q1_ms": 2.4417825,
+          "q3_ms": 2.7069625000000004,
+          "samples_ms": [
+            3.05859,
+            4.41877,
+            2.77206,
+            2.641865,
+            1.865895,
+            2.14939,
+            2.47311,
+            2.471155,
+            2.47173,
+            2.41241,
+            2.49614
+          ]
+        },
+        "full": {
+          "maximum_ms": 3.0396,
+          "mean_ms": 2.1883613636363637,
+          "median_ms": 2.02408,
+          "minimum_ms": 1.72384,
+          "q1_ms": 1.8858350000000002,
+          "q3_ms": 2.420965,
+          "samples_ms": [
+            2.737415,
+            3.0396,
+            2.334935,
+            2.16159,
+            2.506995,
+            2.02408,
+            1.9935,
+            2.00259,
+            1.76926,
+            1.72384,
+            1.77817
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 6.26686,
+          "mean_ms": 2.8163518181818183,
+          "median_ms": 2.395,
+          "minimum_ms": 2.04042,
+          "q1_ms": 2.267875,
+          "q3_ms": 2.84234,
+          "samples_ms": [
+            6.26686,
+            2.930365,
+            2.9357,
+            2.754315,
+            2.57282,
+            2.395,
+            2.15536,
+            2.04042,
+            2.24746,
+            2.39328,
+            2.28829
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 18.484944677081806,
+      "full_speedup_vs_baseline": 1.1990812531334165,
+      "full_speedup_vs_reduced": 1.2267672469073907,
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-05/case_3",
+      "reduced_speedup_vs_baseline": 0.9774317468584451,
+      "result_count": 450,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 2.779245,
+          "mean_ms": 2.5844359090909093,
+          "median_ms": 2.5711,
+          "minimum_ms": 2.164075,
+          "q1_ms": 2.49338,
+          "q3_ms": 2.7289325,
+          "samples_ms": [
+            2.5711,
+            2.49467,
+            2.71222,
+            2.4562,
+            2.7626,
+            2.779245,
+            2.164075,
+            2.74044,
+            2.717425,
+            2.53873,
+            2.49209
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.299235,
+          "mean_ms": 2.0960495454545454,
+          "median_ms": 2.144225,
+          "minimum_ms": 1.78819,
+          "q1_ms": 1.9763549999999999,
+          "q3_ms": 2.2236025,
+          "samples_ms": [
+            2.299235,
+            2.272615,
+            1.96231,
+            2.1939,
+            2.144225,
+            2.04446,
+            1.78819,
+            1.9904,
+            2.253305,
+            2.16182,
+            1.946085
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 3.2960599999999998,
+          "mean_ms": 2.672529090909091,
+          "median_ms": 2.630465,
+          "minimum_ms": 2.337395,
+          "q1_ms": 2.4848175,
+          "q3_ms": 2.67158,
+          "samples_ms": [
+            3.2960599999999998,
+            3.154425,
+            2.6403,
+            2.630465,
+            2.4897,
+            2.6796,
+            2.337395,
+            2.66356,
+            2.56393,
+            2.46245,
+            2.479935
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 50.32290257960471,
+      "full_speedup_vs_baseline": 1.9828218715425376,
+      "full_speedup_vs_reduced": 2.013000058230944,
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN equity_assessments"
+        ]
+      },
+      "query_id": "IX-07/case_1",
+      "reduced_speedup_vs_baseline": 0.9850083527990916,
+      "result_count": 20,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.71325,
+          "mean_ms": 0.6759286363636363,
+          "median_ms": 0.68102,
+          "minimum_ms": 0.59912,
+          "q1_ms": 0.6645,
+          "q3_ms": 0.7048425,
+          "samples_ms": [
+            0.712965,
+            0.70051,
+            0.59912,
+            0.685275,
+            0.709175,
+            0.662145,
+            0.71325,
+            0.63251,
+            0.67239,
+            0.666855,
+            0.68102
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.368365,
+          "mean_ms": 0.33538772727272725,
+          "median_ms": 0.34346,
+          "minimum_ms": 0.235725,
+          "q1_ms": 0.32887500000000003,
+          "q3_ms": 0.3565525,
+          "samples_ms": [
+            0.235725,
+            0.315595,
+            0.356495,
+            0.351865,
+            0.343285,
+            0.34346,
+            0.329945,
+            0.327805,
+            0.368365,
+            0.360115,
+            0.35661
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.778155,
+          "mean_ms": 0.68354,
+          "median_ms": 0.691385,
+          "minimum_ms": 0.496915,
+          "q1_ms": 0.667675,
+          "q3_ms": 0.7138899999999999,
+          "samples_ms": [
+            0.496915,
+            0.778155,
+            0.6584,
+            0.7386699999999999,
+            0.704125,
+            0.688815,
+            0.67695,
+            0.714355,
+            0.713425,
+            0.657745,
+            0.691385
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 51.12782503924933,
+      "full_speedup_vs_baseline": 2.037607578293091,
+      "full_speedup_vs_reduced": 2.046154076021994,
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN equity_assessments"
+        ]
+      },
+      "query_id": "IX-07/case_2",
+      "reduced_speedup_vs_baseline": 0.995823140676914,
+      "result_count": 20,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.74604,
+          "mean_ms": 0.6759672727272727,
+          "median_ms": 0.6818649999999999,
+          "minimum_ms": 0.5341400000000001,
+          "q1_ms": 0.661325,
+          "q3_ms": 0.7007175,
+          "samples_ms": [
+            0.74604,
+            0.691395,
+            0.738275,
+            0.664325,
+            0.5341400000000001,
+            0.71004,
+            0.652915,
+            0.68572,
+            0.658325,
+            0.6818649999999999,
+            0.6726
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.36228,
+          "mean_ms": 0.33006772727272726,
+          "median_ms": 0.33464,
+          "minimum_ms": 0.26108,
+          "q1_ms": 0.32189999999999996,
+          "q3_ms": 0.34184749999999997,
+          "samples_ms": [
+            0.356845,
+            0.36228,
+            0.31855,
+            0.34196,
+            0.26108,
+            0.33464,
+            0.32525,
+            0.33686,
+            0.341735,
+            0.317645,
+            0.3339
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.79937,
+          "mean_ms": 0.6927372727272727,
+          "median_ms": 0.684725,
+          "minimum_ms": 0.64526,
+          "q1_ms": 0.668685,
+          "q3_ms": 0.69667,
+          "samples_ms": [
+            0.66957,
+            0.696205,
+            0.69402,
+            0.74009,
+            0.6722049999999999,
+            0.64526,
+            0.6678,
+            0.684725,
+            0.65373,
+            0.6971350000000001,
+            0.79937
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 48.81029434427493,
+      "full_speedup_vs_baseline": 1.8820483487370925,
+      "full_speedup_vs_reduced": 1.9535177770418761,
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN equity_assessments"
+        ]
+      },
+      "query_id": "IX-07/case_3",
+      "reduced_speedup_vs_baseline": 0.9634150100169518,
+      "result_count": 20,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.683645,
+          "mean_ms": 0.6174181818181819,
+          "median_ms": 0.62516,
+          "minimum_ms": 0.46813,
+          "q1_ms": 0.6096025,
+          "q3_ms": 0.661375,
+          "samples_ms": [
+            0.68065,
+            0.683645,
+            0.682405,
+            0.6421,
+            0.62516,
+            0.613715,
+            0.60549,
+            0.46813,
+            0.6341,
+            0.53412,
+            0.622085
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.38237,
+          "mean_ms": 0.3252868181818182,
+          "median_ms": 0.33217,
+          "minimum_ms": 0.207055,
+          "q1_ms": 0.3165575,
+          "q3_ms": 0.370695,
+          "samples_ms": [
+            0.377685,
+            0.367145,
+            0.374245,
+            0.33254,
+            0.310425,
+            0.207055,
+            0.242405,
+            0.329425,
+            0.33217,
+            0.32269,
+            0.38237
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.70237,
+          "mean_ms": 0.6294813636363636,
+          "median_ms": 0.6489,
+          "minimum_ms": 0.512335,
+          "q1_ms": 0.581155,
+          "q3_ms": 0.68738,
+          "samples_ms": [
+            0.70237,
+            0.69309,
+            0.68691,
+            0.6489,
+            0.656995,
+            0.547435,
+            0.642275,
+            0.512335,
+            0.614875,
+            0.53126,
+            0.68785
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 11.136551398560124,
+      "full_speedup_vs_baseline": 1.1353627115042366,
+      "full_speedup_vs_reduced": 1.1253220708157354,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN allocation_runs"
+        ]
+      },
+      "query_id": "IX-09/case_1",
+      "reduced_speedup_vs_baseline": 1.0089224595774815,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.24948,
+          "mean_ms": 0.21265045454545453,
+          "median_ms": 0.213715,
+          "minimum_ms": 0.13503,
+          "q1_ms": 0.198525,
+          "q3_ms": 0.2380125,
+          "samples_ms": [
+            0.210485,
+            0.18824,
+            0.24757,
+            0.24948,
+            0.23529999999999998,
+            0.20881,
+            0.13503,
+            0.22331499999999999,
+            0.18648499999999998,
+            0.240725,
+            0.213715
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.22313,
+          "mean_ms": 0.1839040909090909,
+          "median_ms": 0.188235,
+          "minimum_ms": 0.121145,
+          "q1_ms": 0.160405,
+          "q3_ms": 0.2104925,
+          "samples_ms": [
+            0.151965,
+            0.20546999999999999,
+            0.21262999999999999,
+            0.22052,
+            0.147875,
+            0.208355,
+            0.121145,
+            0.188235,
+            0.22313,
+            0.168845,
+            0.174775
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.36879,
+          "mean_ms": 0.21782909090909092,
+          "median_ms": 0.21182499999999999,
+          "minimum_ms": 0.136205,
+          "q1_ms": 0.18707000000000001,
+          "q3_ms": 0.2461275,
+          "samples_ms": [
+            0.13915,
+            0.36879,
+            0.21182499999999999,
+            0.244675,
+            0.25661,
+            0.24758,
+            0.136205,
+            0.202645,
+            0.184455,
+            0.189685,
+            0.2145
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 3.371277396179695,
+      "full_speedup_vs_baseline": 1.0375766100673163,
+      "full_speedup_vs_reduced": 1.0348889781975283,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN allocation_runs"
+        ]
+      },
+      "query_id": "IX-09/case_2",
+      "reduced_speedup_vs_baseline": 1.0025970243440694,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.58369,
+          "mean_ms": 0.23952318181818183,
+          "median_ms": 0.20654,
+          "minimum_ms": 0.18529,
+          "q1_ms": 0.190865,
+          "q3_ms": 0.22427750000000002,
+          "samples_ms": [
+            0.18542,
+            0.234875,
+            0.199405,
+            0.20654,
+            0.209125,
+            0.1865,
+            0.58369,
+            0.21368,
+            0.235,
+            0.19523000000000001,
+            0.18529
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.342685,
+          "mean_ms": 0.22354136363636365,
+          "median_ms": 0.19906000000000001,
+          "minimum_ms": 0.165295,
+          "q1_ms": 0.183135,
+          "q3_ms": 0.256955,
+          "samples_ms": [
+            0.19906000000000001,
+            0.24255000000000002,
+            0.174985,
+            0.27136,
+            0.16941,
+            0.21915,
+            0.342685,
+            0.192035,
+            0.191285,
+            0.165295,
+            0.29114
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.334825,
+          "mean_ms": 0.2268390909090909,
+          "median_ms": 0.206005,
+          "minimum_ms": 0.189325,
+          "q1_ms": 0.2001375,
+          "q3_ms": 0.2322775,
+          "samples_ms": [
+            0.189325,
+            0.205245,
+            0.23391,
+            0.1955,
+            0.211205,
+            0.206005,
+            0.334825,
+            0.203905,
+            0.19637,
+            0.288295,
+            0.230645
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 10.90765441278988,
+      "full_speedup_vs_baseline": 1.162962962962963,
+      "full_speedup_vs_reduced": 1.122430881585811,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN allocation_runs"
+        ]
+      },
+      "query_id": "IX-09/case_3",
+      "reduced_speedup_vs_baseline": 1.0361109820142214,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.580685,
+          "mean_ms": 0.24689045454545455,
+          "median_ms": 0.22294,
+          "minimum_ms": 0.18309,
+          "q1_ms": 0.194575,
+          "q3_ms": 0.2351675,
+          "samples_ms": [
+            0.580685,
+            0.236995,
+            0.23334,
+            0.24106,
+            0.19023,
+            0.19486,
+            0.23055,
+            0.207755,
+            0.22294,
+            0.18309,
+            0.19429
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.426555,
+          "mean_ms": 0.2084390909090909,
+          "median_ms": 0.1917,
+          "minimum_ms": 0.16809,
+          "q1_ms": 0.1817475,
+          "q3_ms": 0.19661499999999998,
+          "samples_ms": [
+            0.426555,
+            0.1917,
+            0.196265,
+            0.17861,
+            0.16809,
+            0.184885,
+            0.196965,
+            0.18645,
+            0.16889,
+            0.202055,
+            0.192365
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.36137,
+          "mean_ms": 0.23887863636363635,
+          "median_ms": 0.21517,
+          "minimum_ms": 0.19767,
+          "q1_ms": 0.20553,
+          "q3_ms": 0.2522225,
+          "samples_ms": [
+            0.30123,
+            0.24645,
+            0.22200999999999999,
+            0.19767,
+            0.36137,
+            0.21161,
+            0.257995,
+            0.21517,
+            0.20367,
+            0.2031,
+            0.20739
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 9.803434665551404,
+      "full_speedup_vs_baseline": 1.1259038152232188,
+      "full_speedup_vs_reduced": 1.1086896671641575,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SCAN allocation_results"
+        ]
+      },
+      "query_id": "IX-11/case_1",
+      "reduced_speedup_vs_baseline": 1.01552657030086,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.826495,
+          "mean_ms": 0.7612290909090909,
+          "median_ms": 0.77702,
+          "minimum_ms": 0.655225,
+          "q1_ms": 0.7552525,
+          "q3_ms": 0.7899325,
+          "samples_ms": [
+            0.655225,
+            0.78939,
+            0.77702,
+            0.66723,
+            0.80107,
+            0.768795,
+            0.790475,
+            0.751715,
+            0.826495,
+            0.75879,
+            0.787315
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.7518,
+          "mean_ms": 0.6897681818181818,
+          "median_ms": 0.69013,
+          "minimum_ms": 0.59889,
+          "q1_ms": 0.673625,
+          "q3_ms": 0.7141025000000001,
+          "samples_ms": [
+            0.7518,
+            0.59889,
+            0.711025,
+            0.68279,
+            0.66446,
+            0.6607,
+            0.686955,
+            0.69013,
+            0.69199,
+            0.71718,
+            0.73153
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.86224,
+          "mean_ms": 0.7700304545454546,
+          "median_ms": 0.76514,
+          "minimum_ms": 0.7112,
+          "q1_ms": 0.738315,
+          "q3_ms": 0.7907850000000001,
+          "samples_ms": [
+            0.73192,
+            0.74471,
+            0.77858,
+            0.75308,
+            0.7901,
+            0.76514,
+            0.7112,
+            0.86224,
+            0.823245,
+            0.71865,
+            0.79147
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 7.38010042998466,
+      "full_speedup_vs_baseline": 1.063105062559654,
+      "full_speedup_vs_reduced": 1.0796815853207196,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SCAN allocation_results"
+        ]
+      },
+      "query_id": "IX-11/case_2",
+      "reduced_speedup_vs_baseline": 0.9846468412665004,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.3612,
+          "mean_ms": 0.8968827272727273,
+          "median_ms": 0.81866,
+          "minimum_ms": 0.75587,
+          "q1_ms": 0.7820024999999999,
+          "q3_ms": 0.92944,
+          "samples_ms": [
+            0.820165,
+            1.10711,
+            0.968235,
+            0.75587,
+            0.81866,
+            0.78665,
+            0.777355,
+            0.76756,
+            0.81226,
+            0.890645,
+            1.3612
+          ]
+        },
+        "full": {
+          "maximum_ms": 1.116885,
+          "mean_ms": 0.8102672727272727,
+          "median_ms": 0.770065,
+          "minimum_ms": 0.68471,
+          "q1_ms": 0.6991974999999999,
+          "q3_ms": 0.856,
+          "samples_ms": [
+            0.7147,
+            0.877045,
+            0.834955,
+            0.69575,
+            0.68471,
+            0.69252,
+            0.702645,
+            0.770065,
+            0.82263,
+            1.001035,
+            1.116885
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 1.076705,
+          "mean_ms": 0.8408618181818182,
+          "median_ms": 0.831425,
+          "minimum_ms": 0.743125,
+          "q1_ms": 0.77277,
+          "q3_ms": 0.855345,
+          "samples_ms": [
+            0.84399,
+            0.944365,
+            0.831425,
+            0.743125,
+            0.770675,
+            0.774865,
+            0.76269,
+            0.79095,
+            1.076705,
+            0.84855,
+            0.86214
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 10.719585693085797,
+      "full_speedup_vs_baseline": 1.084148871814877,
+      "full_speedup_vs_reduced": 1.1200664868807138,
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SCAN allocation_results"
+        ]
+      },
+      "query_id": "IX-11/case_3",
+      "reduced_speedup_vs_baseline": 0.9679326044600585,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.36832,
+          "mean_ms": 1.03795,
+          "median_ms": 0.958805,
+          "minimum_ms": 0.838,
+          "q1_ms": 0.8893800000000001,
+          "q3_ms": 1.1843249999999999,
+          "samples_ms": [
+            1.36832,
+            0.97446,
+            0.872845,
+            0.877225,
+            0.911085,
+            0.901535,
+            0.958805,
+            1.09063,
+            1.346525,
+            1.27802,
+            0.838
+          ]
+        },
+        "full": {
+          "maximum_ms": 1.424525,
+          "mean_ms": 0.9441486363636363,
+          "median_ms": 0.884385,
+          "minimum_ms": 0.740605,
+          "q1_ms": 0.8152375000000001,
+          "q3_ms": 1.0068375,
+          "samples_ms": [
+            1.0602099999999999,
+            0.953465,
+            0.815895,
+            0.884385,
+            0.81458,
+            0.78567,
+            0.740605,
+            0.832405,
+            1.18308,
+            0.890815,
+            1.424525
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 1.13999,
+          "mean_ms": 0.9957931818181818,
+          "median_ms": 0.99057,
+          "minimum_ms": 0.8448,
+          "q1_ms": 0.9413024999999999,
+          "q3_ms": 1.059425,
+          "samples_ms": [
+            1.13999,
+            1.041905,
+            1.083215,
+            0.8448,
+            0.95185,
+            0.91763,
+            0.96123,
+            0.930755,
+            0.99057,
+            1.076945,
+            1.014835
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 59.25774085661884,
+      "full_speedup_vs_baseline": 2.5343713589662116,
+      "full_speedup_vs_reduced": 2.45445397733291,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-12/case_1",
+      "reduced_speedup_vs_baseline": 1.0325601467256447,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.055725,
+          "mean_ms": 0.5651936363636364,
+          "median_ms": 0.47854,
+          "minimum_ms": 0.43518,
+          "q1_ms": 0.4533475,
+          "q3_ms": 0.563785,
+          "samples_ms": [
+            0.570835,
+            0.77929,
+            1.055725,
+            0.556735,
+            0.47854,
+            0.46026,
+            0.44039,
+            0.521075,
+            0.472665,
+            0.446435,
+            0.43518
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.42023,
+          "mean_ms": 0.24722181818181818,
+          "median_ms": 0.18882,
+          "minimum_ms": 0.17255,
+          "q1_ms": 0.18278,
+          "q3_ms": 0.2935175,
+          "samples_ms": [
+            0.215505,
+            0.37153,
+            0.42023,
+            0.418655,
+            0.17809,
+            0.19991,
+            0.18882,
+            0.183925,
+            0.181635,
+            0.18859,
+            0.17255
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.916615,
+          "mean_ms": 0.6090759090909091,
+          "median_ms": 0.46345000000000003,
+          "minimum_ms": 0.404135,
+          "q1_ms": 0.459965,
+          "q3_ms": 0.8312675,
+          "samples_ms": [
+            0.856915,
+            0.854475,
+            0.80806,
+            0.916615,
+            0.460255,
+            0.46345000000000003,
+            0.459675,
+            0.417245,
+            0.597035,
+            0.404135,
+            0.461975
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 63.086209565082804,
+      "full_speedup_vs_baseline": 2.5297431865828095,
+      "full_speedup_vs_reduced": 2.709014675052411,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-12/case_2",
+      "reduced_speedup_vs_baseline": 0.9338240984367745,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.130155,
+          "mean_ms": 0.5494527272727273,
+          "median_ms": 0.482675,
+          "minimum_ms": 0.397345,
+          "q1_ms": 0.4394975,
+          "q3_ms": 0.5002625,
+          "samples_ms": [
+            0.480335,
+            0.43337,
+            0.445625,
+            0.50985,
+            0.48658,
+            0.397345,
+            0.766545,
+            1.130155,
+            0.490675,
+            0.420825,
+            0.482675
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.240655,
+          "mean_ms": 0.19752,
+          "median_ms": 0.1908,
+          "minimum_ms": 0.161795,
+          "q1_ms": 0.1842125,
+          "q3_ms": 0.21491500000000002,
+          "samples_ms": [
+            0.240655,
+            0.19033,
+            0.184615,
+            0.213765,
+            0.217915,
+            0.216065,
+            0.1908,
+            0.172385,
+            0.18381,
+            0.20058499999999999,
+            0.161795
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.830275,
+          "mean_ms": 0.5871204545454546,
+          "median_ms": 0.51688,
+          "minimum_ms": 0.448725,
+          "q1_ms": 0.495995,
+          "q3_ms": 0.6601775000000001,
+          "samples_ms": [
+            0.51688,
+            0.448725,
+            0.49043000000000003,
+            0.65639,
+            0.51473,
+            0.50156,
+            0.45549,
+            0.663965,
+            0.830275,
+            0.7728,
+            0.6070800000000001
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 61.70626302988187,
+      "full_speedup_vs_baseline": 2.457538208523549,
+      "full_speedup_vs_reduced": 2.611393087021862,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-12/case_3",
+      "reduced_speedup_vs_baseline": 0.9410832175121613,
+      "result_count": 1,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.76302,
+          "mean_ms": 0.4711818181818182,
+          "median_ms": 0.43335,
+          "minimum_ms": 0.406155,
+          "q1_ms": 0.41895249999999995,
+          "q3_ms": 0.47242249999999997,
+          "samples_ms": [
+            0.76302,
+            0.474695,
+            0.415865,
+            0.47015,
+            0.4096,
+            0.43335,
+            0.42203999999999997,
+            0.430365,
+            0.406155,
+            0.514345,
+            0.443415
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.358735,
+          "mean_ms": 0.20166227272727272,
+          "median_ms": 0.176335,
+          "minimum_ms": 0.165205,
+          "q1_ms": 0.17134749999999999,
+          "q3_ms": 0.2090825,
+          "samples_ms": [
+            0.358735,
+            0.22198,
+            0.165205,
+            0.17237,
+            0.170325,
+            0.19812,
+            0.220045,
+            0.189325,
+            0.176335,
+            0.16962,
+            0.176225
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.6341600000000001,
+          "mean_ms": 0.49629,
+          "median_ms": 0.46048,
+          "minimum_ms": 0.405555,
+          "q1_ms": 0.4464675,
+          "q3_ms": 0.5473375,
+          "samples_ms": [
+            0.61683,
+            0.405555,
+            0.544265,
+            0.46048,
+            0.6341600000000001,
+            0.445915,
+            0.469955,
+            0.44702,
+            0.42421,
+            0.55041,
+            0.46039
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 29.075706214689255,
+      "full_speedup_vs_baseline": 1.4158594612966267,
+      "full_speedup_vs_reduced": 1.409954116747387,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-13/case_1",
+      "reduced_speedup_vs_baseline": 1.0041883239171374,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.75102,
+          "mean_ms": 0.6772895454545454,
+          "median_ms": 0.66653,
+          "minimum_ms": 0.629185,
+          "q1_ms": 0.6548825,
+          "q3_ms": 0.6944725,
+          "samples_ms": [
+            0.75102,
+            0.733055,
+            0.63431,
+            0.629185,
+            0.67181,
+            0.66204,
+            0.70839,
+            0.66653,
+            0.665565,
+            0.680555,
+            0.647725
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.54703,
+          "mean_ms": 0.4765240909090909,
+          "median_ms": 0.47076,
+          "minimum_ms": 0.433285,
+          "q1_ms": 0.46547499999999997,
+          "q3_ms": 0.47763,
+          "samples_ms": [
+            0.54703,
+            0.46499,
+            0.47342,
+            0.468465,
+            0.433285,
+            0.50317,
+            0.46596,
+            0.47328,
+            0.48184,
+            0.459565,
+            0.47076
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.778955,
+          "mean_ms": 0.6774545454545454,
+          "median_ms": 0.66375,
+          "minimum_ms": 0.622215,
+          "q1_ms": 0.6424650000000001,
+          "q3_ms": 0.695525,
+          "samples_ms": [
+            0.778955,
+            0.68616,
+            0.642135,
+            0.622215,
+            0.75629,
+            0.63221,
+            0.65633,
+            0.70489,
+            0.66627,
+            0.642795,
+            0.66375
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 30.06562235393734,
+      "full_speedup_vs_baseline": 1.5024669310167387,
+      "full_speedup_vs_reduced": 1.4299119169416108,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-13/case_2",
+      "reduced_speedup_vs_baseline": 1.0507408975444539,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.997515,
+          "mean_ms": 0.7797304545454545,
+          "median_ms": 0.744555,
+          "minimum_ms": 0.6733,
+          "q1_ms": 0.7019175,
+          "q3_ms": 0.8182925000000001,
+          "samples_ms": [
+            0.997515,
+            0.95234,
+            0.744555,
+            0.868495,
+            0.68293,
+            0.76809,
+            0.740985,
+            0.74499,
+            0.68587,
+            0.6733,
+            0.717965
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.880005,
+          "mean_ms": 0.5374540909090909,
+          "median_ms": 0.495555,
+          "minimum_ms": 0.47333000000000003,
+          "q1_ms": 0.4854425,
+          "q3_ms": 0.5369425,
+          "samples_ms": [
+            0.880005,
+            0.495555,
+            0.530615,
+            0.50055,
+            0.473535,
+            0.478765,
+            0.55154,
+            0.54327,
+            0.49212,
+            0.49271,
+            0.47333000000000003
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.990455,
+          "mean_ms": 0.7487231818181819,
+          "median_ms": 0.7086,
+          "minimum_ms": 0.66104,
+          "q1_ms": 0.677875,
+          "q3_ms": 0.7820925000000001,
+          "samples_ms": [
+            0.990455,
+            0.848855,
+            0.74953,
+            0.814655,
+            0.66104,
+            0.7086,
+            0.66839,
+            0.74864,
+            0.68516,
+            0.69004,
+            0.67059
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 28.81947967244004,
+      "full_speedup_vs_baseline": 1.4711877176192707,
+      "full_speedup_vs_reduced": 1.404878744069557,
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ],
+        "reduced": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-13/case_3",
+      "reduced_speedup_vs_baseline": 1.0471990723965503,
+      "result_count": 90,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.102605,
+          "mean_ms": 0.7714036363636364,
+          "median_ms": 0.722515,
+          "minimum_ms": 0.62382,
+          "q1_ms": 0.6954675,
+          "q3_ms": 0.783115,
+          "samples_ms": [
+            1.102605,
+            0.95224,
+            0.74405,
+            0.69753,
+            0.80543,
+            0.7185,
+            0.7608,
+            0.62382,
+            0.6645449999999999,
+            0.693405,
+            0.722515
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.616715,
+          "mean_ms": 0.5047218181818182,
+          "median_ms": 0.49111,
+          "minimum_ms": 0.44792,
+          "q1_ms": 0.4668825,
+          "q3_ms": 0.5145575,
+          "samples_ms": [
+            0.594665,
+            0.616715,
+            0.47156,
+            0.46044,
+            0.5191749999999999,
+            0.49111,
+            0.44792,
+            0.48006,
+            0.462205,
+            0.49815,
+            0.50994
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.751375,
+          "mean_ms": 0.6834318181818182,
+          "median_ms": 0.6899500000000001,
+          "minimum_ms": 0.590175,
+          "q1_ms": 0.640565,
+          "q3_ms": 0.7256275000000001,
+          "samples_ms": [
+            0.6899500000000001,
+            0.751375,
+            0.70857,
+            0.62752,
+            0.683275,
+            0.7345,
+            0.590175,
+            0.63503,
+            0.6461,
+            0.71923,
+            0.732025
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 35.63557749705565,
+      "full_speedup_vs_baseline": 2.486978318084973,
+      "full_speedup_vs_reduced": 1.553653340017546,
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ],
+        "reduced": [
+          "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+        ]
+      },
+      "query_id": "IX-17/case_1",
+      "reduced_speedup_vs_baseline": 1.6007292322088313,
+      "result_count": 2,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.608465,
+          "mean_ms": 0.5101831818181818,
+          "median_ms": 0.49609,
+          "minimum_ms": 0.456335,
+          "q1_ms": 0.4734,
+          "q3_ms": 0.53854,
+          "samples_ms": [
+            0.49609,
+            0.456335,
+            0.608465,
+            0.517275,
+            0.48694,
+            0.559805,
+            0.488945,
+            0.568165,
+            0.51345,
+            0.456685,
+            0.45986
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.287725,
+          "mean_ms": 0.20973590909090908,
+          "median_ms": 0.19947499999999999,
+          "minimum_ms": 0.171865,
+          "q1_ms": 0.18857249999999998,
+          "q3_ms": 0.217775,
+          "samples_ms": [
+            0.287725,
+            0.196935,
+            0.18556999999999998,
+            0.171865,
+            0.23105,
+            0.2045,
+            0.2038,
+            0.25847,
+            0.17613,
+            0.19947499999999999,
+            0.191575
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.51324,
+          "mean_ms": 0.34148181818181816,
+          "median_ms": 0.309915,
+          "minimum_ms": 0.289895,
+          "q1_ms": 0.299465,
+          "q3_ms": 0.36119,
+          "samples_ms": [
+            0.51324,
+            0.299505,
+            0.3857,
+            0.30352,
+            0.309915,
+            0.33668,
+            0.299425,
+            0.32719,
+            0.393685,
+            0.297545,
+            0.289895
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 37.36549468520033,
+      "full_speedup_vs_baseline": 2.501318503433331,
+      "full_speedup_vs_reduced": 1.5965640583796767,
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ],
+        "reduced": [
+          "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+        ]
+      },
+      "query_id": "IX-17/case_2",
+      "reduced_speedup_vs_baseline": 1.566688470973017,
+      "result_count": 2,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.52417,
+          "mean_ms": 0.47469727272727275,
+          "median_ms": 0.479015,
+          "minimum_ms": 0.422485,
+          "q1_ms": 0.45357749999999997,
+          "q3_ms": 0.49141250000000003,
+          "samples_ms": [
+            0.52417,
+            0.50704,
+            0.479015,
+            0.44579,
+            0.491395,
+            0.48391,
+            0.46928,
+            0.45064,
+            0.422485,
+            0.456515,
+            0.49143
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.217805,
+          "mean_ms": 0.1900709090909091,
+          "median_ms": 0.191505,
+          "minimum_ms": 0.17266,
+          "q1_ms": 0.18228,
+          "q3_ms": 0.1924475,
+          "samples_ms": [
+            0.191755,
+            0.19184,
+            0.217805,
+            0.191505,
+            0.193055,
+            0.181765,
+            0.1892,
+            0.182795,
+            0.17266,
+            0.174975,
+            0.203425
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.779385,
+          "mean_ms": 0.35285863636363635,
+          "median_ms": 0.30575,
+          "minimum_ms": 0.271725,
+          "q1_ms": 0.29788749999999997,
+          "q3_ms": 0.31083249999999996,
+          "samples_ms": [
+            0.779385,
+            0.415635,
+            0.30575,
+            0.30095500000000003,
+            0.29481999999999997,
+            0.309285,
+            0.30116,
+            0.271725,
+            0.282475,
+            0.307875,
+            0.31238
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 34.7662166611788,
+      "full_speedup_vs_baseline": 2.4425964717462083,
+      "full_speedup_vs_reduced": 1.5329480352320624,
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ],
+        "reduced": [
+          "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+        ]
+      },
+      "query_id": "IX-17/case_3",
+      "reduced_speedup_vs_baseline": 1.5933980902206122,
+      "result_count": 2,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.832335,
+          "mean_ms": 0.5217454545454545,
+          "median_ms": 0.483915,
+          "minimum_ms": 0.45759500000000003,
+          "q1_ms": 0.46663,
+          "q3_ms": 0.5148825,
+          "samples_ms": [
+            0.832335,
+            0.46874499999999997,
+            0.483915,
+            0.523015,
+            0.491015,
+            0.480065,
+            0.46313,
+            0.50675,
+            0.464515,
+            0.45759500000000003,
+            0.56812
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.28955,
+          "mean_ms": 0.20760772727272728,
+          "median_ms": 0.19811499999999999,
+          "minimum_ms": 0.18576,
+          "q1_ms": 0.1955125,
+          "q3_ms": 0.2066175,
+          "samples_ms": [
+            0.28955,
+            0.20417,
+            0.209065,
+            0.20417,
+            0.18796,
+            0.19811499999999999,
+            0.19724,
+            0.196465,
+            0.19456,
+            0.18576,
+            0.21663
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.38941,
+          "mean_ms": 0.3136890909090909,
+          "median_ms": 0.3037,
+          "minimum_ms": 0.286885,
+          "q1_ms": 0.2962975,
+          "q3_ms": 0.318365,
+          "samples_ms": [
+            0.314095,
+            0.322635,
+            0.286885,
+            0.297835,
+            0.33446,
+            0.29073,
+            0.30317,
+            0.3129,
+            0.29476,
+            0.38941,
+            0.3037
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 40.840347282616705,
+      "full_speedup_vs_baseline": 1.685158654025838,
+      "full_speedup_vs_reduced": 1.6903412276221206,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-20/case_1",
+      "reduced_speedup_vs_baseline": 0.9969340074586165,
+      "result_count": 16,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.24928,
+          "mean_ms": 0.7893845454545454,
+          "median_ms": 0.67633,
+          "minimum_ms": 0.61757,
+          "q1_ms": 0.656805,
+          "q3_ms": 0.86188,
+          "samples_ms": [
+            0.98551,
+            0.64806,
+            0.73825,
+            0.67023,
+            0.67633,
+            0.628265,
+            0.68785,
+            1.116335,
+            1.24928,
+            0.66555,
+            0.61757
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.68385,
+          "mean_ms": 0.4501431818181818,
+          "median_ms": 0.401345,
+          "minimum_ms": 0.329945,
+          "q1_ms": 0.3552325,
+          "q3_ms": 0.5328,
+          "samples_ms": [
+            0.68385,
+            0.4713,
+            0.354565,
+            0.401345,
+            0.36717,
+            0.349495,
+            0.3559,
+            0.5943,
+            0.6317,
+            0.412005,
+            0.329945
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 1.159845,
+          "mean_ms": 0.722345,
+          "median_ms": 0.67841,
+          "minimum_ms": 0.58252,
+          "q1_ms": 0.6477925,
+          "q3_ms": 0.724645,
+          "samples_ms": [
+            0.803755,
+            0.72276,
+            0.67841,
+            0.647075,
+            0.63795,
+            0.58252,
+            0.686665,
+            0.64851,
+            1.159845,
+            0.72653,
+            0.651775
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 47.6253185073208,
+      "full_speedup_vs_baseline": 1.9295087332996101,
+      "full_speedup_vs_reduced": 1.9093194870116348,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-20/case_2",
+      "reduced_speedup_vs_baseline": 1.0105740534390997,
+      "result_count": 16,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 0.68162,
+          "mean_ms": 0.6418890909090909,
+          "median_ms": 0.64845,
+          "minimum_ms": 0.565935,
+          "q1_ms": 0.6301950000000001,
+          "q3_ms": 0.6603775,
+          "samples_ms": [
+            0.68162,
+            0.64652,
+            0.64845,
+            0.565935,
+            0.600505,
+            0.655805,
+            0.64679,
+            0.68053,
+            0.657055,
+            0.6637,
+            0.61387
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.38403,
+          "mean_ms": 0.3411368181818182,
+          "median_ms": 0.33607,
+          "minimum_ms": 0.30043,
+          "q1_ms": 0.3211775,
+          "q3_ms": 0.36029,
+          "samples_ms": [
+            0.38075,
+            0.311745,
+            0.33607,
+            0.32925499999999996,
+            0.33358,
+            0.30043,
+            0.38403,
+            0.35501499999999997,
+            0.342965,
+            0.3131,
+            0.36556500000000003
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.835945,
+          "mean_ms": 0.6665136363636364,
+          "median_ms": 0.641665,
+          "minimum_ms": 0.58604,
+          "q1_ms": 0.6205525000000001,
+          "q3_ms": 0.6788025,
+          "samples_ms": [
+            0.835945,
+            0.620185,
+            0.659445,
+            0.641665,
+            0.612185,
+            0.7657849999999999,
+            0.69816,
+            0.62092,
+            0.58604,
+            0.6562,
+            0.63512
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 47.25267716033197,
+      "full_speedup_vs_baseline": 1.747040724468271,
+      "full_speedup_vs_reduced": 1.895830814086286,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-20/case_3",
+      "reduced_speedup_vs_baseline": 0.9215172110757542,
+      "result_count": 16,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 1.117785,
+          "mean_ms": 0.7171281818181818,
+          "median_ms": 0.650135,
+          "minimum_ms": 0.60485,
+          "q1_ms": 0.6243225,
+          "q3_ms": 0.7509750000000001,
+          "samples_ms": [
+            0.6957450000000001,
+            0.62277,
+            0.650135,
+            0.6176,
+            1.117785,
+            0.836715,
+            0.8062050000000001,
+            0.60485,
+            0.634955,
+            0.625875,
+            0.675775
+          ]
+        },
+        "full": {
+          "maximum_ms": 0.552755,
+          "mean_ms": 0.38675272727272725,
+          "median_ms": 0.372135,
+          "minimum_ms": 0.320555,
+          "q1_ms": 0.33786499999999997,
+          "q3_ms": 0.40458,
+          "samples_ms": [
+            0.552755,
+            0.334575,
+            0.395215,
+            0.320555,
+            0.413945,
+            0.422985,
+            0.37161,
+            0.372135,
+            0.3361,
+            0.33963,
+            0.394775
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 0.916695,
+          "mean_ms": 0.7118863636363636,
+          "median_ms": 0.705505,
+          "minimum_ms": 0.606375,
+          "q1_ms": 0.6536649999999999,
+          "q3_ms": 0.740715,
+          "samples_ms": [
+            0.752255,
+            0.748335,
+            0.643905,
+            0.6882199999999999,
+            0.733095,
+            0.916695,
+            0.729035,
+            0.705505,
+            0.606375,
+            0.64595,
+            0.66138
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 9.319879566405287,
+      "full_speedup_vs_baseline": 1.0891354914419962,
+      "full_speedup_vs_reduced": 1.102777538470852,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-21/case_1",
+      "reduced_speedup_vs_baseline": 0.9876293753246258,
+      "result_count": 180,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 2.657755,
+          "mean_ms": 2.351835909090909,
+          "median_ms": 2.338815,
+          "minimum_ms": 2.11649,
+          "q1_ms": 2.2762625,
+          "q3_ms": 2.4123400000000004,
+          "samples_ms": [
+            2.657755,
+            2.275825,
+            2.2767,
+            2.56478,
+            2.360585,
+            2.4317,
+            2.39298,
+            2.282265,
+            2.338815,
+            2.11649,
+            2.1723
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.760395,
+          "mean_ms": 2.175520909090909,
+          "median_ms": 2.147405,
+          "minimum_ms": 1.988785,
+          "q1_ms": 2.005385,
+          "q3_ms": 2.1942399999999997,
+          "samples_ms": [
+            2.760395,
+            2.16262,
+            1.9922499999999999,
+            1.990615,
+            2.1755,
+            2.45483,
+            2.21298,
+            1.988785,
+            2.01852,
+            2.147405,
+            2.02683
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 2.517275,
+          "mean_ms": 2.350393181818182,
+          "median_ms": 2.36811,
+          "minimum_ms": 2.20739,
+          "q1_ms": 2.26002,
+          "q3_ms": 2.4252075,
+          "samples_ms": [
+            2.517275,
+            2.221845,
+            2.20739,
+            2.268335,
+            2.36811,
+            2.478335,
+            2.4481,
+            2.38834,
+            2.402315,
+            2.302575,
+            2.251705
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 10.233465782530837,
+      "full_speedup_vs_baseline": 1.1206012542816486,
+      "full_speedup_vs_reduced": 1.1140009010233052,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-21/case_2",
+      "reduced_speedup_vs_baseline": 1.0059249083661246,
+      "result_count": 180,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 3.564755,
+          "mean_ms": 2.4505386363636363,
+          "median_ms": 2.35059,
+          "minimum_ms": 1.865125,
+          "q1_ms": 2.1764425000000003,
+          "q3_ms": 2.5418425,
+          "samples_ms": [
+            2.190715,
+            2.35059,
+            2.509175,
+            2.57451,
+            2.16217,
+            2.19903,
+            1.90999,
+            1.865125,
+            2.3897,
+            3.564755,
+            3.240165
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.666115,
+          "mean_ms": 2.1321595454545452,
+          "median_ms": 2.097615,
+          "minimum_ms": 1.69628,
+          "q1_ms": 1.8164875,
+          "q3_ms": 2.4348625,
+          "samples_ms": [
+            2.02658,
+            2.27949,
+            2.609375,
+            1.69628,
+            2.097615,
+            2.144485,
+            1.71662,
+            1.916355,
+            1.710605,
+            2.666115,
+            2.590235
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 2.892025,
+          "mean_ms": 2.3770613636363636,
+          "median_ms": 2.336745,
+          "minimum_ms": 1.977625,
+          "q1_ms": 2.18218,
+          "q3_ms": 2.5407900000000003,
+          "samples_ms": [
+            2.679685,
+            2.892025,
+            2.401895,
+            2.05975,
+            2.21949,
+            2.336745,
+            2.17088,
+            2.19348,
+            1.977625,
+            2.8546050000000003,
+            2.361495
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 10.196048956858162,
+      "full_speedup_vs_baseline": 1.151060043432488,
+      "full_speedup_vs_reduced": 1.1135367524304134,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-21/case_3",
+      "reduced_speedup_vs_baseline": 1.033697397881279,
+      "result_count": 180,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 3.21142,
+          "mean_ms": 2.6183531818181818,
+          "median_ms": 2.613125,
+          "minimum_ms": 2.264395,
+          "q1_ms": 2.3848575,
+          "q3_ms": 2.7226575,
+          "samples_ms": [
+            2.613125,
+            2.74747,
+            2.2899950000000002,
+            2.306415,
+            3.21142,
+            2.4633,
+            2.541995,
+            2.989265,
+            2.67666,
+            2.697845,
+            2.264395
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.68047,
+          "mean_ms": 2.3092377272727274,
+          "median_ms": 2.27019,
+          "minimum_ms": 2.092005,
+          "q1_ms": 2.181035,
+          "q3_ms": 2.4005975,
+          "samples_ms": [
+            2.4597,
+            2.27019,
+            2.211135,
+            2.503345,
+            2.68047,
+            2.229405,
+            2.3157200000000002,
+            2.150935,
+            2.341495,
+            2.147215,
+            2.092005
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 3.12701,
+          "mean_ms": 2.5668759090909092,
+          "median_ms": 2.52794,
+          "minimum_ms": 2.187605,
+          "q1_ms": 2.490455,
+          "q3_ms": 2.6640725,
+          "samples_ms": [
+            2.503155,
+            2.187605,
+            2.61964,
+            2.65444,
+            2.703255,
+            2.49892,
+            2.48199,
+            2.673705,
+            3.12701,
+            2.257975,
+            2.52794
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 8.897572829482336,
+      "full_speedup_vs_baseline": 1.0977534569998333,
+      "full_speedup_vs_reduced": 1.0976655958114994,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-22/case_1",
+      "reduced_speedup_vs_baseline": 1.0000800436751132,
+      "result_count": 180,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 2.5581,
+          "mean_ms": 2.414881818181818,
+          "median_ms": 2.436365,
+          "minimum_ms": 2.295735,
+          "q1_ms": 2.366785,
+          "q3_ms": 2.44455,
+          "samples_ms": [
+            2.5581,
+            2.29712,
+            2.394145,
+            2.521125,
+            2.295735,
+            2.43844,
+            2.436365,
+            2.440705,
+            2.363335,
+            2.370235,
+            2.448395
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.68429,
+          "mean_ms": 2.277356363636364,
+          "median_ms": 2.21941,
+          "minimum_ms": 2.07968,
+          "q1_ms": 2.178045,
+          "q3_ms": 2.3486975,
+          "samples_ms": [
+            2.68429,
+            2.07968,
+            2.39502,
+            2.194815,
+            2.21941,
+            2.283815,
+            2.41933,
+            2.161275,
+            2.2123749999999998,
+            2.098535,
+            2.302375
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 3.08707,
+          "mean_ms": 2.5031854545454544,
+          "median_ms": 2.4361699999999997,
+          "minimum_ms": 2.243755,
+          "q1_ms": 2.3179049999999997,
+          "q3_ms": 2.5983725,
+          "samples_ms": [
+            2.51763,
+            2.4361699999999997,
+            2.621705,
+            2.57504,
+            2.347935,
+            3.08707,
+            2.802815,
+            2.2671099999999997,
+            2.313815,
+            2.243755,
+            2.321995
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 8.768101814018515,
+      "full_speedup_vs_baseline": 1.1040194607375073,
+      "full_speedup_vs_reduced": 1.0961078524985224,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-22/case_2",
+      "reduced_speedup_vs_baseline": 1.0072179103734646,
+      "result_count": 180,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 2.530455,
+          "mean_ms": 2.4245627272727273,
+          "median_ms": 2.42807,
+          "minimum_ms": 2.333165,
+          "q1_ms": 2.3873225,
+          "q3_ms": 2.4571300000000003,
+          "samples_ms": [
+            2.469365,
+            2.333165,
+            2.451765,
+            2.42807,
+            2.530455,
+            2.372195,
+            2.462495,
+            2.44054,
+            2.379515,
+            2.407495,
+            2.39513
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.76745,
+          "mean_ms": 2.245028181818182,
+          "median_ms": 2.1993,
+          "minimum_ms": 2.057765,
+          "q1_ms": 2.1383475,
+          "q3_ms": 2.2523175,
+          "samples_ms": [
+            2.18898,
+            2.09594,
+            2.76745,
+            2.253185,
+            2.20558,
+            2.174005,
+            2.398965,
+            2.10269,
+            2.057765,
+            2.1993,
+            2.25145
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 2.68415,
+          "mean_ms": 2.398515,
+          "median_ms": 2.41067,
+          "minimum_ms": 2.23331,
+          "q1_ms": 2.2885,
+          "q3_ms": 2.4729824999999996,
+          "samples_ms": [
+            2.279605,
+            2.297395,
+            2.50226,
+            2.48316,
+            2.41199,
+            2.462805,
+            2.23331,
+            2.266535,
+            2.351785,
+            2.41067,
+            2.68415
+          ]
+        }
+      },
+      "workload": "fk_support"
+    },
+    {
+      "full_latency_reduction_vs_reduced_percent": 7.616043549320494,
+      "full_speedup_vs_baseline": 1.0875168937135882,
+      "full_speedup_vs_reduced": 1.0824390277481397,
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ],
+        "reduced": [
+          "SCAN deployment_schedules"
+        ]
+      },
+      "query_id": "IX-22/case_3",
+      "reduced_speedup_vs_baseline": 1.0046911334821438,
+      "result_count": 180,
+      "result_equivalent": true,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 2.62907,
+          "mean_ms": 2.4037290909090907,
+          "median_ms": 2.36977,
+          "minimum_ms": 2.24679,
+          "q1_ms": 2.280635,
+          "q3_ms": 2.5031274999999997,
+          "samples_ms": [
+            2.58675,
+            2.254915,
+            2.24679,
+            2.62907,
+            2.507535,
+            2.49872,
+            2.421585,
+            2.30385,
+            2.25742,
+            2.36977,
+            2.364615
+          ]
+        },
+        "full": {
+          "maximum_ms": 2.94811,
+          "mean_ms": 2.235051818181818,
+          "median_ms": 2.179065,
+          "minimum_ms": 2.07088,
+          "q1_ms": 2.1236325000000003,
+          "q3_ms": 2.206415,
+          "samples_ms": [
+            2.140755,
+            2.07088,
+            2.22026,
+            2.94811,
+            2.10647,
+            2.15972,
+            2.179065,
+            2.19257,
+            2.10651,
+            2.28109,
+            2.18014
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 2.515725,
+          "mean_ms": 2.3776686363636363,
+          "median_ms": 2.358705,
+          "minimum_ms": 2.251525,
+          "q1_ms": 2.3322975,
+          "q3_ms": 2.4193724999999997,
+          "samples_ms": [
+            2.31635,
+            2.3351800000000003,
+            2.515725,
+            2.358705,
+            2.447415,
+            2.340715,
+            2.329415,
+            2.39133,
+            2.251525,
+            2.48898,
+            2.379015
+          ]
+        }
+      },
+      "workload": "fk_support"
+    }
+  ],
+  "read_summary": {
+    "combined_workload": {
+      "full_at_least_10_percent_higher_latency": 4,
+      "full_at_least_10_percent_lower_latency": 29,
+      "full_faster_than_reduced": 48,
+      "full_latency_reduction_vs_reduced_percent": 10.384861448621885,
+      "full_speedup_vs_baseline": 1.4829572749456592,
+      "full_speedup_vs_reduced": 1.1158828922935609,
+      "median_full_speedup_vs_reduced": 1.102777538470852,
+      "queries": 61,
+      "reduced_speedup_vs_baseline": 1.328954216600294,
+      "sum_median_ms": {
+        "baseline": 89.892955,
+        "full": 60.61736,
+        "reduced": 67.641875
+      }
+    },
+    "fk_support_workload": {
+      "full_at_least_10_percent_higher_latency": 0,
+      "full_at_least_10_percent_lower_latency": 23,
+      "full_faster_than_reduced": 30,
+      "full_latency_reduction_vs_reduced_percent": 19.867259550489536,
+      "full_speedup_vs_baseline": 1.270619049679272,
+      "full_speedup_vs_reduced": 1.2479293661871875,
+      "median_full_speedup_vs_reduced": 1.3158229954884737,
+      "queries": 30,
+      "reduced_speedup_vs_baseline": 1.0181818651815273,
+      "sum_median_ms": {
+        "baseline": 33.480075,
+        "full": 26.34942,
+        "reduced": 32.882215
+      }
+    },
+    "retrieval_workload": {
+      "full_at_least_10_percent_higher_latency": 4,
+      "full_at_least_10_percent_lower_latency": 6,
+      "full_faster_than_reduced": 18,
+      "full_latency_reduction_vs_reduced_percent": 1.4146283364106393,
+      "full_speedup_vs_baseline": 1.6462290992688793,
+      "full_speedup_vs_reduced": 1.0143492722352143,
+      "median_full_speedup_vs_reduced": 1.0058436416263894,
+      "queries": 31,
+      "reduced_speedup_vs_baseline": 1.622941075948384,
+      "sum_median_ms": {
+        "baseline": 56.41288,
+        "full": 34.26794,
+        "reduced": 34.75966
+      }
+    }
+  },
+  "records_per_configuration": 62800,
+  "reduced_query_comparison_sha256": "7de006d64738eeb256b5d2de691f9d0c674708b5099fd74cb7e35355a1b083b0",
+  "retrieval_queries": 31,
+  "source_database_hashes": {
+    "baseline": "13255bea054cdd81e98489a6834571033c5ec4f76d113609782a753905415a38",
+    "full": "3116e649fd871776ead3806787b22ddd84dd0fb1a2467feec1d51669f5220d02",
+    "reduced": "38fb3b051e43c69fc972b9e497156af8f9e81574dc20351aa472e8b50095722e"
+  },
+  "sqlite_version": "3.45.3",
+  "storage": {
+    "baseline": {
+      "analyze_executed": true,
+      "file_bytes": 8241152,
+      "freelist_pages": 0,
+      "indexes": 27,
+      "page_count": 2012,
+      "page_size": 4096,
+      "vacuum_executed": true
+    },
+    "full": {
+      "analyze_executed": true,
+      "file_bytes": 11833344,
+      "freelist_pages": 0,
+      "indexes": 64,
+      "page_count": 2889,
+      "page_size": 4096,
+      "vacuum_executed": true
+    },
+    "reduced": {
+      "analyze_executed": true,
+      "file_bytes": 11436032,
+      "freelist_pages": 0,
+      "indexes": 54,
+      "page_count": 2792,
+      "page_size": 4096,
+      "vacuum_executed": true
+    }
+  },
+  "storage_comparison": {
+    "additional_full_bytes_vs_reduced": 397312,
+    "full_overhead_vs_baseline_percent": 43.588469184890656,
+    "full_overhead_vs_reduced_percent": 3.474212034383961,
+    "reduced_overhead_vs_baseline_percent": 38.76739562624254,
+    "reduction_from_full_percent": 3.357563170647282
+  },
+  "timed_read_executions": 40260,
+  "total_committed_test_inserts": 36918,
+  "write_results": {
+    "computational_operational_858": {
+      "full_overhead_vs_baseline_percent": 26.498741161991934,
+      "full_overhead_vs_reduced_percent": 2.6521744806398573,
+      "inserted_records_per_trial": 858,
+      "reduced_overhead_vs_baseline_percent": 23.23045449548613,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 121.6051,
+          "mean_ms": 78.30144285714286,
+          "median_ms": 74.5926,
+          "minimum_ms": 52.3669,
+          "q1_ms": 67.73310000000001,
+          "q3_ms": 82.03965,
+          "samples_ms": [
+            77.2202,
+            121.6051,
+            52.3669,
+            86.8591,
+            66.5106,
+            74.5926,
+            68.9556
+          ]
+        },
+        "full": {
+          "maximum_ms": 123.9376,
+          "mean_ms": 92.87008571428571,
+          "median_ms": 94.3587,
+          "minimum_ms": 69.1228,
+          "q1_ms": 82.25225,
+          "q3_ms": 99.0835,
+          "samples_ms": [
+            94.0518,
+            69.1228,
+            100.4704,
+            94.3587,
+            97.6966,
+            70.4527,
+            123.9376
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 109.925,
+          "mean_ms": 95.45588571428571,
+          "median_ms": 91.9208,
+          "minimum_ms": 82.4971,
+          "q1_ms": 88.29069999999999,
+          "q3_ms": 103.63345,
+          "samples_ms": [
+            89.3106,
+            109.925,
+            87.2708,
+            91.9208,
+            82.4971,
+            105.5949,
+            101.672
+          ]
+        }
+      },
+      "trials": [
+        {
+          "configuration": "full",
+          "elapsed_ms": 94.0518,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 1
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 89.3106,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 1
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 77.2202,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 1
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 109.925,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 2
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 121.6051,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 2
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 69.1228,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 2
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 52.3669,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 3
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 100.4704,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 3
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 87.2708,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 3
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 94.3587,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 4
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 91.9208,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 4
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 86.8591,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 4
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 82.4971,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 5
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 66.5106,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 5
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 97.6966,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 5
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 74.5926,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 6
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 70.4527,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 6
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 105.5949,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 6
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 123.9376,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 7
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 101.672,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 7
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 68.9556,
+          "inserted_records": 858,
+          "integrity_passed": true,
+          "trial": 7
+        }
+      ]
+    },
+    "operational_900": {
+      "full_overhead_vs_baseline_percent": 36.06295160477231,
+      "full_overhead_vs_reduced_percent": 6.413980040248046,
+      "inserted_records_per_trial": 900,
+      "reduced_overhead_vs_baseline_percent": 27.861913964039676,
+      "timings": {
+        "baseline": {
+          "maximum_ms": 132.9863,
+          "mean_ms": 99.34174285714286,
+          "median_ms": 95.216,
+          "minimum_ms": 63.4443,
+          "q1_ms": 84.94995,
+          "q3_ms": 116.92285000000001,
+          "samples_ms": [
+            101.2805,
+            132.5652,
+            82.9225,
+            132.9863,
+            95.216,
+            86.9774,
+            63.4443
+          ]
+        },
+        "full": {
+          "maximum_ms": 150.158,
+          "mean_ms": 123.15535714285714,
+          "median_ms": 129.5537,
+          "minimum_ms": 98.4131,
+          "q1_ms": 106.2507,
+          "q3_ms": 135.73065,
+          "samples_ms": [
+            137.8783,
+            129.5537,
+            133.583,
+            150.158,
+            98.4131,
+            99.1971,
+            113.3043
+          ]
+        },
+        "reduced": {
+          "maximum_ms": 186.9808,
+          "mean_ms": 131.4480142857143,
+          "median_ms": 121.745,
+          "minimum_ms": 93.4702,
+          "q1_ms": 114.76644999999999,
+          "q3_ms": 144.2036,
+          "samples_ms": [
+            147.1272,
+            186.9808,
+            141.28,
+            93.4702,
+            110.0292,
+            121.745,
+            119.5037
+          ]
+        }
+      },
+      "trials": [
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 101.2805,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 1
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 137.8783,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 1
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 147.1272,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 1
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 129.5537,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 2
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 186.9808,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 2
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 132.5652,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 2
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 141.28,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 3
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 82.9225,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 3
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 133.583,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 3
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 132.9863,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 4
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 150.158,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 4
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 93.4702,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 4
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 98.4131,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 5
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 110.0292,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 5
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 95.216,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 5
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 121.745,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 6
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 86.9774,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 6
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 99.1971,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 6
+        },
+        {
+          "configuration": "baseline",
+          "elapsed_ms": 63.4443,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 7
+        },
+        {
+          "configuration": "full",
+          "elapsed_ms": 113.3043,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 7
+        },
+        {
+          "configuration": "reduced",
+          "elapsed_ms": 119.5037,
+          "inserted_records": 900,
+          "integrity_passed": true,
+          "trial": 7
+        }
+      ]
+    }
+  },
+  "write_workload_counts": {
+    "computational_operational_858": {
+      "allocation_equity_assessments": 60,
+      "allocation_results": 24,
+      "allocation_runs": 3,
+      "assignments": 48,
+      "audit_logs": 72,
+      "demand_forecasts": 300,
+      "deployment_assignments": 48,
+      "deployment_schedules": 48,
+      "equity_assessments": 60,
+      "forecast_runs": 3,
+      "operational_events": 72,
+      "oversight_decisions": 72,
+      "service_requests": 24,
+      "unit_capacity_periods": 24
+    },
+    "operational_900": {
+      "audit_logs": 300,
+      "operational_events": 300,
+      "service_requests": 300
+    }
+  }
+}

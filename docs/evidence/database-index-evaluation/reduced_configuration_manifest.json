@@ -1,0 +1,241 @@
+{
+  "automatic_indexes": 27,
+  "baseline_sha256": "13255bea054cdd81e98489a6834571033c5ec4f76d113609782a753905415a38",
+  "design_sha256": "cf8bcb294995a2e6cb2d414e032092ad10c17cd1e8ec5867b2aa2c26159ae138",
+  "excluded_candidate_ids": [
+    "IX-05",
+    "IX-07",
+    "IX-09",
+    "IX-11",
+    "IX-12",
+    "IX-13",
+    "IX-17",
+    "IX-20",
+    "IX-21",
+    "IX-22"
+  ],
+  "experiment": "reduced_candidate_index_configuration",
+  "foreign_key_coverage": {
+    "baseline": 8,
+    "full": 42,
+    "reduced": 32,
+    "reduced_uncovered": 15,
+    "total_relationships": 47
+  },
+  "full_indexed_sha256": "3116e649fd871776ead3806787b22ddd84dd0fb1a2467feec1d51669f5220d02",
+  "limitations": [
+    "Synthetic operational workload",
+    "Reduced database compacted with VACUUM",
+    "Foreign-key prefix coverage is not constraint validity",
+    "Query-plan equivalence not yet evaluated",
+    "Reduced configuration performance not yet benchmarked",
+    "No permanent index selection"
+  ],
+  "lost_coverage": [
+    {
+      "child_columns": [
+        "assessment_id",
+        "community_id"
+      ],
+      "parent_columns": [
+        "assessment_id",
+        "community_id"
+      ],
+      "parent_table": "equity_assessments",
+      "table": "allocation_equity_assessments"
+    },
+    {
+      "child_columns": [
+        "community_id"
+      ],
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities",
+      "table": "allocation_equity_assessments"
+    },
+    {
+      "child_columns": [
+        "community_id"
+      ],
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities",
+      "table": "allocation_results"
+    },
+    {
+      "child_columns": [
+        "forecast_run_id"
+      ],
+      "parent_columns": [
+        "forecast_run_id"
+      ],
+      "parent_table": "forecast_runs",
+      "table": "allocation_runs"
+    },
+    {
+      "child_columns": [
+        "allocation_result_id",
+        "unit_id"
+      ],
+      "parent_columns": [
+        "allocation_result_id",
+        "unit_id"
+      ],
+      "parent_table": "allocation_results",
+      "table": "assignments"
+    },
+    {
+      "child_columns": [
+        "community_id"
+      ],
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities",
+      "table": "demand_forecasts"
+    },
+    {
+      "child_columns": [
+        "allocation_run_id"
+      ],
+      "parent_columns": [
+        "allocation_run_id"
+      ],
+      "parent_table": "allocation_runs",
+      "table": "deployment_schedules"
+    },
+    {
+      "child_columns": [
+        "destination_community_id"
+      ],
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities",
+      "table": "deployment_schedules"
+    },
+    {
+      "child_columns": [
+        "origin_community_id"
+      ],
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities",
+      "table": "deployment_schedules"
+    },
+    {
+      "child_columns": [
+        "forecast_run_id"
+      ],
+      "parent_columns": [
+        "forecast_run_id"
+      ],
+      "parent_table": "forecast_runs",
+      "table": "equity_assessments"
+    }
+  ],
+  "original_experiment_manifest_sha256": "0f83af452ce8c6dcda0acb42afa0cbc76ec3be01228a80bdceb3ed143c16b48f",
+  "performance_report_sha256": "9962b69e3e0edd3b98afaff5c77b31b58873a7f243620fe6d7cbaaf99a90b58f",
+  "query_comparison_sha256": "329de36ed1dcbf8ff9a89fea85d80bd13b8bd49bb5b4c0a7c029a43294692ae9",
+  "records_per_database": 62800,
+  "reduced": {
+    "analyze_executed": true,
+    "file": "reduced.sqlite3",
+    "sha256": "38fb3b051e43c69fc972b9e497156af8f9e81574dc20351aa472e8b50095722e",
+    "size_bytes": 11436032,
+    "vacuum_executed": true
+  },
+  "retained_candidate_ids": [
+    "IX-01",
+    "IX-02",
+    "IX-03",
+    "IX-04",
+    "IX-06",
+    "IX-08",
+    "IX-10",
+    "IX-14",
+    "IX-15",
+    "IX-16",
+    "IX-18",
+    "IX-19",
+    "IX-23",
+    "IX-24",
+    "IX-25",
+    "IX-26",
+    "IX-27",
+    "IX-28",
+    "IX-29",
+    "IX-30",
+    "IX-31",
+    "IX-32",
+    "IX-33",
+    "IX-34",
+    "IX-35",
+    "IX-36",
+    "IX-37"
+  ],
+  "retained_candidate_indexes": 27,
+  "schema_sha256": "656ab1ffd6a01c7f55a707977d501211110840a87e80d3992515500133f9fe1f",
+  "sqlite_version": "3.45.3",
+  "storage": {
+    "baseline_bytes": 8568832,
+    "full_bytes": 12161024,
+    "reduced_bytes": 11436032,
+    "reduced_freelist_pages": 0,
+    "reduced_overhead_from_baseline_percent": 33.46080305927342,
+    "reduced_page_count": 2792,
+    "reduced_page_size": 4096,
+    "reduction_from_full_bytes": 724992,
+    "reduction_from_full_percent": 5.961603233411927
+  },
+  "table_counts": {
+    "allocation_equity_assessments": 1800,
+    "allocation_results": 720,
+    "allocation_runs": 90,
+    "assignments": 1440,
+    "audit_logs": 2160,
+    "communities": 20,
+    "demand_forecasts": 9000,
+    "deployment_assignments": 1440,
+    "deployment_schedules": 1440,
+    "equity_assessments": 1800,
+    "forecast_runs": 90,
+    "historical_demand": 36500,
+    "mobile_units": 10,
+    "operational_events": 2160,
+    "oversight_decisions": 2160,
+    "schema_migrations": 1,
+    "service_categories": 5,
+    "service_requests": 820,
+    "travel_matrix": 400,
+    "unit_capabilities": 24,
+    "unit_capacity_periods": 720
+  },
+  "table_data_fingerprints": {
+    "allocation_equity_assessments": "8b4c321ac7e8e8b761bd7fc33fbc43374ca5dae4bcef9b29e8a3923908272133",
+    "allocation_results": "cd468ea56d2f58a97dea68d40bbaa76d0d3e96acdbbe4020e061266d5e51d031",
+    "allocation_runs": "bb641bd2a7456b29db9eff3f4c319f396e201ea2b69d197d4c98be55428eab79",
+    "assignments": "b9c3c66b5fa9f6e013c66e024a88791353c47ed5512dea73e487fab5b6bb3962",
+    "audit_logs": "a9d2084ec1423759c67ba200511f4776f5f5eac1a00d01a2a0f62289b508fe53",
+    "communities": "ed33591acc3e46e407b2b0c08c77f0714b2ea830d580af7fe28b4f6aa0152692",
+    "demand_forecasts": "2dec404bf56766dd1b7b8533e523f15a9dce497f3cde9fb97d93d56b2657685f",
+    "deployment_assignments": "189fb10ac89359be40708f98c960faf5dde24a4328613aaeda5681cc724fb30e",
+    "deployment_schedules": "20ed62729cd98a9df007f7fcde5d629ae3d89d30659d7348c90e394f867dfecd",
+    "equity_assessments": "ea2e2a5495419c9e2313e05fd91a269f1d1ff41daa193039febb2ecf99de8b48",
+    "forecast_runs": "0c8035f6f4a4096b0e74027b5873f00522613a56560f99d3f588094850362ca4",
+    "historical_demand": "2f117e65cba2f477e8240efa4873c849b8d5665965622f76f392f94440b6d3ed",
+    "mobile_units": "788c10415c25a8fd00fc9ab2554eebc0a372b0e43a516722ef999eaa85dc5a4e",
+    "operational_events": "c39b7be729f1e6568a936b535611469cfe935dc1d4ab960b406a21d271b670a5",
+    "oversight_decisions": "64405a4213c0c05ecc59658d11c0fcc60d12a625dda7314945ab569a3dbd7ed3",
+    "schema_migrations": "f1a5f54390dd19a2e62bef467750f07762b42dbe477f0b1136d4d1447dbc995a",
+    "service_categories": "996759ff7c5cd5ec020d865ee2e79188cc920107efb6db685737f3bed72bc7d9",
+    "service_requests": "78ab0c158db1b90bbe05e2aef6d0f88792e5516e8870e8e7cbb94c86f2becb01",
+    "travel_matrix": "dc12052e7185b964865374cee5b48e5bb06cb75a7595031b8dc6faca663afd49",
+    "unit_capabilities": "8dc36623d7b6d1c16a9f10a99a659a355779dcb3465ee3adf8de5557daa45714",
+    "unit_capacity_periods": "a5af1fd76d3f47a40e09e17061d2ad31dfc367caac8d32939d630c07b30c25d2"
+  },
+  "total_indexes": 54
+}

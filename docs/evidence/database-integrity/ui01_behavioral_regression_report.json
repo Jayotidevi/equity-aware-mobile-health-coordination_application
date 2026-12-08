@@ -1,0 +1,1447 @@
+{
+  "active_statuses": [
+    "confirmed",
+    "in_progress"
+  ],
+  "experiment": "canonical_ui01_behavioral_regression",
+  "group_summary": {
+    "BR-01": {
+      "allowed": 8,
+      "cases": 8,
+      "passed": 8,
+      "rejected": 0
+    },
+    "BR-02": {
+      "allowed": 60,
+      "cases": 64,
+      "passed": 64,
+      "rejected": 4
+    },
+    "BR-03": {
+      "allowed": 60,
+      "cases": 64,
+      "passed": 64,
+      "rejected": 4
+    },
+    "BR-04": {
+      "allowed": 60,
+      "cases": 64,
+      "passed": 64,
+      "rejected": 4
+    },
+    "BR-05": {
+      "allowed": 4,
+      "cases": 4,
+      "passed": 4,
+      "rejected": 0
+    },
+    "BR-06": {
+      "allowed": 0,
+      "cases": 4,
+      "passed": 4,
+      "rejected": 0
+    },
+    "BR-07": {
+      "allowed": 0,
+      "cases": 2,
+      "passed": 2,
+      "rejected": 0
+    },
+    "BR-08": {
+      "allowed": 0,
+      "cases": 3,
+      "passed": 3,
+      "rejected": 3
+    },
+    "BR-09": {
+      "allowed": 0,
+      "cases": 5,
+      "passed": 5,
+      "rejected": 5
+    },
+    "BR-10": {
+      "allowed": 0,
+      "cases": 1,
+      "passed": 1,
+      "rejected": 0
+    }
+  },
+  "index_name": "uq_assignments_active_request",
+  "integrity_requirement": "IE-03",
+  "limitations": [
+    "Synthetic minimal relational fixtures",
+    "In-memory databases",
+    "Assignment uniqueness isolated from lifecycle policy",
+    "Capacity reservation not implemented by these tests",
+    "Concurrent transaction tests pending",
+    "Full populated-workload query regression pending integrated testing"
+  ],
+  "passed_cases": 219,
+  "protected_artifacts_unchanged": true,
+  "results": [
+    {
+      "case": "proposed",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded",
+      "group": "BR-01",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + confirmed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + in_progress",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + confirmed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + in_progress",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + confirmed",
+      "group": "BR-02",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "confirmed + in_progress",
+      "group": "BR-02",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "confirmed + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + confirmed",
+      "group": "BR-02",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "in_progress + in_progress",
+      "group": "BR-02",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "in_progress + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + confirmed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + in_progress",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + confirmed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + in_progress",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + confirmed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + in_progress",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + proposed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + pending_review",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + confirmed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + in_progress",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + completed",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + rejected",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + cancelled",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + superseded",
+      "group": "BR-02",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to confirmed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to in_progress",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to confirmed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to in_progress",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + update to confirmed",
+      "group": "BR-03",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "confirmed + update to in_progress",
+      "group": "BR-03",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "confirmed + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + update to confirmed",
+      "group": "BR-03",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "in_progress + update to in_progress",
+      "group": "BR-03",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "in_progress + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to confirmed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to in_progress",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to confirmed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to in_progress",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to confirmed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to in_progress",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to proposed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to pending_review",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to confirmed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to in_progress",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to completed",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to rejected",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to cancelled",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + update to superseded",
+      "group": "BR-03",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move confirmed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move in_progress",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "proposed + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move confirmed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move in_progress",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "pending_review + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + move confirmed",
+      "group": "BR-04",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "confirmed + move in_progress",
+      "group": "BR-04",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "confirmed + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + move confirmed",
+      "group": "BR-04",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "in_progress + move in_progress",
+      "group": "BR-04",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "in_progress + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move confirmed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move in_progress",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move confirmed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move in_progress",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "rejected + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move confirmed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move in_progress",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "cancelled + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move proposed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move pending_review",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move confirmed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move in_progress",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move completed",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move rejected",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move cancelled",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "superseded + move superseded",
+      "group": "BR-04",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed / BR_U001",
+      "group": "BR-05",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "confirmed / BR_U002",
+      "group": "BR-05",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress / BR_U001",
+      "group": "BR-05",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "in_progress / BR_U002",
+      "group": "BR-05",
+      "outcome": "ALLOWED",
+      "passed": true
+    },
+    {
+      "case": "completed",
+      "group": "BR-06",
+      "outcome": "HISTORY PRESERVED",
+      "passed": true
+    },
+    {
+      "case": "cancelled",
+      "group": "BR-06",
+      "outcome": "HISTORY PRESERVED",
+      "passed": true
+    },
+    {
+      "case": "superseded",
+      "group": "BR-06",
+      "outcome": "HISTORY PRESERVED",
+      "passed": true
+    },
+    {
+      "case": "rejected",
+      "group": "BR-06",
+      "outcome": "HISTORY PRESERVED",
+      "passed": true
+    },
+    {
+      "case": "multi-insert conflict",
+      "group": "BR-07",
+      "outcome": "ROLLED BACK",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "failed replacement",
+      "group": "BR-07",
+      "outcome": "ROLLED BACK",
+      "passed": true,
+      "sqlite_errorcode": 2067,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_UNIQUE"
+    },
+    {
+      "case": "invalid authorization / confirmed",
+      "group": "BR-08",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 275,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_CHECK"
+    },
+    {
+      "case": "invalid authorization / in_progress",
+      "group": "BR-08",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 275,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_CHECK"
+    },
+    {
+      "case": "invalid authorization / proposed",
+      "group": "BR-08",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 275,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_CHECK"
+    },
+    {
+      "case": "unknown request",
+      "group": "BR-09",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 787,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_FOREIGNKEY"
+    },
+    {
+      "case": "unknown unit",
+      "group": "BR-09",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 787,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_FOREIGNKEY"
+    },
+    {
+      "case": "missing capacity period",
+      "group": "BR-09",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 787,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_FOREIGNKEY"
+    },
+    {
+      "case": "zero assigned capacity",
+      "group": "BR-09",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 275,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_CHECK"
+    },
+    {
+      "case": "self-referencing predecessor",
+      "group": "BR-09",
+      "outcome": "REJECTED",
+      "passed": true,
+      "sqlite_errorcode": 275,
+      "sqlite_errorname": "SQLITE_CONSTRAINT_CHECK"
+    },
+    {
+      "case": "successful replacement",
+      "group": "BR-10",
+      "outcome": "COMMITTED",
+      "passed": true
+    }
+  ],
+  "runtime_directory_empty": true,
+  "schema_sha256": "a72da8b9c85f6a838e43453f9cf372eccf8fb823aab35c329cdb9d55ef8101bf",
+  "sqlite_version": "3.45.3",
+  "test_groups": 10,
+  "total_cases": 219,
+  "total_indexes": 65
+}

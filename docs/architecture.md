@@ -382,3 +382,7 @@ These are identified as proposals. They are not approved requirements and they a
 - The week-specific tool or lesson for assignment A4 in Create Your Dream Apps with Cursor and Claude AI.
 - Availability and compatibility of Census, CDC, and HRSA files. The synthetic community-data fallback remains the path until those sources are verified.
 - Verification of scikit-learn `PoissonRegressor` and Google OR-Tools CP-SAT on this machine.
+
+## Stage 5.6 implementation checkpoint
+
+This checkpoint supersedes earlier proposed storage paths and database verification statuses. Both milestones use `db/runtime/mobile_health.sqlite3`, created by `scripts/initialize_database.py`. The physical schema has 21 tables, 65 indexes and 72 triggers. The backend package now contains `database.py`, `persistence.py` and `recovery.py`. The initialized database contains 37,071 records; read-only backend compatibility and six isolated persistence test groups passed. Public CDC SVI aggregate community attributes and synthetic operational inputs are the validated default; access gaps are synthetic. The separate Stage 5.5 model compatibility evidence remains in `docs/model-compatibility.md`. FastAPI operational endpoints, frontend integration, full autonomy and all-record application restart acceptance remain pending. Earlier architecture checks describe historical checkpoints, not current implementation status.

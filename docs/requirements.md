@@ -475,3 +475,7 @@ The following are not confirmed design decisions. They are recorded so implement
 The following are confirmed and are not open choices: the frontend stack (Next.js, React, TypeScript, and Tailwind CSS); demand prediction with Python 3.12.5 and scikit-learn `PoissonRegressor`; allocation with Google OR-Tools CP-SAT; and course assignment requirements A1 through A8. Python 3.12.5 in the isolated `.venv`, 64-bit Windows, `.venv/` Git exclusion, and synchronized commit `8d5dd4e` are verified environment facts. scikit-learn installation, `PoissonRegressor` execution, and CP-SAT execution are not verified. A fallback algorithm does not satisfy the Poisson regression or CP-SAT requirements.
 
 No additional product scope is introduced by this list.
+
+## Stage 5.6 storage implementation note
+
+SQLite is the selected database for both milestones. Database initialization and routine simulation persistence services are implemented and tested at the database layer; see `docs/database-design.md`. The original FR-13 application-level acceptance criteria and all other functional and nonfunctional requirements remain unchanged. No full application requirement is marked complete on the basis of these database tests alone.

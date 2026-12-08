@@ -1,0 +1,136 @@
+{
+  "schema_sha256": "908f45e93457aa1cbf703b0b3b5e266446ff987c043eef7c1ee8c4162223c018",
+  "previous_schema_sha256": "e2a4f011a8035bc55a121d4e40ec782058a44f4c8e9e1c6f8d1679b98c47cedb",
+  "sqlite_version": "3.45.3",
+  "trigger_count": 72,
+  "index_count": 65,
+  "cases": [
+    {
+      "case": "Horizon parent restriction F1",
+      "passed": true
+    },
+    {
+      "case": "Horizon parent restriction F2",
+      "passed": true
+    },
+    {
+      "case": "Allocation parent event reference",
+      "passed": true
+    },
+    {
+      "case": "Final forecast update",
+      "passed": true
+    },
+    {
+      "case": "Final forecast delete",
+      "passed": true
+    },
+    {
+      "case": "Final allocation update",
+      "passed": true
+    },
+    {
+      "case": "Final equity link delete",
+      "passed": true
+    },
+    {
+      "case": "Request service reverse check",
+      "passed": true
+    },
+    {
+      "case": "Adjacent intervals accepted",
+      "passed": true
+    },
+    {
+      "case": "Overlap on insert",
+      "passed": true
+    },
+    {
+      "case": "Deployment reverse destination check",
+      "passed": true
+    },
+    {
+      "case": "Event reverse assignment unit check",
+      "passed": true
+    },
+    {
+      "case": "audit_logs update",
+      "passed": true
+    },
+    {
+      "case": "audit_logs delete",
+      "passed": true
+    },
+    {
+      "case": "audit_logs replacement",
+      "passed": true
+    },
+    {
+      "case": "oversight_decisions update",
+      "passed": true
+    },
+    {
+      "case": "oversight_decisions delete",
+      "passed": true
+    },
+    {
+      "case": "oversight_decisions replacement",
+      "passed": true
+    },
+    {
+      "case": "schema_migrations update",
+      "passed": true
+    },
+    {
+      "case": "schema_migrations delete",
+      "passed": true
+    },
+    {
+      "case": "schema_migrations replacement",
+      "passed": true
+    },
+    {
+      "case": "equity_assessments update",
+      "passed": true
+    },
+    {
+      "case": "equity_assessments delete",
+      "passed": true
+    },
+    {
+      "case": "equity_assessments replacement",
+      "passed": true
+    },
+    {
+      "case": "allocation_results update",
+      "passed": true
+    },
+    {
+      "case": "allocation_results delete",
+      "passed": true
+    },
+    {
+      "case": "allocation_results replacement",
+      "passed": true
+    },
+    {
+      "case": "Active assignment destructive replacement",
+      "passed": true
+    },
+    {
+      "case": "Transaction rollback preserves all records",
+      "passed": true
+    },
+    {
+      "case": "Integrated populated integrity across all 21 tables",
+      "passed": true
+    }
+  ],
+  "passed_cases": 30,
+  "limitations": [
+    "Synthetic fixtures; not actual model or allocation execution",
+    "Capacity accounting, authorization and complete recommendation-set finalization remain application responsibilities",
+    "Recursive triggers and foreign keys must be enabled on every connection",
+    "Selected cross-reference checks, not exhaustive lifecycle coverage"
+  ]
+}

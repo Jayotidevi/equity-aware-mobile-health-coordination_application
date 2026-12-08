@@ -1,0 +1,43 @@
+{
+  "integrity_requirement": "IE-03",
+  "index": "uq_assignments_active_request",
+  "schema_sha256": "a72da8b9c85f6a838e43453f9cf372eccf8fb823aab35c329cdb9d55ef8101bf",
+  "behavioral_report_sha256": "f5cf036b5fb2d789bfa82d712e408020ba4b85119f3a850663b8a30915003e2b",
+  "sqlite_version": "3.45.3",
+  "journal_mode": "WAL",
+  "synchronous": "FULL",
+  "busy_timeout_ms": 250,
+  "total_cases": 4,
+  "passed_cases": 4,
+  "results": [
+    {
+      "case": "CT-01",
+      "description": "Writer contention and uncommitted isolation",
+      "passed": true
+    },
+    {
+      "case": "CT-02",
+      "description": "Conflicting assignment rejected after commit",
+      "passed": true
+    },
+    {
+      "case": "CT-03",
+      "description": "Assignment permitted after writer rollback",
+      "passed": true
+    },
+    {
+      "case": "CT-04",
+      "description": "Independent requests committed successfully",
+      "passed": true
+    }
+  ],
+  "durable_recovery": true,
+  "integrity_passed": true,
+  "limitations": [
+    "Controlled overlapping transactions",
+    "Two independent database connections",
+    "Synthetic fixtures",
+    "Not a concurrent workload stress test",
+    "Capacity accounting tested separately"
+  ]
+}

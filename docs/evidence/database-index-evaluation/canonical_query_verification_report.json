@@ -1,0 +1,3281 @@
+{
+  "candidate_usage": {
+    "baseline": {},
+    "canonical": {
+      "IX-01": 1,
+      "IX-02": 1,
+      "IX-03": 1,
+      "IX-04": 1,
+      "IX-05": 3,
+      "IX-06": 1,
+      "IX-07": 3,
+      "IX-08": 1,
+      "IX-09": 3,
+      "IX-10": 1,
+      "IX-11": 3,
+      "IX-12": 3,
+      "IX-13": 3,
+      "IX-14": 1,
+      "IX-15": 1,
+      "IX-16": 1,
+      "IX-17": 3,
+      "IX-18": 1,
+      "IX-19": 1,
+      "IX-20": 3,
+      "IX-21": 3,
+      "IX-22": 3,
+      "IX-23": 1,
+      "IX-24": 1,
+      "IX-25": 1,
+      "IX-26": 1,
+      "IX-27": 1,
+      "IX-28": 1,
+      "IX-29": 1,
+      "IX-30": 1,
+      "IX-31": 1,
+      "IX-32": 1,
+      "IX-33": 1,
+      "IX-34": 1,
+      "IX-35": 1,
+      "IX-36": 1,
+      "IX-37": 1
+    },
+    "full": {
+      "IX-01": 1,
+      "IX-02": 1,
+      "IX-03": 1,
+      "IX-04": 1,
+      "IX-05": 3,
+      "IX-06": 1,
+      "IX-07": 3,
+      "IX-08": 1,
+      "IX-09": 3,
+      "IX-10": 1,
+      "IX-11": 3,
+      "IX-12": 3,
+      "IX-13": 3,
+      "IX-14": 1,
+      "IX-15": 1,
+      "IX-16": 1,
+      "IX-17": 3,
+      "IX-18": 1,
+      "IX-19": 1,
+      "IX-20": 3,
+      "IX-21": 3,
+      "IX-22": 3,
+      "IX-23": 1,
+      "IX-24": 1,
+      "IX-25": 1,
+      "IX-26": 1,
+      "IX-27": 1,
+      "IX-28": 1,
+      "IX-29": 1,
+      "IX-30": 1,
+      "IX-31": 1,
+      "IX-32": 1,
+      "IX-33": 1,
+      "IX-34": 1,
+      "IX-35": 1,
+      "IX-36": 1,
+      "IX-37": 1
+    }
+  },
+  "canonical_population_manifest_sha256": "cf602e2de9afe07929fb388ba2149b2b2f4154ee57ea7de0d38fb8dec5b57c63",
+  "canonical_schema_sha256": "d74627aa35a9eeba79bcf246d01e9b4760c29fffe11c1b0a60d8c3d8184eee5c",
+  "changed_candidate_utilization": [],
+  "changed_plans": [],
+  "combined_candidate_ids": [
+    "IX-01",
+    "IX-02",
+    "IX-03",
+    "IX-04",
+    "IX-05",
+    "IX-06",
+    "IX-07",
+    "IX-08",
+    "IX-09",
+    "IX-10",
+    "IX-11",
+    "IX-12",
+    "IX-13",
+    "IX-14",
+    "IX-15",
+    "IX-16",
+    "IX-17",
+    "IX-18",
+    "IX-19",
+    "IX-20",
+    "IX-21",
+    "IX-22",
+    "IX-23",
+    "IX-24",
+    "IX-25",
+    "IX-26",
+    "IX-27",
+    "IX-28",
+    "IX-29",
+    "IX-30",
+    "IX-31",
+    "IX-32",
+    "IX-33",
+    "IX-34",
+    "IX-35",
+    "IX-36",
+    "IX-37"
+  ],
+  "database_hashes": {
+    "baseline": "13255bea054cdd81e98489a6834571033c5ec4f76d113609782a753905415a38",
+    "canonical": "53f30daed37581db9467e9d5b2e2ddab4adb72e56ef4849fb741449124196a23",
+    "full": "3116e649fd871776ead3806787b22ddd84dd0fb1a2467feec1d51669f5220d02"
+  },
+  "equivalent_queries": 61,
+  "experiment": "implemented_canonical_schema_query_verification",
+  "fk_support_candidate_ids": [
+    "IX-05",
+    "IX-07",
+    "IX-09",
+    "IX-11",
+    "IX-12",
+    "IX-13",
+    "IX-17",
+    "IX-20",
+    "IX-21",
+    "IX-22"
+  ],
+  "foreign_key_access_path_report_sha256": "d4339d96ccb89983f4154a254efbf7a48c39047d8f7e8e87d9d2cc7021a61cd4",
+  "foreign_key_lookup_cases": 30,
+  "identical_full_canonical_plans": 61,
+  "integrity_passed": true,
+  "limitations": [
+    "Synthetic experimental workload",
+    "Existing verified query parameters reused",
+    "Automatic transient indexes disabled",
+    "No additional execution-time benchmarking",
+    "No production database initialization",
+    "Integrity-specific indexes and triggers not implemented yet"
+  ],
+  "nonempty_queries": 61,
+  "ordering_checks": 20,
+  "original_query_comparison_sha256": "329de36ed1dcbf8ff9a89fea85d80bd13b8bd49bb5b4c0a7c029a43294692ae9",
+  "planner_statistics_equivalent": true,
+  "query_executions": 183,
+  "query_plans_evaluated": 183,
+  "query_results": [
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-01"
+        ],
+        "full": [
+          "IX-01"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "general_health",
+        "2025-01-01",
+        "2025-12-31"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH historical_demand USING INDEX sqlite_autoindex_historical_demand_1 (ANY(community_id) AND date>? AND date<?)",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH historical_demand USING INDEX idx_historical_demand_service_type_date (service_type=? AND date>? AND date<?)"
+        ],
+        "full": [
+          "SEARCH historical_demand USING INDEX idx_historical_demand_service_type_date (service_type=? AND date>? AND date<?)"
+        ]
+      },
+      "query_id": "QP-01",
+      "result_count": 7300,
+      "result_equivalent": true,
+      "sql": "SELECT community_id, date, request_count\n            FROM historical_demand\n            WHERE service_type = ?\n              AND date BETWEEN ? AND ?\n            ORDER BY date",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-02"
+        ],
+        "full": [
+          "IX-02"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C016",
+        "available"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN mobile_units"
+        ],
+        "canonical": [
+          "SEARCH mobile_units USING INDEX idx_mobile_units_community_id_status (community_id=? AND status=?)"
+        ],
+        "full": [
+          "SEARCH mobile_units USING INDEX idx_mobile_units_community_id_status (community_id=? AND status=?)"
+        ]
+      },
+      "query_id": "QP-02",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT unit_id, remaining_capacity\n            FROM mobile_units\n            WHERE community_id = ? AND status = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-03"
+        ],
+        "full": [
+          "IX-03"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "general_health"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN unit_capabilities"
+        ],
+        "canonical": [
+          "SEARCH unit_capabilities USING COVERING INDEX idx_unit_capabilities_service_type_unit_id (service_type=?)"
+        ],
+        "full": [
+          "SEARCH unit_capabilities USING COVERING INDEX idx_unit_capabilities_service_type_unit_id (service_type=?)"
+        ]
+      },
+      "query_id": "QP-03",
+      "result_count": 6,
+      "result_equivalent": true,
+      "sql": "SELECT unit_id\n            FROM unit_capabilities\n            WHERE service_type = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-04"
+        ],
+        "full": [
+          "IX-04"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C001",
+        "pending",
+        "routine"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN service_requests",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH service_requests USING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=? AND status=? AND priority=?)"
+        ],
+        "full": [
+          "SEARCH service_requests USING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=? AND status=? AND priority=?)"
+        ]
+      },
+      "query_id": "QP-04",
+      "result_count": 3,
+      "result_equivalent": true,
+      "sql": "SELECT request_id, requested_capacity, created_at\n            FROM service_requests\n            WHERE community_id = ?\n              AND status = ?\n              AND priority = ?\n            ORDER BY created_at",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [],
+        "full": []
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C001",
+        "C002"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH travel_matrix USING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=? AND destination_id=?)"
+        ],
+        "canonical": [
+          "SEARCH travel_matrix USING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=? AND destination_id=?)"
+        ],
+        "full": [
+          "SEARCH travel_matrix USING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=? AND destination_id=?)"
+        ]
+      },
+      "query_id": "QP-05",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT travel_minutes\n            FROM travel_matrix\n            WHERE origin_id = ? AND destination_id = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [],
+        "full": []
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_001",
+        "C016",
+        "2026-01-02",
+        "general_health"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=? AND community_id=? AND forecast_date=? AND service_type=?)"
+        ],
+        "canonical": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=? AND community_id=? AND forecast_date=? AND service_type=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=? AND community_id=? AND forecast_date=? AND service_type=?)"
+        ]
+      },
+      "query_id": "QP-06",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT predicted_demand\n            FROM demand_forecasts\n            WHERE forecast_run_id = ?\n              AND community_id = ?\n              AND forecast_date = ?\n              AND service_type = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-06"
+        ],
+        "full": [
+          "IX-06"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C016"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_community_id_created_at (community_id=?)"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_community_id_created_at (community_id=?)"
+        ]
+      },
+      "query_id": "QP-07",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT assessment_id, equity_score, created_at\n            FROM equity_assessments\n            WHERE community_id = ?\n            ORDER BY created_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-08"
+        ],
+        "full": [
+          "IX-08"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "2026-01-02",
+        "completed"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_planning_date_status_created_at (planning_date=? AND status=?)"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_planning_date_status_created_at (planning_date=? AND status=?)"
+        ]
+      },
+      "query_id": "QP-08",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT allocation_run_id, solver_status, created_at\n            FROM allocation_runs\n            WHERE planning_date = ? AND status = ?\n            ORDER BY created_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-10"
+        ],
+        "full": [
+          "IX-10"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "U001",
+        "C016"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "canonical": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_unit_id_community_id (unit_id=? AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_unit_id_community_id (unit_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "QP-09",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT allocation_result_id, allocated_capacity\n            FROM allocation_results\n            WHERE unit_id = ? AND community_id = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [],
+        "full": []
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AR_001",
+        "C016"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=? AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=? AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "QP-10",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT assessment_id\n            FROM allocation_equity_assessments\n            WHERE allocation_run_id = ? AND community_id = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-14"
+        ],
+        "full": [
+          "IX-14"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_R_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN assignments",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH assignments USING INDEX idx_assignments_request_id_created_at (request_id=?)"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_request_id_created_at (request_id=?)"
+        ]
+      },
+      "query_id": "QP-11",
+      "result_count": 2,
+      "result_equivalent": true,
+      "sql": "SELECT assignment_id, unit_id, status, created_at\n            FROM assignments\n            WHERE request_id = ?\n            ORDER BY created_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-15"
+        ],
+        "full": [
+          "IX-15"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 2,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 2,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "U001",
+        "2026-01-02"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_unit_capacity_periods_1 (unit_id=? AND period_date=?)",
+          "SCAN a"
+        ],
+        "canonical": [
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_unit_capacity_periods_1 (unit_id=? AND period_date=?)",
+          "SEARCH a USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=? AND capacity_period_date=?)"
+        ],
+        "full": [
+          "SEARCH p USING COVERING INDEX sqlite_autoindex_unit_capacity_periods_1 (unit_id=? AND period_date=?)",
+          "SEARCH a USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=? AND capacity_period_date=?)"
+        ]
+      },
+      "query_id": "QP-12",
+      "result_count": 2,
+      "result_equivalent": true,
+      "sql": "SELECT\n                a.assignment_id,\n                a.assigned_capacity,\n                a.consumed_capacity,\n                a.status\n            FROM assignments AS a\n            JOIN unit_capacity_periods AS p\n              ON p.unit_id = a.unit_id\n             AND p.period_date = a.capacity_period_date\n            WHERE a.unit_id = ?\n              AND a.capacity_period_date = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-16"
+        ],
+        "full": [
+          "IX-16"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_A_OLD_001_U001",
+        "EXP_R_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "canonical": [
+          "SEARCH assignments USING INDEX idx_assignments_previous_assignment_id_request_id (previous_assignment_id=? AND request_id=?)"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_previous_assignment_id_request_id (previous_assignment_id=? AND request_id=?)"
+        ]
+      },
+      "query_id": "QP-13",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT assignment_id, status\n            FROM assignments\n            WHERE previous_assignment_id = ?\n              AND request_id = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-18"
+        ],
+        "full": [
+          "IX-18"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "U001",
+        "2026-01-02T14:00:00Z",
+        "2026-01-02T12:00:00Z"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_unit_id_status_scheduled_start_at_scheduled_end_at (unit_id=? AND status=? AND scheduled_start_at<?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_unit_id_status_scheduled_start_at_scheduled_end_at (unit_id=? AND status=? AND scheduled_start_at<?)"
+        ]
+      },
+      "query_id": "QP-14",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT deployment_id\n            FROM deployment_schedules\n            WHERE unit_id = ?\n              AND status IN (\n                  'scheduled', 'in_transit', 'in_service'\n              )\n              AND scheduled_start_at < ?\n              AND scheduled_end_at > ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-19"
+        ],
+        "full": [
+          "IX-19"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_D_OLD_001_U001",
+        "U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_previous_deployment_id_unit_id (previous_deployment_id=? AND unit_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_previous_deployment_id_unit_id (previous_deployment_id=? AND unit_id=?)"
+        ]
+      },
+      "query_id": "QP-15",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT deployment_id, status\n            FROM deployment_schedules\n            WHERE previous_deployment_id = ?\n              AND unit_id = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-23"
+        ],
+        "full": [
+          "IX-23"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_A_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_assignments"
+        ],
+        "canonical": [
+          "SEARCH deployment_assignments USING INDEX idx_deployment_assignments_assignment_id (assignment_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_assignments USING INDEX idx_deployment_assignments_assignment_id (assignment_id=?)"
+        ]
+      },
+      "query_id": "QP-16",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT deployment_id, linked_at\n            FROM deployment_assignments\n            WHERE assignment_id = ?",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-24"
+        ],
+        "full": [
+          "IX-24"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "pending",
+        "urgent"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_processing_status_priority_occurred_at (processing_status=? AND priority=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_processing_status_priority_occurred_at (processing_status=? AND priority=?)"
+        ]
+      },
+      "query_id": "QP-17",
+      "result_count": 720,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE processing_status = ? AND priority = ?\n            ORDER BY occurred_at",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-25"
+        ],
+        "full": [
+          "IX-25"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_R_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_request_id_occurred_at (request_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_request_id_occurred_at (request_id=?)"
+        ]
+      },
+      "query_id": "QP-18",
+      "result_count": 3,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE request_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-33"
+        ],
+        "full": [
+          "IX-33"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_A_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN oversight_decisions",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_assignment_id_decided_at (assignment_id=?)"
+        ],
+        "full": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_assignment_id_decided_at (assignment_id=?)"
+        ]
+      },
+      "query_id": "QP-19",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT oversight_decision_id, decision_type, decided_at\n            FROM oversight_decisions\n            WHERE assignment_id = ?\n            ORDER BY decided_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-36"
+        ],
+        "full": [
+          "IX-36"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_CORR_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN audit_logs",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_correlation_id_created_at_audit_id (correlation_id=?)"
+        ],
+        "full": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_correlation_id_created_at_audit_id (correlation_id=?)"
+        ]
+      },
+      "query_id": "QP-20",
+      "result_count": 3,
+      "result_equivalent": true,
+      "sql": "SELECT audit_id, action_type, outcome, created_at\n            FROM audit_logs\n            WHERE correlation_id = ?\n            ORDER BY created_at, audit_id",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-37"
+        ],
+        "full": [
+          "IX-37"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "assignments",
+        "EXP_A_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN audit_logs",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_entity_type_entity_id_created_at_audit_id (entity_type=? AND entity_id=?)"
+        ],
+        "full": [
+          "SEARCH audit_logs USING INDEX idx_audit_logs_entity_type_entity_id_created_at_audit_id (entity_type=? AND entity_id=?)"
+        ]
+      },
+      "query_id": "QP-21",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT audit_id, action_type, outcome, created_at\n            FROM audit_logs\n            WHERE entity_type = ? AND entity_id = ?\n            ORDER BY created_at, audit_id",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [],
+        "full": []
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [],
+      "plans": {
+        "baseline": [
+          "SCAN schema_migrations"
+        ],
+        "canonical": [
+          "SCAN schema_migrations"
+        ],
+        "full": [
+          "SCAN schema_migrations"
+        ]
+      },
+      "query_id": "QP-22",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT version, migration_name, applied_at\n            FROM schema_migrations\n            ORDER BY version DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-26"
+        ],
+        "full": [
+          "IX-26"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C016"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_community_id_occurred_at (community_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_community_id_occurred_at (community_id=?)"
+        ]
+      },
+      "query_id": "QP-18/community_id",
+      "result_count": 270,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE community_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-27"
+        ],
+        "full": [
+          "IX-27"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_unit_id_occurred_at (unit_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_unit_id_occurred_at (unit_id=?)"
+        ]
+      },
+      "query_id": "QP-18/unit_id",
+      "result_count": 270,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE unit_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-28"
+        ],
+        "full": [
+          "IX-28"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_D_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_deployment_id_occurred_at (deployment_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_deployment_id_occurred_at (deployment_id=?)"
+        ]
+      },
+      "query_id": "QP-18/deployment_id",
+      "result_count": 3,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE deployment_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-29"
+        ],
+        "full": [
+          "IX-29"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AR_001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_allocation_run_id_occurred_at (allocation_run_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_allocation_run_id_occurred_at (allocation_run_id=?)"
+        ]
+      },
+      "query_id": "QP-18/allocation_run_id",
+      "result_count": 24,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE allocation_run_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-30"
+        ],
+        "full": [
+          "IX-30"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "QP-18/forecast_run_id",
+      "result_count": 24,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE forecast_run_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-31"
+        ],
+        "full": [
+          "IX-31"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_EA_001_C016"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assessment_id_occurred_at (assessment_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assessment_id_occurred_at (assessment_id=?)"
+        ]
+      },
+      "query_id": "QP-18/assessment_id",
+      "result_count": 3,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE assessment_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-32"
+        ],
+        "full": [
+          "IX-32"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_A_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN operational_events",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assignment_id_occurred_at (assignment_id=?)"
+        ],
+        "full": [
+          "SEARCH operational_events USING INDEX idx_operational_events_assignment_id_occurred_at (assignment_id=?)"
+        ]
+      },
+      "query_id": "QP-18/assignment_id",
+      "result_count": 3,
+      "result_equivalent": true,
+      "sql": "SELECT event_id, event_type, occurred_at\n            FROM operational_events\n            WHERE assignment_id = ?\n            ORDER BY occurred_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-34"
+        ],
+        "full": [
+          "IX-34"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_D_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN oversight_decisions",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_deployment_id_decided_at (deployment_id=?)"
+        ],
+        "full": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_deployment_id_decided_at (deployment_id=?)"
+        ]
+      },
+      "query_id": "QP-19/deployment_id",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT oversight_decision_id, decision_type, decided_at\n            FROM oversight_decisions\n            WHERE deployment_id = ?\n            ORDER BY decided_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-35"
+        ],
+        "full": [
+          "IX-35"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": true
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_EV_REVIEW_001_U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN oversight_decisions",
+          "USE TEMP B-TREE FOR ORDER BY"
+        ],
+        "canonical": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_event_id_decided_at (event_id=?)"
+        ],
+        "full": [
+          "SEARCH oversight_decisions USING INDEX idx_oversight_decisions_event_id_decided_at (event_id=?)"
+        ]
+      },
+      "query_id": "QP-19/event_id",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT oversight_decision_id, decision_type, decided_at\n            FROM oversight_decisions\n            WHERE event_id = ?\n            ORDER BY decided_at DESC",
+      "workload": "retrieval"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-05"
+        ],
+        "full": [
+          "IX-05"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C001"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-05/case_1",
+      "result_count": 450,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"demand_forecasts\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-05"
+        ],
+        "full": [
+          "IX-05"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C011"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-05/case_2",
+      "result_count": 450,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"demand_forecasts\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-05"
+        ],
+        "full": [
+          "IX-05"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C020"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-05/case_3",
+      "result_count": 450,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"demand_forecasts\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-07"
+        ],
+        "full": [
+          "IX-07"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments"
+        ],
+        "canonical": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "IX-07/case_1",
+      "result_count": 20,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"equity_assessments\" WHERE \"forecast_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-07"
+        ],
+        "full": [
+          "IX-07"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_046"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments"
+        ],
+        "canonical": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "IX-07/case_2",
+      "result_count": 20,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"equity_assessments\" WHERE \"forecast_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-07"
+        ],
+        "full": [
+          "IX-07"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_090"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN equity_assessments"
+        ],
+        "canonical": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "IX-07/case_3",
+      "result_count": 20,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"equity_assessments\" WHERE \"forecast_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-09"
+        ],
+        "full": [
+          "IX-09"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs"
+        ],
+        "canonical": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "IX-09/case_1",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_runs\" WHERE \"forecast_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-09"
+        ],
+        "full": [
+          "IX-09"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_046"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs"
+        ],
+        "canonical": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "IX-09/case_2",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_runs\" WHERE \"forecast_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-09"
+        ],
+        "full": [
+          "IX-09"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_FR_090"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_runs"
+        ],
+        "canonical": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+        ]
+      },
+      "query_id": "IX-09/case_3",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_runs\" WHERE \"forecast_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-11"
+        ],
+        "full": [
+          "IX-11"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C007"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "canonical": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-11/case_1",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_results\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-11"
+        ],
+        "full": [
+          "IX-11"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C013"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "canonical": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-11/case_2",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_results\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-11"
+        ],
+        "full": [
+          "IX-11"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C020"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN allocation_results"
+        ],
+        "canonical": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-11/case_3",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_results\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-12"
+        ],
+        "full": [
+          "IX-12"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_EA_001_C001",
+        "C001"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-12/case_1",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"assessment_id\" = ? AND \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-12"
+        ],
+        "full": [
+          "IX-12"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_EA_046_C001",
+        "C001"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-12/case_2",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"assessment_id\" = ? AND \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-12"
+        ],
+        "full": [
+          "IX-12"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_EA_090_C020",
+        "C020"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+        ]
+      },
+      "query_id": "IX-12/case_3",
+      "result_count": 1,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"assessment_id\" = ? AND \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-13"
+        ],
+        "full": [
+          "IX-13"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C001"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-13/case_1",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-13"
+        ],
+        "full": [
+          "IX-13"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C011"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-13/case_2",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-13"
+        ],
+        "full": [
+          "IX-13"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C020"
+      ],
+      "plans": {
+        "baseline": [
+          "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+        ],
+        "canonical": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ],
+        "full": [
+          "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+        ]
+      },
+      "query_id": "IX-13/case_3",
+      "result_count": 90,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-17"
+        ],
+        "full": [
+          "IX-17"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AL_001_U001",
+        "U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "canonical": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ]
+      },
+      "query_id": "IX-17/case_1",
+      "result_count": 2,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"assignments\" WHERE \"allocation_result_id\" = ? AND \"unit_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-17"
+        ],
+        "full": [
+          "IX-17"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AL_046_U001",
+        "U001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "canonical": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ]
+      },
+      "query_id": "IX-17/case_2",
+      "result_count": 2,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"assignments\" WHERE \"allocation_result_id\" = ? AND \"unit_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-17"
+        ],
+        "full": [
+          "IX-17"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AL_090_U008",
+        "U008"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN assignments"
+        ],
+        "canonical": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ],
+        "full": [
+          "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+        ]
+      },
+      "query_id": "IX-17/case_3",
+      "result_count": 2,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"assignments\" WHERE \"allocation_result_id\" = ? AND \"unit_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-20"
+        ],
+        "full": [
+          "IX-20"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AR_001"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ]
+      },
+      "query_id": "IX-20/case_1",
+      "result_count": 16,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"allocation_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-20"
+        ],
+        "full": [
+          "IX-20"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AR_046"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ]
+      },
+      "query_id": "IX-20/case_2",
+      "result_count": 16,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"allocation_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-20"
+        ],
+        "full": [
+          "IX-20"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "EXP_AR_090"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+        ]
+      },
+      "query_id": "IX-20/case_3",
+      "result_count": 16,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"allocation_run_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-21"
+        ],
+        "full": [
+          "IX-21"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C007"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ]
+      },
+      "query_id": "IX-21/case_1",
+      "result_count": 180,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"origin_community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-21"
+        ],
+        "full": [
+          "IX-21"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C013"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ]
+      },
+      "query_id": "IX-21/case_2",
+      "result_count": 180,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"origin_community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-21"
+        ],
+        "full": [
+          "IX-21"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C020"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+        ]
+      },
+      "query_id": "IX-21/case_3",
+      "result_count": 180,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"origin_community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-22"
+        ],
+        "full": [
+          "IX-22"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C007"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ]
+      },
+      "query_id": "IX-22/case_1",
+      "result_count": 180,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"destination_community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-22"
+        ],
+        "full": [
+          "IX-22"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C013"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ]
+      },
+      "query_id": "IX-22/case_2",
+      "result_count": 180,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"destination_community_id\" = ?",
+      "workload": "fk_support"
+    },
+    {
+      "candidate_indexes_used": {
+        "baseline": [],
+        "canonical": [
+          "IX-22"
+        ],
+        "full": [
+          "IX-22"
+        ]
+      },
+      "canonical_candidates_equivalent": true,
+      "canonical_plan_identical": true,
+      "metrics": {
+        "baseline": {
+          "indexed_searches": 0,
+          "table_scans": 1,
+          "temporary_sort": false
+        },
+        "canonical": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        },
+        "full": {
+          "indexed_searches": 1,
+          "table_scans": 0,
+          "temporary_sort": false
+        }
+      },
+      "parameters": [
+        "C020"
+      ],
+      "plans": {
+        "baseline": [
+          "SCAN deployment_schedules"
+        ],
+        "canonical": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ],
+        "full": [
+          "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+        ]
+      },
+      "query_id": "IX-22/case_3",
+      "result_count": 180,
+      "result_equivalent": true,
+      "sql": "SELECT * FROM \"deployment_schedules\" WHERE \"destination_community_id\" = ?",
+      "workload": "fk_support"
+    }
+  ],
+  "records_per_database": 62800,
+  "retrieval_candidate_ids": [
+    "IX-01",
+    "IX-02",
+    "IX-03",
+    "IX-04",
+    "IX-06",
+    "IX-08",
+    "IX-10",
+    "IX-14",
+    "IX-15",
+    "IX-16",
+    "IX-18",
+    "IX-19",
+    "IX-23",
+    "IX-24",
+    "IX-25",
+    "IX-26",
+    "IX-27",
+    "IX-28",
+    "IX-29",
+    "IX-30",
+    "IX-31",
+    "IX-32",
+    "IX-33",
+    "IX-34",
+    "IX-35",
+    "IX-36",
+    "IX-37"
+  ],
+  "retrieval_queries": 31,
+  "scan_regressions": [],
+  "sort_regressions": [],
+  "sqlite_version": "3.45.3",
+  "summary": {
+    "combined": {
+      "baseline": {
+        "indexed_search_operations": 14,
+        "queries": 61,
+        "queries_with_temporary_sort": 19,
+        "table_scan_operations": 48
+      },
+      "canonical": {
+        "indexed_search_operations": 61,
+        "queries": 61,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 1
+      },
+      "full": {
+        "indexed_search_operations": 61,
+        "queries": 61,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 1
+      }
+    },
+    "fk_support": {
+      "baseline": {
+        "indexed_search_operations": 9,
+        "queries": 30,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 21
+      },
+      "canonical": {
+        "indexed_search_operations": 30,
+        "queries": 30,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 0
+      },
+      "full": {
+        "indexed_search_operations": 30,
+        "queries": 30,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 0
+      }
+    },
+    "retrieval": {
+      "baseline": {
+        "indexed_search_operations": 5,
+        "queries": 31,
+        "queries_with_temporary_sort": 19,
+        "table_scan_operations": 27
+      },
+      "canonical": {
+        "indexed_search_operations": 31,
+        "queries": 31,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 1
+      },
+      "full": {
+        "indexed_search_operations": 31,
+        "queries": 31,
+        "queries_with_temporary_sort": 0,
+        "table_scan_operations": 1
+      }
+    }
+  },
+  "total_queries": 61,
+  "verification_passed": true
+}

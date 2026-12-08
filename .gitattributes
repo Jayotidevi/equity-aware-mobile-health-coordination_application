@@ -9,3 +9,10 @@
 
 /scripts/*.py -text
 /tests/compatibility/*.py -text
+
+# Stage 5.6: byte-preserved database artifacts
+
+/db/schema.sql -text
+/docs/evidence/** -text
+/backend/*.py -text
+/tests/database/*.py -text

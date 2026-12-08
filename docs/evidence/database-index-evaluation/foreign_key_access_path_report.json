@@ -1,0 +1,1379 @@
+{
+  "experiment": "excluded_foreign_key_index_evaluation",
+  "limitations": [
+    "Synthetic operational workload",
+    "Three distinct parameter sets per relationship",
+    "Child lookup plans represent possible FK-support queries",
+    "Parent deletion can involve multiple foreign-key relationships",
+    "Deletion rejection does not isolate the enforcing child relationship",
+    "DELETE query plans may omit details of internal RESTRICT checks",
+    "Disposable enforcement tests used in-memory databases",
+    "No execution-time benchmarking performed",
+    "Future integrity triggers are not yet implemented"
+  ],
+  "lookup_cases": 30,
+  "lookup_executions": 90,
+  "parent_deletion_attempts": 30,
+  "parent_deletion_rejections": 30,
+  "post_test_table_fingerprint_checks": 63,
+  "reduced_comparison_sha256": "7de006d64738eeb256b5d2de691f9d0c674708b5099fd74cb7e35355a1b083b0",
+  "reduced_manifest_sha256": "a214992ed3080665507df688f6ce467d0865053fe4ebc160463e3e82df49635e",
+  "relationship_results": [
+    {
+      "candidate_id": "IX-05",
+      "child_columns": [
+        "community_id"
+      ],
+      "child_table": "demand_forecasts",
+      "delete_sql": "DELETE FROM \"communities\" WHERE \"community_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SCAN operational_events",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2",
+            "SCAN equity_assessments USING COVERING INDEX sqlite_autoindex_equity_assessments_2",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SCAN service_requests",
+            "SCAN mobile_units",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX idx_allocation_equity_assessments_community_id (community_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX idx_allocation_results_community_id (community_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX idx_demand_forecasts_community_id (community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX idx_allocation_results_unit_id_community_id",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 20,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_demand_forecasts_community_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C001"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 450
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C011"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 450
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C020"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH demand_forecasts USING INDEX idx_demand_forecasts_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH demand_forecasts USING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 450
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"demand_forecasts\" WHERE \"community_id\" = ?",
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities"
+    },
+    {
+      "candidate_id": "IX-07",
+      "child_columns": [
+        "forecast_run_id"
+      ],
+      "child_table": "equity_assessments",
+      "delete_sql": "DELETE FROM \"forecast_runs\" WHERE \"forecast_run_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH forecast_runs USING INDEX sqlite_autoindex_forecast_runs_1 (forecast_run_id=?)",
+            "SCAN operational_events",
+            "SCAN allocation_runs",
+            "SCAN equity_assessments",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH forecast_runs USING INDEX sqlite_autoindex_forecast_runs_1 (forecast_run_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)",
+            "SEARCH allocation_runs USING COVERING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH forecast_runs USING INDEX sqlite_autoindex_forecast_runs_1 (forecast_run_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)",
+            "SCAN allocation_runs",
+            "SCAN equity_assessments",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 90,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_equity_assessments_forecast_run_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_FR_001"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN equity_assessments"
+            ],
+            "full": [
+              "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN equity_assessments"
+            ]
+          },
+          "result_count": 20
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_FR_046"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN equity_assessments"
+            ],
+            "full": [
+              "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN equity_assessments"
+            ]
+          },
+          "result_count": 20
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_FR_090"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN equity_assessments"
+            ],
+            "full": [
+              "SEARCH equity_assessments USING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN equity_assessments"
+            ]
+          },
+          "result_count": 20
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"equity_assessments\" WHERE \"forecast_run_id\" = ?",
+      "parent_columns": [
+        "forecast_run_id"
+      ],
+      "parent_table": "forecast_runs"
+    },
+    {
+      "candidate_id": "IX-09",
+      "child_columns": [
+        "forecast_run_id"
+      ],
+      "child_table": "allocation_runs",
+      "delete_sql": "DELETE FROM \"forecast_runs\" WHERE \"forecast_run_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH forecast_runs USING INDEX sqlite_autoindex_forecast_runs_1 (forecast_run_id=?)",
+            "SCAN operational_events",
+            "SCAN allocation_runs",
+            "SCAN equity_assessments",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH forecast_runs USING INDEX sqlite_autoindex_forecast_runs_1 (forecast_run_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)",
+            "SEARCH allocation_runs USING COVERING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_forecast_run_id (forecast_run_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH forecast_runs USING INDEX sqlite_autoindex_forecast_runs_1 (forecast_run_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_forecast_run_id_occurred_at (forecast_run_id=?)",
+            "SCAN allocation_runs",
+            "SCAN equity_assessments",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (forecast_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 90,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_allocation_runs_forecast_run_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_FR_001"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN allocation_runs"
+            ],
+            "full": [
+              "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN allocation_runs"
+            ]
+          },
+          "result_count": 1
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_FR_046"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN allocation_runs"
+            ],
+            "full": [
+              "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN allocation_runs"
+            ]
+          },
+          "result_count": 1
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_FR_090"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN allocation_runs"
+            ],
+            "full": [
+              "SEARCH allocation_runs USING INDEX idx_allocation_runs_forecast_run_id (forecast_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN allocation_runs"
+            ]
+          },
+          "result_count": 1
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"allocation_runs\" WHERE \"forecast_run_id\" = ?",
+      "parent_columns": [
+        "forecast_run_id"
+      ],
+      "parent_table": "forecast_runs"
+    },
+    {
+      "candidate_id": "IX-11",
+      "child_columns": [
+        "community_id"
+      ],
+      "child_table": "allocation_results",
+      "delete_sql": "DELETE FROM \"communities\" WHERE \"community_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SCAN operational_events",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2",
+            "SCAN equity_assessments USING COVERING INDEX sqlite_autoindex_equity_assessments_2",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SCAN service_requests",
+            "SCAN mobile_units",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX idx_allocation_equity_assessments_community_id (community_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX idx_allocation_results_community_id (community_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX idx_demand_forecasts_community_id (community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX idx_allocation_results_unit_id_community_id",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 8,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_allocation_results_community_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C007"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN allocation_results"
+            ],
+            "full": [
+              "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SCAN allocation_results"
+            ]
+          },
+          "result_count": 90
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C013"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN allocation_results"
+            ],
+            "full": [
+              "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SCAN allocation_results"
+            ]
+          },
+          "result_count": 90
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C020"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN allocation_results"
+            ],
+            "full": [
+              "SEARCH allocation_results USING INDEX idx_allocation_results_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SCAN allocation_results"
+            ]
+          },
+          "result_count": 90
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"allocation_results\" WHERE \"community_id\" = ?",
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities"
+    },
+    {
+      "candidate_id": "IX-12",
+      "child_columns": [
+        "assessment_id",
+        "community_id"
+      ],
+      "child_table": "allocation_equity_assessments",
+      "delete_sql": "DELETE FROM \"equity_assessments\" WHERE \"assessment_id\" = ? AND \"community_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH equity_assessments USING INDEX sqlite_autoindex_equity_assessments_2 (assessment_id=? AND community_id=?)",
+            "SCAN operational_events",
+            "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH equity_assessments USING INDEX sqlite_autoindex_equity_assessments_2 (assessment_id=? AND community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_assessment_id_occurred_at (assessment_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH equity_assessments USING INDEX sqlite_autoindex_equity_assessments_2 (assessment_id=? AND community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_assessment_id_occurred_at (assessment_id=?)",
+            "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 1800,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_allocation_equity_assessments_assessment_id_community_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_EA_001_C001",
+            "C001"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 1
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_EA_046_C001",
+            "C001"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 1
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_EA_090_C020",
+            "C020"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_assessment_id_community_id (assessment_id=? AND community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 1
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"assessment_id\" = ? AND \"community_id\" = ?",
+      "parent_columns": [
+        "assessment_id",
+        "community_id"
+      ],
+      "parent_table": "equity_assessments"
+    },
+    {
+      "candidate_id": "IX-13",
+      "child_columns": [
+        "community_id"
+      ],
+      "child_table": "allocation_equity_assessments",
+      "delete_sql": "DELETE FROM \"communities\" WHERE \"community_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SCAN operational_events",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2",
+            "SCAN equity_assessments USING COVERING INDEX sqlite_autoindex_equity_assessments_2",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SCAN service_requests",
+            "SCAN mobile_units",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX idx_allocation_equity_assessments_community_id (community_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX idx_allocation_results_community_id (community_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX idx_demand_forecasts_community_id (community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX idx_allocation_results_unit_id_community_id",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 20,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_allocation_equity_assessments_community_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C001"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 90
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C011"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 90
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C020"
+          ],
+          "plans": {
+            "baseline": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ],
+            "full": [
+              "SEARCH allocation_equity_assessments USING INDEX idx_allocation_equity_assessments_community_id (community_id=?)"
+            ],
+            "reduced": [
+              "SEARCH allocation_equity_assessments USING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)"
+            ]
+          },
+          "result_count": 90
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"allocation_equity_assessments\" WHERE \"community_id\" = ?",
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities"
+    },
+    {
+      "candidate_id": "IX-17",
+      "child_columns": [
+        "allocation_result_id",
+        "unit_id"
+      ],
+      "child_table": "assignments",
+      "delete_sql": "DELETE FROM \"allocation_results\" WHERE \"allocation_result_id\" = ? AND \"unit_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH allocation_results USING INDEX sqlite_autoindex_allocation_results_3 (allocation_result_id=? AND unit_id=?)",
+            "SCAN assignments"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH allocation_results USING INDEX sqlite_autoindex_allocation_results_3 (allocation_result_id=? AND unit_id=?)",
+            "SEARCH assignments USING COVERING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH allocation_results USING INDEX sqlite_autoindex_allocation_results_3 (allocation_result_id=? AND unit_id=?)",
+            "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 720,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_assignments_allocation_result_id_unit_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_AL_001_U001",
+            "U001"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN assignments"
+            ],
+            "full": [
+              "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+            ],
+            "reduced": [
+              "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+            ]
+          },
+          "result_count": 2
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_AL_046_U001",
+            "U001"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN assignments"
+            ],
+            "full": [
+              "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+            ],
+            "reduced": [
+              "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+            ]
+          },
+          "result_count": 2
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_AL_090_U008",
+            "U008"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN assignments"
+            ],
+            "full": [
+              "SEARCH assignments USING INDEX idx_assignments_allocation_result_id_unit_id (allocation_result_id=? AND unit_id=?)"
+            ],
+            "reduced": [
+              "SEARCH assignments USING INDEX idx_assignments_unit_id_capacity_period_date (unit_id=?)"
+            ]
+          },
+          "result_count": 2
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"assignments\" WHERE \"allocation_result_id\" = ? AND \"unit_id\" = ?",
+      "parent_columns": [
+        "allocation_result_id",
+        "unit_id"
+      ],
+      "parent_table": "allocation_results"
+    },
+    {
+      "candidate_id": "IX-20",
+      "child_columns": [
+        "allocation_run_id"
+      ],
+      "child_table": "deployment_schedules",
+      "delete_sql": "DELETE FROM \"allocation_runs\" WHERE \"allocation_run_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH allocation_runs USING INDEX sqlite_autoindex_allocation_runs_1 (allocation_run_id=?)",
+            "SCAN operational_events",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2 (allocation_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH allocation_runs USING INDEX sqlite_autoindex_allocation_runs_1 (allocation_run_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_allocation_run_id_occurred_at (allocation_run_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2 (allocation_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH allocation_runs USING INDEX sqlite_autoindex_allocation_runs_1 (allocation_run_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_allocation_run_id_occurred_at (allocation_run_id=?)",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (allocation_run_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2 (allocation_run_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 90,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_deployment_schedules_allocation_run_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_AR_001"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 16
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_AR_046"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 16
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "EXP_AR_090"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_allocation_run_id (allocation_run_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 16
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"deployment_schedules\" WHERE \"allocation_run_id\" = ?",
+      "parent_columns": [
+        "allocation_run_id"
+      ],
+      "parent_table": "allocation_runs"
+    },
+    {
+      "candidate_id": "IX-21",
+      "child_columns": [
+        "origin_community_id"
+      ],
+      "child_table": "deployment_schedules",
+      "delete_sql": "DELETE FROM \"communities\" WHERE \"community_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SCAN operational_events",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2",
+            "SCAN equity_assessments USING COVERING INDEX sqlite_autoindex_equity_assessments_2",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SCAN service_requests",
+            "SCAN mobile_units",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX idx_allocation_equity_assessments_community_id (community_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX idx_allocation_results_community_id (community_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX idx_demand_forecasts_community_id (community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX idx_allocation_results_unit_id_community_id",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 8,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_deployment_schedules_origin_community_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C007"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 180
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C013"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 180
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C020"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 180
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"deployment_schedules\" WHERE \"origin_community_id\" = ?",
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities"
+    },
+    {
+      "candidate_id": "IX-22",
+      "child_columns": [
+        "destination_community_id"
+      ],
+      "child_table": "deployment_schedules",
+      "delete_sql": "DELETE FROM \"communities\" WHERE \"community_id\" = ?",
+      "deletion_cases": {
+        "baseline": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SCAN operational_events",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX sqlite_autoindex_allocation_results_2",
+            "SCAN equity_assessments USING COVERING INDEX sqlite_autoindex_equity_assessments_2",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SCAN service_requests",
+            "SCAN mobile_units",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "full": {
+          "candidate_visible_in_plan": true,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)",
+            "SEARCH deployment_schedules USING COVERING INDEX idx_deployment_schedules_origin_community_id (origin_community_id=?)",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX idx_allocation_equity_assessments_community_id (community_id=?)",
+            "SEARCH allocation_results USING COVERING INDEX idx_allocation_results_community_id (community_id=?)",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX idx_demand_forecasts_community_id (community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        },
+        "reduced": {
+          "candidate_visible_in_plan": false,
+          "error_code": 1811,
+          "error_name": "SQLITE_CONSTRAINT_TRIGGER",
+          "plan": [
+            "SEARCH communities USING INDEX sqlite_autoindex_communities_1 (community_id=?)",
+            "SEARCH operational_events USING COVERING INDEX idx_operational_events_community_id_occurred_at (community_id=?)",
+            "SCAN deployment_schedules",
+            "SCAN deployment_schedules",
+            "SEARCH allocation_equity_assessments USING COVERING INDEX sqlite_autoindex_allocation_equity_assessments_1 (ANY(allocation_run_id) AND community_id=?)",
+            "SCAN allocation_results USING COVERING INDEX idx_allocation_results_unit_id_community_id",
+            "SEARCH equity_assessments USING COVERING INDEX idx_equity_assessments_community_id_created_at (community_id=?)",
+            "SEARCH demand_forecasts USING COVERING INDEX sqlite_autoindex_demand_forecasts_1 (ANY(forecast_run_id) AND community_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (ANY(origin_id) AND destination_id=?)",
+            "SEARCH travel_matrix USING COVERING INDEX sqlite_autoindex_travel_matrix_1 (origin_id=?)",
+            "SEARCH service_requests USING COVERING INDEX idx_service_requests_community_id_status_priority_created_at (community_id=?)",
+            "SEARCH mobile_units USING COVERING INDEX idx_mobile_units_community_id_status (community_id=?)",
+            "SEARCH historical_demand USING COVERING INDEX sqlite_autoindex_historical_demand_1 (community_id=?)"
+          ],
+          "rejected": true,
+          "rollback_verified": true
+        }
+      },
+      "distinct_keys": 8,
+      "full_candidate_usage_count": 3,
+      "index_name": "idx_deployment_schedules_destination_community_id",
+      "lookup_cases": [
+        {
+          "case": 1,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C007"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 180
+        },
+        {
+          "case": 2,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C013"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 180
+        },
+        {
+          "case": 3,
+          "equivalent": true,
+          "full_uses_candidate": true,
+          "parameters": [
+            "C020"
+          ],
+          "plans": {
+            "baseline": [
+              "SCAN deployment_schedules"
+            ],
+            "full": [
+              "SEARCH deployment_schedules USING INDEX idx_deployment_schedules_destination_community_id (destination_community_id=?)"
+            ],
+            "reduced": [
+              "SCAN deployment_schedules"
+            ]
+          },
+          "result_count": 180
+        }
+      ],
+      "lookup_sql": "SELECT * FROM \"deployment_schedules\" WHERE \"destination_community_id\" = ?",
+      "parent_columns": [
+        "community_id"
+      ],
+      "parent_table": "communities"
+    }
+  ],
+  "relationships_evaluated": 10,
+  "rollback_checks": 30,
+  "source_database_hashes": {
+    "baseline": "13255bea054cdd81e98489a6834571033c5ec4f76d113609782a753905415a38",
+    "full": "3116e649fd871776ead3806787b22ddd84dd0fb1a2467feec1d51669f5220d02",
+    "reduced": "38fb3b051e43c69fc972b9e497156af8f9e81574dc20351aa472e8b50095722e"
+  },
+  "sqlite_version": "3.45.3",
+  "unused_candidate_ids": [],
+  "used_candidate_ids": [
+    "IX-05",
+    "IX-07",
+    "IX-09",
+    "IX-11",
+    "IX-12",
+    "IX-13",
+    "IX-17",
+    "IX-20",
+    "IX-21",
+    "IX-22"
+  ]
+}

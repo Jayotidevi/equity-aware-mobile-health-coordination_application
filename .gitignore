@@ -48,3 +48,6 @@ __pycache__/
 .mypy_cache/
 .ruff_cache/
 .coverage
+
+# Generated SQLite runtime storage
+/db/runtime/
