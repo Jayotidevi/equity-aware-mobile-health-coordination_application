@@ -16,7 +16,7 @@ export function Navigation() {
     {groups.map(group => <div className="nav-group" key={group.name}>
       <h2>{group.name}</h2>
       {group.pages.map(([href, label]) => <Link key={href} href={href} aria-current={path === href ? "page" : undefined} className={path === href ? "active" : ""}>
-        <span>{label}</span>{href !== "/" && href !== "/requests" && href !== "/units" && <span className="planned-label">Planned</span>}
+        <span>{label}</span>{href !== "/" && href !== "/requests" && href !== "/units" && href !== "/matching" && <span className="planned-label">Planned</span>}
       </Link>)}
     </div>)}
   </nav>;

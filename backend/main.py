@@ -16,6 +16,8 @@ app.include_router(router)
 app.include_router(unit_router)
 from .request_service import router as request_router
 app.include_router(request_router)
+from .matching_service import router as matching_router
+app.include_router(matching_router)
 
 
 def dashboard_summary(path: Path, day: str):

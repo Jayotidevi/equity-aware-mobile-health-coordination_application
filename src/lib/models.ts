@@ -38,3 +38,7 @@ export type RequestUpdate = Partial<RequestInput> & { status?: "pending" | "canc
 export type EditableUnitStatus = Exclude<UnitStatus, "deployed">;
 export type UnitInput = Pick<MobileUnit, "unit_name" | "community_id" | "capabilities" | "capacity"> & { status: EditableUnitStatus };
 export type UnitUpdate = Partial<UnitInput>;
+
+export interface MatchInput { request_id: string; planning_date: string; }
+export interface MatchCandidate { unit: MobileUnit; capability_ok: boolean; availability_ok: boolean; capacity_ok: boolean; eligible: boolean; reasons: string[]; }
+export interface MatchResult { request: ServiceRequest; planning_date: string; evaluated_at: string; outcome: "matched" | "no_feasible_match"; human_review_required: boolean; eligible_units: MatchCandidate[]; rejected_units: MatchCandidate[]; }
