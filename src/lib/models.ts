@@ -34,3 +34,7 @@ export interface Summary {
 
 export type RequestInput = Pick<ServiceRequest, "community_id" | "service_type" | "requested_capacity" | "priority">;
 export type RequestUpdate = Partial<RequestInput> & { status?: "pending" | "cancelled" };
+
+export type EditableUnitStatus = Exclude<UnitStatus, "deployed">;
+export type UnitInput = Pick<MobileUnit, "unit_name" | "community_id" | "capabilities" | "capacity"> & { status: EditableUnitStatus };
+export type UnitUpdate = Partial<UnitInput>;

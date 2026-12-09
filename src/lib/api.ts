@@ -1,4 +1,4 @@
-import type { Community, MobileUnit, ServiceRequest, ServiceType, Summary, RequestInput, RequestUpdate } from "./models";
+import type { Community, MobileUnit, ServiceRequest, ServiceType, Summary, RequestInput, RequestUpdate, UnitInput, UnitUpdate } from "./models";
 
 export class ApiError extends Error {
   constructor(public readonly status: number, message: string) { super(message); this.name = "ApiError"; }
@@ -27,6 +27,8 @@ async function writeJson<T>(path: string, method: "POST" | "PATCH", data: unknow
 }
 
 export const api = {
+  createUnit: (data: UnitInput) => writeJson<MobileUnit>("/api/units", "POST", data),
+  updateUnit: (id: string, data: UnitUpdate) => writeJson<MobileUnit>(`/api/units/${encodeURIComponent(id)}`, "PATCH", data),
   createRequest: (data: RequestInput) => writeJson<ServiceRequest>("/api/requests", "POST", data),
   updateRequest: (id: string, data: RequestUpdate) => writeJson<ServiceRequest>(`/api/requests/${encodeURIComponent(id)}`, "PATCH", data),
   dashboard: (signal?: AbortSignal) => getJson<Summary>("/api/dashboard", signal),

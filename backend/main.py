@@ -8,9 +8,12 @@ from fastapi import FastAPI, HTTPException, Response
 from .database import DATABASE, connection
 from .records import router, planning_date
 
+from .unit_service import router as unit_router
+
 app = FastAPI(title="Mobile Health Coordination", version="0.1.0")
 logger = logging.getLogger(__name__)
 app.include_router(router)
+app.include_router(unit_router)
 from .request_service import router as request_router
 app.include_router(request_router)
 
@@ -74,3 +77,4 @@ def dashboard(response: Response):
     except (OSError, sqlite3.Error, RuntimeError, ValueError, KeyError):
         logger.exception("Dashboard data unavailable")
         raise HTTPException(503, "Dashboard data unavailable") from None
+
