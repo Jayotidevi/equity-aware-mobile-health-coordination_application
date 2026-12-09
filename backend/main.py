@@ -1,20 +1,16 @@
 """Read-only dashboard API for the local operational simulation."""
-from datetime import date, datetime, timezone
-import json
+from datetime import datetime, timezone
 import logging
 import sqlite3
 from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Response
-from .database import DATABASE, ROOT, connection
+from .database import DATABASE, connection
+from .records import router, planning_date
 
 app = FastAPI(title="Mobile Health Coordination", version="0.1.0")
 logger = logging.getLogger(__name__)
-
-
-def planning_date():
-    with (ROOT / "data/config/operational_constraints.json").open(encoding="utf-8-sig") as f:
-        return date.fromisoformat(json.load(f)["planning"]["simulation_start"]).isoformat()
+app.include_router(router)
 
 
 def dashboard_summary(path: Path, day: str):

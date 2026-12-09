@@ -1,15 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
+import type { Summary } from "@/lib/models";
+import { api } from "@/lib/api";
 
-type Summary = {
-  simulation_date: string; retrieved_at: string;
-  community_count: number; request_count: number; pending_requests: number;
-  unit_count: number; available_units: number; available_capacity: number | null;
-  missing_capacity_periods: number; inconsistent_capacity_periods: number;
-  requests_by_service: { service_type: string; count: number }[];
-  units_by_status: { status: string; count: number }[];
-  active_assignments: number; allocation_runs: number; requests_in_review: number;
-};
 type LoadState = { status: "loading" } | { status: "error"; message: string } | { status: "ready"; data: Summary };
 const format = (value: number) => value.toLocaleString("en-US");
 const label = (value: string) => value.replaceAll("_", " ").replace(/^./, c => c.toUpperCase());
@@ -24,11 +17,7 @@ export default function Home() {
   useEffect(() => {
     const controller = new AbortController();
     const timeout = window.setTimeout(() => { controller.abort(); setState({ status: "error", message: "The backend did not respond in time. Check the backend server and retry." }); }, 10000);
-    fetch("/api/dashboard", { cache: "no-store", signal: controller.signal })
-      .then(async response => {
-        if (!response.ok) throw new Error("Dashboard data unavailable");
-        return await response.json() as Summary;
-      })
+    api.dashboard(controller.signal)
       .then(data => { if (!controller.signal.aborted) setState({ status: "ready", data }); })
       .catch(() => { if (!controller.signal.aborted) setState({ status: "error", message: "Unable to retrieve dashboard data. Verify that the FastAPI server is running, then retry." }); })
       .finally(() => window.clearTimeout(timeout));
