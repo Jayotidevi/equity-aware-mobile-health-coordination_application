@@ -1,4 +1,4 @@
-import type { Community, MobileUnit, ServiceRequest, ServiceType, Summary } from "./models";
+import type { Community, MobileUnit, ServiceRequest, ServiceType, Summary, RequestInput, RequestUpdate } from "./models";
 
 export class ApiError extends Error {
   constructor(public readonly status: number, message: string) { super(message); this.name = "ApiError"; }
@@ -15,7 +15,20 @@ export async function getJson<T>(path: string, signal?: AbortSignal): Promise<T>
   return await response.json() as T;
 }
 
+async function writeJson<T>(path: string, method: "POST" | "PATCH", data: unknown): Promise<T> {
+  const response = await fetch(path, { method, cache: "no-store", headers: { Accept: "application/json", "Content-Type": "application/json" }, body: JSON.stringify(data) });
+  if (!response.ok) {
+    const body: unknown = await response.json().catch(() => null);
+    const detail = body && typeof body === "object" && "detail" in body ? body.detail : null;
+    const errors = Array.isArray(detail) ? detail.map(item => typeof item?.msg === "string" ? item.msg : "Invalid field").join("; ") : null;
+    throw new ApiError(response.status, typeof detail === "string" ? detail : errors || `Request failed (${response.status})`);
+  }
+  return await response.json() as T;
+}
+
 export const api = {
+  createRequest: (data: RequestInput) => writeJson<ServiceRequest>("/api/requests", "POST", data),
+  updateRequest: (id: string, data: RequestUpdate) => writeJson<ServiceRequest>(`/api/requests/${encodeURIComponent(id)}`, "PATCH", data),
   dashboard: (signal?: AbortSignal) => getJson<Summary>("/api/dashboard", signal),
   communities: (signal?: AbortSignal) => getJson<Community[]>("/api/communities", signal),
   community: (id: string, signal?: AbortSignal) => getJson<Community>(`/api/communities/${encodeURIComponent(id)}`, signal),

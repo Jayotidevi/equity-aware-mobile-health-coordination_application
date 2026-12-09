@@ -51,3 +51,22 @@ footer { padding: 12px 24px; color: var(--muted); text-align: center; font-size:
 @media(max-width: 1100px) { .metric-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
 @media(max-width: 800px) { .app-shell { grid-template-columns: minmax(0,1fr); } .navigation { display: flex; overflow-x: auto; gap: 12px; align-items: flex-start; } .nav-group { min-width: 210px; margin: 0; } .sidebar { padding: 12px; } .page-content { padding: 20px; } .detail-grid { grid-template-columns: 1fr; } }
 @media(max-width: 460px) { .app-header { padding: 12px; align-items: flex-start; flex-wrap: wrap; } .brand p { font-size: 16px; } .page-heading { flex-direction: column; } .metric-grid { grid-template-columns: 1fr; } .page-content { padding: 14px; } }
+
+/* Stage 8: reusable managed-record forms and tables. */
+.request-fields, .request-filters { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; border: 0; padding: 0; margin: 0; }
+.request-filters { grid-template-columns: 2fr 1fr 1fr; margin-bottom: 16px; }
+.request-fields label, .request-filters label { display: grid; gap: 5px; font-size: 13px; font-weight: 600; }
+.request-fields input, .request-fields select, .request-filters input, .request-filters select { width: 100%; min-width: 0; border: 1px solid #b9cbd3; border-radius: 6px; padding: 9px; background: white; color: var(--ink); font: inherit; font-weight: normal; }
+.request-fields input:focus-visible, .request-fields select:focus-visible, .request-filters input:focus-visible, .request-filters select:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.request-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+.request-fields > .request-actions { grid-column: 1/-1; }
+.secondary-button { background: white; color: var(--teal); border: 1px solid #9abdb8; }
+.secondary-button:hover { background: #e5f2ef; }
+.request-notice, .request-error { padding: 10px; border-radius: 6px; background: #e8f5ef; color: #165b45; }
+.request-error { background: #fff0ee; color: #952d25; }
+.request-table-wrap { overflow-x: auto; }
+.request-table { width: 100%; border-collapse: collapse; font-size: 12px; text-align: left; }
+.request-table th, .request-table td { padding: 10px 8px; border-bottom: 1px solid #d7e2e6; vertical-align: top; }
+.request-table th { background: #edf4f5; font-weight: 700; }
+.request-table .button { font-size: 12px; padding: 5px 9px; }
+@media(max-width: 650px) { .request-fields, .request-filters { grid-template-columns: 1fr; } }

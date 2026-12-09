@@ -31,3 +31,6 @@ export interface Summary {
   units_by_status: { status: string; count: number }[];
   active_assignments: number; allocation_runs: number; requests_in_review: number;
 }
+
+export type RequestInput = Pick<ServiceRequest, "community_id" | "service_type" | "requested_capacity" | "priority">;
+export type RequestUpdate = Partial<RequestInput> & { status?: "pending" | "cancelled" };

@@ -11,6 +11,8 @@ from .records import router, planning_date
 app = FastAPI(title="Mobile Health Coordination", version="0.1.0")
 logger = logging.getLogger(__name__)
 app.include_router(router)
+from .request_service import router as request_router
+app.include_router(request_router)
 
 
 def dashboard_summary(path: Path, day: str):
